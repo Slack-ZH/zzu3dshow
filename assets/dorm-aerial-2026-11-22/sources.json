@@ -1,0 +1,1002 @@
+{
+  "site": "郑州大学主校区（长椿路100号）",
+  "anchor_map": "https://www.zzu.edu.cn/xydt.htm",
+  "copyright": "图片、影像署名见逐条来源。",
+  "published_video": {
+    "bvid": "BV1nZ42177Bx",
+    "title": "郑州大学 #郑州#211#航拍大学第80期",
+    "author": "校园纪念坊",
+    "pubdate": "2024-05-12",
+    "desc": "郑州大学 #郑州#211#航拍大学第80期",
+    "duration": 237
+  },
+  "images": [
+    {
+      "file": "song-20260111.jpg",
+      "pixels": [
+        816,
+        1049
+      ],
+      "sha256": "35485153233600926d01ed88e8659ea4b9195bf19b6498127edc025b579536a1",
+      "garden": "song",
+      "title": "冬季卫星影像",
+      "kind": "卫星",
+      "date": "2026-01-11",
+      "dating": "卫星采集",
+      "note": "正北朝上。从圆形广场向两侧看弧形宿舍，再对照蓝顶体育馆和运动场的位置。",
+      "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12637488.750%2C4139741.865%2C12637978.112%2C4140371.045&bboxSR=3857&imageSR=3857&size=816%2C1049&format=jpg&f=image",
+      "source_label": "原图服务",
+      "attribution": "Esri World Imagery / Vantor, WorldView-2",
+      "evidence": "图幅中心及四角的影像元数据标明采集日和 0.5 米源分辨率。",
+      "bbox_crs": "EPSG:3857",
+      "extent_and_source_metadata": {
+        "area": "松园",
+        "file": "song.jpg",
+        "size": [
+          816,
+          1049
+        ],
+        "bbox3857": [
+          12637488.749638923,
+          4139741.8645669594,
+          12637978.112143932,
+          4140371.044930543
+        ],
+        "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12637488.750%2C4139741.865%2C12637978.112%2C4140371.045&bboxSR=3857&imageSR=3857&size=816%2C1049&format=jpg&f=image",
+        "service": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "citation_center_and_corners": [
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637733.431%2C4140056.455&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637488.750%2C4140371.045&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637978.112%2C4140371.045&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637488.750%2C4139741.865&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637978.112%2C4139741.865&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          }
+        ],
+        "sha256": "35485153233600926d01ed88e8659ea4b9195bf19b6498127edc025b579536a1"
+      }
+    },
+    {
+      "file": "song-20250516.jpg",
+      "pixels": [
+        820,
+        1054
+      ],
+      "sha256": "8d2bc7931676de556bb4596d10ae1e768cae3f1048136781c8ade9450cda79f5",
+      "garden": "song",
+      "title": "春季卫星影像",
+      "kind": "卫星",
+      "date": "2025-05-16",
+      "dating": "卫星采集",
+      "note": "正北朝上。从圆形广场向两侧看弧形宿舍，再对照蓝顶体育馆和运动场的位置。",
+      "source": "https://www.arcgis.com/home/item.html?id=929ed51e5c11448c8ff82ef637bf42d6",
+      "source_label": "Wayback 归档图层",
+      "attribution": "Esri World Imagery / Vantor, WorldView-2",
+      "evidence": "图幅中心的影像元数据标明采集日和 0.5 米源分辨率。",
+      "bbox_crs": "EPSG:3857",
+      "extent_and_source_metadata": {
+        "release": {
+          "itemID": "929ed51e5c11448c8ff82ef637bf42d6",
+          "itemTitle": "World Imagery (Wayback 2025-12-18)",
+          "itemURL": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/{level}/{row}/{col}",
+          "metadataLayerUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r12/MapServer",
+          "metadataLayerItemID": "664b3448e36641628dc43c67b943e8c6",
+          "layerIdentifier": "WB_2025_R12"
+        },
+        "center_attribution": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r12/MapServer/5/query?geometry=12637733.430891426%2C4140056.454748751&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json",
+          "records": [
+            {
+              "OBJECTID": 2271519,
+              "Shape_Length": 136775.46105644564,
+              "Shape_Area": 641351063.5,
+              "SRC_DATE": 20250516,
+              "SRC_RES": 0.5,
+              "SRC_ACC": 8.47,
+              "SAMP_RES": 0.3,
+              "SRC_DESC": "WV02",
+              "MinMapLevel": 16,
+              "MaxMapLevel": 19,
+              "NICE_NAME": "Vivid Advanced",
+              "DrawOrder": 80,
+              "SRC_DATE2": 1747353600000,
+              "NICE_DESC": "Vantor",
+              "BlockName": "DYNAMIC_ESRI_Zhengzhou_25Q2",
+              "ReleaseName": "Raster Basemaps 2025.R07"
+            }
+          ]
+        },
+        "tiles": [
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103988/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103988/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103988/213740",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103988/213741",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103989/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103989/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103989/213740",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103989/213741",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103990/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103990/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103990/213740",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103990/213741",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103991/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103991/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103991/213740",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103991/213741",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103992/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103992/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103992/213740",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103992/213741"
+        ],
+        "pixels": [
+          820,
+          1054
+        ],
+        "zoom": 18,
+        "bbox3857": [
+          12637488.55193761,
+          4139741.6687754747,
+          12637978.226650063,
+          4140371.079930261
+        ]
+      }
+    },
+    {
+      "file": "song-aerial-172.jpg",
+      "pixels": [
+        852,
+        480
+      ],
+      "sha256": "c46b6244da88f2e24bc18c6801ca9e997abf6e918fc77d4af0f36ba0edb1308c",
+      "garden": "song",
+      "title": "松园和北侧运动场",
+      "kind": "航拍视频帧",
+      "date": "2024-05-12",
+      "dating": "视频发布",
+      "time": "02:52",
+      "seconds": 172,
+      "note": "横向看宿舍围合、圆形广场及远处运动场，适合先对齐建筑组团。",
+      "source": "https://www.bilibili.com/video/BV1nZ42177Bx/?t=172",
+      "source_label": "播放此处",
+      "attribution": "哔哩哔哩 · 校园纪念坊",
+      "evidence": "片名《郑州大学 #郑州#211#航拍大学第80期》。拍摄日未标。"
+    },
+    {
+      "file": "song-aerial-181.jpg",
+      "pixels": [
+        852,
+        480
+      ],
+      "sha256": "bd2d3bc544f9242fdd91d051d28fa04a4fb0d5899bd98157fda2257b9fdfd5f9",
+      "garden": "song",
+      "title": "圆形广场与弧形楼",
+      "kind": "航拍视频帧",
+      "date": "2024-05-12",
+      "dating": "视频发布",
+      "time": "03:01",
+      "seconds": 181,
+      "note": "广场在近景。两侧楼翼的弧度、层间水平线和后方蓝顶体育馆可交叉定位。",
+      "source": "https://www.bilibili.com/video/BV1nZ42177Bx/?t=181",
+      "source_label": "播放此处",
+      "attribution": "哔哩哔哩 · 校园纪念坊",
+      "evidence": "片名《郑州大学 #郑州#211#航拍大学第80期》。拍摄日未标。"
+    },
+    {
+      "file": "song-snow.jpg",
+      "pixels": [
+        900,
+        599
+      ],
+      "sha256": "d8928bb25d0b2a4be8faad1eaac3e94c69794bff77bcd5b8da4139a6dc26e204",
+      "garden": "song",
+      "title": "雪后的弧形宿舍与广场",
+      "kind": "高位实景照片",
+      "date": "2026-01-20",
+      "dating": "报道发布",
+      "note": "从运动场一侧看向圆形广场，近景可读出红色山墙、窗带和屋顶轮廓，远处可与圆形体育馆对位。",
+      "source": "https://wap.zhengguannews.cn/html/zgh/383482.html",
+      "original_image": "https://media.zhengguannews.cn/picture/catch/202601/201419033931233.jpeg?x-oss-process=style/newsdetail",
+      "source_label": "原报道",
+      "attribution": "正观号 · 家有考生升学帮",
+      "evidence": "报道为当月雪景，单张拍摄日及拍摄设备未注明。"
+    },
+    {
+      "file": "ju-20260111.jpg",
+      "pixels": [
+        736,
+        350
+      ],
+      "sha256": "0c08d14008b742502f6bcfc8a939875020a07b224a945f8d867ee6dbe460258c",
+      "garden": "ju",
+      "title": "冬季卫星影像",
+      "kind": "卫星",
+      "date": "2026-01-11",
+      "dating": "卫星采集",
+      "note": "正北朝上。圆形体育馆北侧。对照宿舍长翼、折线形楼体和西侧长条建筑。",
+      "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12637471.272%2C4139549.615%2C12637912.573%2C4139759.342&bboxSR=3857&imageSR=3857&size=736%2C350&format=jpg&f=image",
+      "source_label": "原图服务",
+      "attribution": "Esri World Imagery / Vantor, WorldView-2",
+      "evidence": "图幅中心及四角的影像元数据标明采集日和 0.5 米源分辨率。",
+      "bbox_crs": "EPSG:3857",
+      "extent_and_source_metadata": {
+        "area": "菊园",
+        "file": "ju.jpg",
+        "size": [
+          736,
+          350
+        ],
+        "bbox3857": [
+          12637471.2724066,
+          4139549.61501142,
+          12637912.572522724,
+          4139759.341799281
+        ],
+        "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12637471.272%2C4139549.615%2C12637912.573%2C4139759.342&bboxSR=3857&imageSR=3857&size=736%2C350&format=jpg&f=image",
+        "service": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "citation_center_and_corners": [
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637691.922%2C4139654.478&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637471.272%2C4139759.342&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637912.573%2C4139759.342&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637471.272%2C4139549.615&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637912.573%2C4139549.615&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          }
+        ],
+        "sha256": "0c08d14008b742502f6bcfc8a939875020a07b224a945f8d867ee6dbe460258c"
+      }
+    },
+    {
+      "file": "ju-20250516.jpg",
+      "pixels": [
+        739,
+        352
+      ],
+      "sha256": "d889b465859b5412f30b4bbb2b4785ee4764a0bc0b0124b5ea482564db1e3eaa",
+      "garden": "ju",
+      "title": "春季卫星影像",
+      "kind": "卫星",
+      "date": "2025-05-16",
+      "dating": "卫星采集",
+      "note": "正北朝上。圆形体育馆北侧。对照宿舍长翼、折线形楼体和西侧长条建筑。",
+      "source": "https://www.arcgis.com/home/item.html?id=929ed51e5c11448c8ff82ef637bf42d6",
+      "source_label": "Wayback 归档图层",
+      "attribution": "Esri World Imagery / Vantor, WorldView-2",
+      "evidence": "图幅中心的影像元数据标明采集日和 0.5 米源分辨率。",
+      "bbox_crs": "EPSG:3857",
+      "extent_and_source_metadata": {
+        "release": {
+          "itemID": "929ed51e5c11448c8ff82ef637bf42d6",
+          "itemTitle": "World Imagery (Wayback 2025-12-18)",
+          "itemURL": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/{level}/{row}/{col}",
+          "metadataLayerUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r12/MapServer",
+          "metadataLayerItemID": "664b3448e36641628dc43c67b943e8c6",
+          "layerIdentifier": "WB_2025_R12"
+        },
+        "center_attribution": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r12/MapServer/5/query?geometry=12637691.922464663%2C4139654.478405351&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json",
+          "records": [
+            {
+              "OBJECTID": 2271519,
+              "Shape_Length": 136775.46105644564,
+              "Shape_Area": 641351063.5,
+              "SRC_DATE": 20250516,
+              "SRC_RES": 0.5,
+              "SRC_ACC": 8.47,
+              "SAMP_RES": 0.3,
+              "SRC_DESC": "WV02",
+              "MinMapLevel": 16,
+              "MaxMapLevel": 19,
+              "NICE_NAME": "Vivid Advanced",
+              "DrawOrder": 80,
+              "SRC_DATE2": 1747353600000,
+              "NICE_DESC": "Vantor",
+              "BlockName": "DYNAMIC_ESRI_Zhengzhou_25Q2",
+              "ReleaseName": "Raster Basemaps 2025.R07"
+            }
+          ]
+        },
+        "tiles": [
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103992/213737",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103992/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103992/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103992/213740",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103993/213737",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103993/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103993/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103993/213740"
+        ],
+        "pixels": [
+          739,
+          352
+        ],
+        "zoom": 18,
+        "bbox3857": [
+          12637471.234173391,
+          4139549.381876195,
+          12637912.53857888,
+          4139759.58370398
+        ]
+      }
+    },
+    {
+      "file": "ju-aerial-109.jpg",
+      "pixels": [
+        852,
+        480
+      ],
+      "sha256": "8432e1608321f8063108c3ee8fc791e57d3f3b183f1eb93816d560812005dc4b",
+      "garden": "ju",
+      "title": "菊园与圆形体育馆",
+      "kind": "航拍视频帧",
+      "date": "2024-05-12",
+      "dating": "视频发布",
+      "time": "01:49",
+      "seconds": 109,
+      "note": "圆馆及红色球场以北的近侧宿舍为菊园，后方还能看到松园。适合辨别两园相邻关系。",
+      "source": "https://www.bilibili.com/video/BV1nZ42177Bx/?t=109",
+      "source_label": "播放此处",
+      "attribution": "哔哩哔哩 · 校园纪念坊",
+      "evidence": "片名《郑州大学 #郑州#211#航拍大学第80期》。拍摄日未标。"
+    },
+    {
+      "file": "he-20260111.jpg",
+      "pixels": [
+        845,
+        663
+      ],
+      "sha256": "0e7a78299a7f65f7f08c72fece606830dfc067ef0dbea8e0cd4c7f811b0c195d",
+      "garden": "he",
+      "title": "冬季卫星影像",
+      "kind": "卫星",
+      "date": "2026-01-11",
+      "dating": "卫星采集",
+      "note": "正北朝上。本源体育场南侧，以相邻球场、宿舍之间的绿地和园内扇形广场定位。",
+      "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12637401.363%2C4138658.276%2C12637908.203%2C4139055.883&bboxSR=3857&imageSR=3857&size=845%2C663&format=jpg&f=image",
+      "source_label": "原图服务",
+      "attribution": "Esri World Imagery / Vantor, WorldView-2",
+      "evidence": "图幅中心及四角的影像元数据标明采集日和 0.5 米源分辨率。",
+      "bbox_crs": "EPSG:3857",
+      "extent_and_source_metadata": {
+        "area": "荷园",
+        "file": "he.jpg",
+        "size": [
+          845,
+          663
+        ],
+        "bbox3857": [
+          12637401.363477314,
+          4138658.2761630104,
+          12637908.203214644,
+          4139055.8831983306
+        ],
+        "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12637401.363%2C4138658.276%2C12637908.203%2C4139055.883&bboxSR=3857&imageSR=3857&size=845%2C663&format=jpg&f=image",
+        "service": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "citation_center_and_corners": [
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637654.783%2C4138857.080&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637401.363%2C4139055.883&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637908.203%2C4139055.883&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637401.363%2C4138658.276&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637908.203%2C4138658.276&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          }
+        ],
+        "sha256": "0e7a78299a7f65f7f08c72fece606830dfc067ef0dbea8e0cd4c7f811b0c195d"
+      }
+    },
+    {
+      "file": "he-20250516.jpg",
+      "pixels": [
+        849,
+        666
+      ],
+      "sha256": "e4774cb6118e74400c20fc62176a95104c96899f8a70845b7236193d2f1e38cb",
+      "garden": "he",
+      "title": "春季卫星影像",
+      "kind": "卫星",
+      "date": "2025-05-16",
+      "dating": "卫星采集",
+      "note": "正北朝上。本源体育场南侧，以相邻球场、宿舍之间的绿地和园内扇形广场定位。",
+      "source": "https://www.arcgis.com/home/item.html?id=929ed51e5c11448c8ff82ef637bf42d6",
+      "source_label": "Wayback 归档图层",
+      "attribution": "Esri World Imagery / Vantor, WorldView-2",
+      "evidence": "图幅中心的影像元数据标明采集日和 0.5 米源分辨率。",
+      "bbox_crs": "EPSG:3857",
+      "extent_and_source_metadata": {
+        "release": {
+          "itemID": "929ed51e5c11448c8ff82ef637bf42d6",
+          "itemTitle": "World Imagery (Wayback 2025-12-18)",
+          "itemURL": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/{level}/{row}/{col}",
+          "metadataLayerUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r12/MapServer",
+          "metadataLayerItemID": "664b3448e36641628dc43c67b943e8c6",
+          "layerIdentifier": "WB_2025_R12"
+        },
+        "center_attribution": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r12/MapServer/5/query?geometry=12637654.783345979%2C4138857.0796806705&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json",
+          "records": [
+            {
+              "OBJECTID": 2271519,
+              "Shape_Length": 136775.46105644564,
+              "Shape_Area": 641351063.5,
+              "SRC_DATE": 20250516,
+              "SRC_RES": 0.5,
+              "SRC_ACC": 8.47,
+              "SAMP_RES": 0.3,
+              "SRC_DESC": "WV02",
+              "MinMapLevel": 16,
+              "MaxMapLevel": 19,
+              "NICE_NAME": "Vivid Advanced",
+              "DrawOrder": 80,
+              "SRC_DATE2": 1747353600000,
+              "NICE_DESC": "Vantor",
+              "BlockName": "DYNAMIC_ESRI_Zhengzhou_25Q2",
+              "ReleaseName": "Raster Basemaps 2025.R07"
+            }
+          ]
+        },
+        "tiles": [
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103997/213737",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103997/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103997/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103997/213740",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103998/213737",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103998/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103998/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103998/213740",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103999/213737",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103999/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103999/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103999/213740"
+        ],
+        "pixels": [
+          849,
+          666
+        ],
+        "zoom": 18,
+        "bbox3857": [
+          12637401.365952224,
+          4138658.412765246,
+          12637908.358428895,
+          4139056.1241780426
+        ]
+      }
+    },
+    {
+      "file": "he-aerial-082.jpg",
+      "pixels": [
+        852,
+        480
+      ],
+      "sha256": "ea7861b83bf7eb25242d2336685d20cd49e21821b6a412c7396808ce45bb6484",
+      "garden": "he",
+      "title": "荷园学生宿舍",
+      "kind": "航拍视频帧",
+      "date": "2024-05-12",
+      "dating": "视频发布",
+      "time": "01:22",
+      "seconds": 82,
+      "note": "视频直接标注“荷园学生宿舍”。能看见成排红白楼体、间隔绿带和毗邻的球场。",
+      "source": "https://www.bilibili.com/video/BV1nZ42177Bx/?t=82",
+      "source_label": "播放此处",
+      "attribution": "哔哩哔哩 · 校园纪念坊",
+      "evidence": "片名《郑州大学 #郑州#211#航拍大学第80期》。拍摄日未标。"
+    },
+    {
+      "file": "liu-20260111.jpg",
+      "pixels": [
+        925,
+        634
+      ],
+      "sha256": "f2e2ff44c486e10f469bbe3f092cc2e33254a5400d39eb6542ac6aff783a0b78",
+      "garden": "liu",
+      "title": "冬季卫星影像",
+      "kind": "卫星",
+      "date": "2026-01-11",
+      "dating": "卫星采集",
+      "note": "正北朝上。荷园以南。卫星图可看成排宿舍的屋顶、楼间空地和内部道路。",
+      "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12637353.301%2C4138291.254%2C12637908.203%2C4138671.384&bboxSR=3857&imageSR=3857&size=925%2C634&format=jpg&f=image",
+      "source_label": "原图服务",
+      "attribution": "Esri World Imagery / Vantor, WorldView-2",
+      "evidence": "图幅中心及四角的影像元数据标明采集日和 0.5 米源分辨率。",
+      "bbox_crs": "EPSG:3857",
+      "extent_and_source_metadata": {
+        "area": "柳园",
+        "file": "liu.jpg",
+        "size": [
+          925,
+          634
+        ],
+        "bbox3857": [
+          12637353.301088428,
+          4138291.2542842533,
+          12637908.203214644,
+          4138671.3840872515
+        ],
+        "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12637353.301%2C4138291.254%2C12637908.203%2C4138671.384&bboxSR=3857&imageSR=3857&size=925%2C634&format=jpg&f=image",
+        "service": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+        "citation_center_and_corners": [
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637630.752%2C4138481.319&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637353.301%2C4138671.384&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637908.203%2C4138671.384&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637353.301%2C4138291.254&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          },
+          {
+            "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637908.203%2C4138291.254&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+            "records": [
+              {
+                "OBJECTID": 5002954,
+                "SRC_DATE": 20260111,
+                "SRC_RES": 0.5,
+                "SRC_ACC": 8.47,
+                "SRC_DESC": "WV02",
+                "MinMapLevel": 12,
+                "MaxMapLevel": 19,
+                "NICE_NAME": "Vivid Advanced",
+                "DrawOrder": 80,
+                "SRC_DATE2": 1768089600000,
+                "NICE_DESC": "Vantor",
+                "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+                "ReleaseName": "Raster Basemaps 2026.R06"
+              }
+            ]
+          }
+        ],
+        "sha256": "f2e2ff44c486e10f469bbe3f092cc2e33254a5400d39eb6542ac6aff783a0b78"
+      }
+    },
+    {
+      "file": "liu-20250516.jpg",
+      "pixels": [
+        929,
+        637
+      ],
+      "sha256": "a76d00f0c11677ddde3a890a21776900d3855aba4afee78d5cb60e5246501b62",
+      "garden": "liu",
+      "title": "春季卫星影像",
+      "kind": "卫星",
+      "date": "2025-05-16",
+      "dating": "卫星采集",
+      "note": "正北朝上。荷园以南。卫星图可看成排宿舍的屋顶、楼间空地和内部道路。",
+      "source": "https://www.arcgis.com/home/item.html?id=929ed51e5c11448c8ff82ef637bf42d6",
+      "source_label": "Wayback 归档图层",
+      "attribution": "Esri World Imagery / Vantor, WorldView-2",
+      "evidence": "图幅中心的影像元数据标明采集日和 0.5 米源分辨率。",
+      "bbox_crs": "EPSG:3857",
+      "extent_and_source_metadata": {
+        "release": {
+          "itemID": "929ed51e5c11448c8ff82ef637bf42d6",
+          "itemTitle": "World Imagery (Wayback 2025-12-18)",
+          "itemURL": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/{level}/{row}/{col}",
+          "metadataLayerUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r12/MapServer",
+          "metadataLayerItemID": "664b3448e36641628dc43c67b943e8c6",
+          "layerIdentifier": "WB_2025_R12"
+        },
+        "center_attribution": {
+          "url": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2025_r12/MapServer/5/query?geometry=12637630.752151536%2C4138481.3191857524&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json",
+          "records": [
+            {
+              "OBJECTID": 2271519,
+              "Shape_Length": 136775.46105644564,
+              "Shape_Area": 641351063.5,
+              "SRC_DATE": 20250516,
+              "SRC_RES": 0.5,
+              "SRC_ACC": 8.47,
+              "SAMP_RES": 0.3,
+              "SRC_DESC": "WV02",
+              "MinMapLevel": 16,
+              "MaxMapLevel": 19,
+              "NICE_NAME": "Vivid Advanced",
+              "DrawOrder": 80,
+              "SRC_DATE2": 1747353600000,
+              "NICE_DESC": "Vantor",
+              "BlockName": "DYNAMIC_ESRI_Zhengzhou_25Q2",
+              "ReleaseName": "Raster Basemaps 2025.R07"
+            }
+          ]
+        },
+        "tiles": [
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103999/213737",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103999/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103999/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/103999/213740",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104000/213737",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104000/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104000/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104000/213740",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104001/213737",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104001/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104001/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104001/213740",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104002/213737",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104002/213738",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104002/213739",
+          "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/13192/18/104002/213740"
+        ],
+        "pixels": [
+          929,
+          637
+        ],
+        "zoom": 18,
+        "bbox3857": [
+          12637353.592809543,
+          4138291.156730907,
+          12637908.358428895,
+          4138671.550379483
+        ]
+      }
+    },
+    {
+      "file": "liu-aerial-073.jpg",
+      "pixels": [
+        852,
+        480
+      ],
+      "sha256": "802764714aa7ceae9c608985f885f702f2cc73f71b619295026b2941c2501d95",
+      "garden": "liu",
+      "title": "综合管理中心旁的柳园远景",
+      "kind": "航拍视频帧",
+      "date": "2024-05-12",
+      "dating": "视频发布",
+      "time": "01:13",
+      "seconds": 73,
+      "note": "综合管理中心右后方成排的浅红色楼群对应柳园。画面下方弧形屋顶属教学区。此角度只用于园区定位。",
+      "source": "https://www.bilibili.com/video/BV1nZ42177Bx/?t=73",
+      "source_label": "播放此处",
+      "attribution": "哔哩哔哩 · 校园纪念坊",
+      "evidence": "片名《郑州大学 #郑州#211#航拍大学第80期》。拍摄日未标。"
+    }
+  ]
+}

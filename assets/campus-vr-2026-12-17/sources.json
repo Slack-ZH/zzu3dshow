@@ -1,0 +1,647 @@
+{
+  "site": "郑州大学主校区，科学大道 100 号",
+  "checked": "2026-12-17",
+  "photography_date": null,
+  "sources": {
+    "guide": {
+      "title": "郑州大学主校区指南",
+      "author": "合金瓶子丨VR全景乡村公益行",
+      "url": "https://www.720yun.com/vr/297j57sOen9",
+      "created": "2025-05-12",
+      "updated": "2026-12-02",
+      "kind": "可旋转航拍全景，四套导航图层"
+    },
+    "matrix": {
+      "title": "郑州大学主校区高清矩阵",
+      "author": "合金瓶子丨VR全景乡村公益行",
+      "url": "https://www.720yun.com/m/cd3zda7O8iu",
+      "created": "2023-09-10",
+      "updated": "2023-10-07",
+      "kind": "可放大实景照片，五处构图"
+    },
+    "film": {
+      "title": "3D建模下的郑大",
+      "author": "郑州大学",
+      "url": "https://www.bilibili.com/video/BV1VGykBnEAY/",
+      "published": "2025-10-29",
+      "kind": "三维重建展示视频，约 25 秒"
+    }
+  },
+  "official_references": [
+    "https://www7.zzu.edu.cn/yxwz/tsxzc.htm",
+    "https://www.zzu.edu.cn/xydt.htm"
+  ],
+  "images": [
+    {
+      "group": "核心教学区",
+      "file": "teaching-south.jpg",
+      "title": "南核 1–6 号楼",
+      "observation": "1 号弧顶的分组花池、2 和 3 号楼东西两翼、平台正面大梯与上方浅蓝色连桥同框。图中东侧在左。",
+      "how_to_find": "公共区域 → 俯视并转向对应楼群，查看蓝色楼号引线",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "c6b8a7a68b166e0179330ede1a5b999b9fcb6fd51f7401b6f53c8d4a4e1a0f6b"
+    },
+    {
+      "group": "核心教学区",
+      "file": "teaching-north.jpg",
+      "title": "北核 1–6 号楼",
+      "observation": "从湖岸一侧到弧顶和平台的连续关系清楚。3 号两翼之间有横跨构件，入口大梯朝向 2 号楼间的开口。图中东侧在右。",
+      "how_to_find": "公共区域 → 俯视并转向对应楼群，查看蓝色楼号引线",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "4097728cb97bef630ae6f57b240e72a7902745663aa95830383431dfc6f62e5c"
+    },
+    {
+      "group": "核心教学区",
+      "file": "teaching-north-east.jpg",
+      "title": "北核斜视与文科园",
+      "observation": "核对 3 号两翼、跨廊顶、端部竖向构件、弧顶绿带和邻近钟楼广场的位置。",
+      "how_to_find": "公共区域 → 俯视并转向对应楼群，查看蓝色楼号引线",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "ba84d7b8245874744d70718b50bea477cbc37d6d601a31745f13b52c45650f24"
+    },
+    {
+      "group": "核心教学区",
+      "file": "college-core.jpg",
+      "title": "中核主楼正上方",
+      "observation": "中央方格采光顶、两侧长翼、临湖端两座方形屋面及其间凹部可辨。画面左为钟楼圆池，右为眉湖。",
+      "how_to_find": "院系分布 → 中核教学区",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "8e2574da26136cd51d29aca9894fbf757cbd23873e74301a6bce63754363031b"
+    },
+    {
+      "group": "核心教学区",
+      "file": "public-down.jpg",
+      "title": "南核屋顶与校史馆",
+      "observation": "近处 3 号东西翼之间的桥、4 号与弧形 1 号间的廊道，以及校史馆前场可见。",
+      "how_to_find": "公共区域 → 俯视并转向对应楼群，查看蓝色楼号引线",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "2707046c6e92afd654f081a1af3a5e33cd3d15f9d02435c186c6d9712c00bec2"
+    },
+    {
+      "group": "核心教学区",
+      "file": "public-turn5.jpg",
+      "title": "北核与文科园交界",
+      "observation": "北核外缘柱梁和屋顶花池、5 号楼、6 号楼端头与东北侧绿地可比对。",
+      "how_to_find": "公共区域 → 俯视并转向对应楼群，查看蓝色楼号引线",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "8a389301ed877334a6ecd75c588aedfaaf74e62b0f0ecdf5f747b94c0c16dfff"
+    },
+    {
+      "group": "四园楼号",
+      "file": "dorm-song.jpg",
+      "title": "松园楼号与配套",
+      "observation": "1–21 号齐全。6、7 号环抱圆形广场，蓝顶馆和北操场在后方，西侧另标快递站与餐厅。",
+      "how_to_find": "生活园区 → 左侧选择松园园区",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "ed156946e80bbf4433ecaf838399a6b0c5fc61b0d91fbc59a18a8a2ef4d6e55d",
+      "residential_area_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "group": "四园楼号",
+      "file": "dorm-ju.jpg",
+      "title": "菊园楼号与配套",
+      "observation": "1、3、4、6 号各分东、西段。2、5 号有明显折线和弧形阳台。排球场、圆馆、秋穗园餐厅共同定位。",
+      "how_to_find": "生活园区 → 左侧选择菊园园区",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "133e14369be03387ca6ba5c300ddd84ef140b0eba2c5cfa4bad77981cee7673d",
+      "residential_area_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "group": "四园楼号",
+      "file": "dorm-he.jpg",
+      "title": "荷园楼号与配套",
+      "observation": "1–13 号及西侧两餐厅在同一画面。另标 22–25 号商业街，按商用裙房单列。",
+      "how_to_find": "生活园区 → 左侧选择荷园园区",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "e64076939a5e47c74d172b0fa023dfa3c493856c298f92ac3cca8778dcbcf32b",
+      "residential_area_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "group": "四园楼号",
+      "file": "dorm-liu.jpg",
+      "title": "柳园楼号与配套",
+      "observation": "1–17、19–24 号及聚英园、风华园、快递站同框。18 号位置待核。22 号与招待所关系以校方文字作补充。",
+      "how_to_find": "生活园区 → 左侧选择柳园园区",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "f37dec95793132c7c7bdda344dd2cc8da7e6a1e97e58c637b89a3f40aedb4202",
+      "residential_area_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "group": "学院与公共建筑",
+      "file": "college-engineering.jpg",
+      "title": "工科园",
+      "observation": "机械、土木、建筑、化工与电气楼群同框。以四柱水庭和物理化学实验中心的圆环分别校正两组建筑。",
+      "how_to_find": "院系分布 → 左侧选择工科园",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "b4a66c45f4f80a41fb438f2593a0a4575fa7b9993607713b1a90e91ace6b7b26"
+    },
+    {
+      "group": "学院与公共建筑",
+      "file": "college-science.jpg",
+      "title": "理科园",
+      "observation": "可对照物理、化学、材料、数统及各实验楼，中央玻璃方亭、折廊和外部大梯的连接可见。",
+      "how_to_find": "院系分布 → 左侧选择理科园",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "cdefe61802726f583c1a4abba54fd26069429c54df0ceafbb562bed8903a2214"
+    },
+    {
+      "group": "学院与公共建筑",
+      "file": "college-arts.jpg",
+      "title": "文科园",
+      "observation": "对照院系引线与红砖院落、廊道、蓝色顶面，以及通往中轴的道路。",
+      "how_to_find": "院系分布 → 左侧选择文科园",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "17b3afb617a2444af2d965fbe80f22a372d0a520bb1daff479ba3b92ceaa6df7"
+    },
+    {
+      "group": "学院与公共建筑",
+      "file": "college-medicine.jpg",
+      "title": "医科园",
+      "observation": "可区分公共卫生学院、药学院、基础医学院与后方教学实验楼的院落。楼内 A、B 分区仍需门牌。",
+      "how_to_find": "院系分布 → 左侧选择医科园",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "f8714f4612b4ceabf684fbe928a35a97939b2817eedeb5ae7e3fa3667ac396c1"
+    },
+    {
+      "group": "学院与公共建筑",
+      "file": "297j57sOen9-home.jpg",
+      "title": "南门至校史馆中轴",
+      "observation": "南门、五星广场旁草地、综合管理中心和校史馆串联。远方可见科学大道另一侧的护理学院标签。",
+      "how_to_find": "公共区域 → 初始南望",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "b57afe6497c914f9335fec3da8a0a1d05bdb71679321d6df7c409bad8e0adde1"
+    },
+    {
+      "group": "学院与公共建筑",
+      "file": "297j57sOen9-college.jpg",
+      "title": "南核、理工楼群及柳园",
+      "observation": "从南核向南看。三组建筑由林带和道路分隔，适合对照相对位置。",
+      "how_to_find": "院系分布 → 初始视向",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "4a00ecc8a1d9451542857dd4cefb9e9cc4dd341a514d1ded9caa0569cc72d88b"
+    },
+    {
+      "group": "眉湖与体育设施",
+      "file": "teaching-around2.jpg",
+      "title": "眉湖四座桥同框",
+      "observation": "从中核向本源体育场看，四条横跨水面的桥、两岸步道、弧形铺地和入水平台同框。桥名仍按校图及地面资料逐座核对。",
+      "how_to_find": "公共区域 → 转向眉湖及场馆",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "1c1f5be5f4097adc72978cd7f1e55d135e8fded215d1db4fefce0ee43276efe5"
+    },
+    {
+      "group": "眉湖与体育设施",
+      "file": "teaching-around1.jpg",
+      "title": "南核至眉湖南段",
+      "observation": "两座桥的入岸位置、临湖道路与南核 1 号楼外缘关系清楚。",
+      "how_to_find": "公共区域 → 转向眉湖及场馆",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "4945af7d9a0a2a67387449fd0c4e34ff91274c1d58ebb17b9dd30f5623d87cd2"
+    },
+    {
+      "group": "眉湖与体育设施",
+      "file": "teaching-around3.jpg",
+      "title": "北核至眉湖北段",
+      "observation": "北侧两桥与斜向步道、绿地小径、北核端部可同时定位。",
+      "how_to_find": "公共区域 → 转向眉湖及场馆",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "d8890557027494d8f2e166f9291cb2d1d19fcac25bc2dd64cc8e36f1e96785b2"
+    },
+    {
+      "group": "眉湖与体育设施",
+      "file": "public-turn2.jpg",
+      "title": "本源体育场与中心体育馆",
+      "observation": "主看台白色屋盖、对侧低看台、两端弧道、外圈路和圆馆同框。",
+      "how_to_find": "公共区域 → 转向眉湖及场馆",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "5cc959bfe3033ad1b12df958d919d6c764a34c35f94c50251d174f0dde1d0e23"
+    },
+    {
+      "group": "眉湖与体育设施",
+      "file": "public-turn3.jpg",
+      "title": "圆馆、球场和菊园",
+      "observation": "圆形体育馆、红绿球场、围网及临湖路口可用来对照菊园南缘。",
+      "how_to_find": "公共区域 → 转向眉湖及场馆",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "5af0afeb26d9248b1244b4c8f6bce8c235efc929dcff093e772042c9a54a725f"
+    },
+    {
+      "group": "眉湖与体育设施",
+      "file": "west-field.jpg",
+      "title": "南操场西看台后方双池",
+      "observation": "两个长方形水池由浅色横向通道分开。看台中段、蓝顶建筑与两片球场可辨。实拍日未知，修缮后状态、池深及是否开放仍待核。",
+      "how_to_find": "生活园区 → 柳园园区 → 放大南操场西侧",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "9c4ea8aabbaf1169bdbdbb2519cd876c784e9f727c34fba88b2ab273d105f284"
+    },
+    {
+      "group": "校园道路",
+      "file": "bus-axis.jpg",
+      "title": "北部环线与宿舍区",
+      "observation": "红色引导线、松园和菊园站点、场馆及主干路同框。",
+      "how_to_find": "校园公交线路 → 一号环线 → 转动查看对应区域",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "f251612f4827fdc71602551eb847773b850456881c128aefd3d551ffb2285f7f"
+    },
+    {
+      "group": "校园道路",
+      "file": "bus-line1.jpg",
+      "title": "中核和图书馆路口",
+      "observation": "核对沿线拐点与钟楼广场、图书馆及教学区的相对位置。",
+      "how_to_find": "校园公交线路 → 一号环线 → 转动查看对应区域",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "3a5e410bd8d348021678346384ff8a894a2a69636e31bee7a576705f1b8962d8"
+    },
+    {
+      "group": "校园道路",
+      "file": "bus-line2.jpg",
+      "title": "体育场与湖岸路段",
+      "observation": "场馆前的路线、站位与桥头关系可见。红线表示导航路径，路缘以无覆盖实景为准。",
+      "how_to_find": "校园公交线路 → 一号环线 → 转动查看对应区域",
+      "source": "guide",
+      "link": "https://www.720yun.com/vr/297j57sOen9",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "e34d3060ca7ee0c7e5f6e42430d2bb8cb5f7e8c85e63f5ebf7f20f5c6789adb6"
+    },
+    {
+      "group": "高清航拍对照",
+      "file": "cd3zda7O8iu-main-zoom.jpg",
+      "title": "南核弧顶外侧",
+      "observation": "沿弧线看连续外墙、凸出的竖向构件、屋顶绿带与低端梁架。",
+      "how_to_find": "从下方缩略图切换并滚轮放大",
+      "source": "matrix",
+      "link": "https://www.720yun.com/m/cd3zda7O8iu?scene_id=68347",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "ad33fbe50534ae2eae339d2b50643867fe798151daad573a2d17c377ae66a81c"
+    },
+    {
+      "group": "高清航拍对照",
+      "file": "cd3zda7O8iu-library-zoom.jpg",
+      "title": "图书馆屋顶及入口广场",
+      "observation": "可见中央深色顶面、侧翼和广场两侧规则树阵，供体块对照。",
+      "how_to_find": "从下方缩略图切换并滚轮放大",
+      "source": "matrix",
+      "link": "https://www.720yun.com/m/cd3zda7O8iu?scene_id=68952",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "16890f9afcccd2ef5d1c7e3617263ae73e883cd0100abd9a3c80940af0c26ee5"
+    },
+    {
+      "group": "高清航拍对照",
+      "file": "cd3zda7O8iu-stadium-zoom.jpg",
+      "title": "本源体育场斜视",
+      "observation": "可和指南的高位图对照两侧看台高度、外圈入口和圆馆相对位置。",
+      "how_to_find": "从下方缩略图切换并滚轮放大",
+      "source": "matrix",
+      "link": "https://www.720yun.com/m/cd3zda7O8iu?scene_id=68947",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "d5a9b92df3e078810430366fcccba1cf9ea934695d98c2b316e4dc0fe2941bd9"
+    },
+    {
+      "group": "高清航拍对照",
+      "file": "cd3zda7O8iu-south-zoom.jpg",
+      "title": "荷园与柳园",
+      "observation": "与两张带楼号图对照，可读出高低楼翼和一侧浅色长楼的轮廓。",
+      "how_to_find": "从下方缩略图切换并滚轮放大",
+      "source": "matrix",
+      "link": "https://www.720yun.com/m/cd3zda7O8iu?scene_id=68948",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "7500a9db01759f83a0f819fa66cf890c8dcba36eec5d256fb6e96c5c2948612f"
+    },
+    {
+      "group": "高清航拍对照",
+      "file": "cd3zda7O8iu-north-zoom.jpg",
+      "title": "菊园与松园",
+      "observation": "近处菊园有多段折线楼栋，远处可见松园弧形楼和蓝顶馆。",
+      "how_to_find": "从下方缩略图切换并滚轮放大",
+      "source": "matrix",
+      "link": "https://www.720yun.com/m/cd3zda7O8iu?scene_id=68949",
+      "seconds": null,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "5a724fd22974859b1f8d904f3e51cbc403b8b2bcd56b3ba203ab2f53bb93c269"
+    },
+    {
+      "group": "郑州大学三维展示",
+      "file": "zzu-03.jpg",
+      "title": "点云视图与钟楼轴线",
+      "observation": "沿主轴观察塔身、圆池和中核中央高体量。",
+      "how_to_find": "约 00:01.5",
+      "source": "film",
+      "link": "https://www.bilibili.com/video/BV1VGykBnEAY/?t=1",
+      "seconds": 1.5,
+      "dimensions": [
+        852,
+        480
+      ],
+      "sha256": "cb10b817dd432bacc94c97f965aaebf18ae8928a89ecfdbc5be54db87fa428b3"
+    },
+    {
+      "group": "郑州大学三维展示",
+      "file": "zzu-09.jpg",
+      "title": "钟楼与中核正面",
+      "observation": "圆池十字步道、入口大梯、两侧高墙和上方横向连体同轴。",
+      "how_to_find": "约 00:04.5",
+      "source": "film",
+      "link": "https://www.bilibili.com/video/BV1VGykBnEAY/?t=4",
+      "seconds": 4.5,
+      "dimensions": [
+        852,
+        480
+      ],
+      "sha256": "edd9ec148420a26ca4c501fc6b58785c7623e8acc43fa1c97ccad58c80c70028"
+    },
+    {
+      "group": "郑州大学三维展示",
+      "file": "zzu-14.jpg",
+      "title": "钟楼顶部与相邻教学楼",
+      "observation": "塔身校训面、顶部空隙及相邻侧面的关系清楚。",
+      "how_to_find": "约 00:07.0",
+      "source": "film",
+      "link": "https://www.bilibili.com/video/BV1VGykBnEAY/?t=7",
+      "seconds": 7.0,
+      "dimensions": [
+        852,
+        480
+      ],
+      "sha256": "791ec865c1e3fb545e2dccfaf62496c6c98849810ec119fc31dbeeb2ff757aec"
+    },
+    {
+      "group": "郑州大学三维展示",
+      "file": "zzu-26.jpg",
+      "title": "中核弧形窗带",
+      "observation": "画面正中为弧形窗带与两侧实墙，钟楼露出于屋顶之后。",
+      "how_to_find": "约 00:13.0",
+      "source": "film",
+      "link": "https://www.bilibili.com/video/BV1VGykBnEAY/?t=13",
+      "seconds": 13.0,
+      "dimensions": [
+        852,
+        480
+      ],
+      "sha256": "4b794d2819a4b423afdb2d4c7fe09a638aa08390cb4e5d477bc8d06e5e005576"
+    },
+    {
+      "group": "郑州大学三维展示",
+      "file": "zzu-33.jpg",
+      "title": "圆池、钟楼与图书馆",
+      "observation": "反向看十字步道、圆池与图书馆，远景有重建变形。",
+      "how_to_find": "约 00:16.5",
+      "source": "film",
+      "link": "https://www.bilibili.com/video/BV1VGykBnEAY/?t=16",
+      "seconds": 16.5,
+      "dimensions": [
+        852,
+        480
+      ],
+      "sha256": "1801b0c1d2ba9f29130fa47b0a87bfce4957a45de5e23f8fb07cd3e700e42c24"
+    },
+    {
+      "group": "郑州大学三维展示",
+      "file": "zzu-40.jpg",
+      "title": "点云侧视",
+      "observation": "对照钟楼、圆池及后方教学楼组团的相对朝向。",
+      "how_to_find": "约 00:20.0",
+      "source": "film",
+      "link": "https://www.bilibili.com/video/BV1VGykBnEAY/?t=20",
+      "seconds": 20.0,
+      "dimensions": [
+        852,
+        480
+      ],
+      "sha256": "e2c9e1213ff72a04d252de23c8636ebb3b74f6b9c538687f0e5aad86f0cfa169"
+    }
+  ]
+}
