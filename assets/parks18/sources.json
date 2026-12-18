@@ -1,0 +1,296 @@
+{
+  "campusMap": "https://www.zzu.edu.cn/xydt.htm",
+  "mapFile": "assets/campus-map.jpg",
+  "labelledAerials": "https://www.720yun.com/vr/297j57sOen9",
+  "otherViews": "https://www.720yun.com/m/cd3zda7O8iu",
+  "aerialSourceFile": "assets/campus-vr-2026-12-17/sources.json",
+  "satellite": [
+    {
+      "file": "ju-south.jpg",
+      "area": [
+        245,
+        421,
+        340,
+        489
+      ],
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12637484.380%2C4139344.258%2C12637899.465%2C4139641.370&bboxSR=3857&imageSR=3857&size=865%2C619&format=jpg&f=image",
+      "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "size": [
+        865,
+        619
+      ],
+      "sha256": "2311e2a81aff2e9e6d3d8bdb4b7e429152a0b750a8b5be2ba7aee4aea7454f5a",
+      "citationQuery": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637691.922%2C4139492.814&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "center": [
+        {
+          "OBJECTID": 4975944,
+          "SRC_DATE": 20260111,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1768089600000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+          "ReleaseName": "Raster Basemaps 2026.R06"
+        }
+      ]
+    },
+    {
+      "file": "humanities.jpg",
+      "area": [
+        425,
+        436,
+        520,
+        500
+      ],
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12638270.856%2C4139296.195%2C12638685.940%2C4139575.831&bboxSR=3857&imageSR=3857&size=865%2C583&format=jpg&f=image",
+      "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "size": [
+        865,
+        583
+      ],
+      "sha256": "2a29708365c624f5c0ea5673aa3763e528bc18114ea90823fa8eabcbd918d3cc",
+      "citationQuery": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12638478.398%2C4139436.013&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "center": [
+        {
+          "OBJECTID": 4975944,
+          "SRC_DATE": 20260111,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1768089600000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+          "ReleaseName": "Raster Basemaps 2026.R06"
+        }
+      ]
+    },
+    {
+      "file": "science.jpg",
+      "area": [
+        421,
+        546,
+        517,
+        649
+      ],
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12638253.379%2C4138645.168%2C12638672.832%2C4139095.207&bboxSR=3857&imageSR=3857&size=874%2C938&format=jpg&f=image",
+      "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "size": [
+        874,
+        938
+      ],
+      "sha256": "25b6d4405ff24b09e33add63a5b6380c3fadda11e2dd2dba076f319a2482e4d4",
+      "citationQuery": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12638463.105%2C4138870.188&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "center": [
+        {
+          "OBJECTID": 4975944,
+          "SRC_DATE": 20260111,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1768089600000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+          "ReleaseName": "Raster Basemaps 2026.R06"
+        }
+      ]
+    },
+    {
+      "file": "engineering.jpg",
+      "area": [
+        401,
+        648,
+        521,
+        741
+      ],
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12638165.992%2C4138243.192%2C12638690.309%2C4138649.538&bboxSR=3857&imageSR=3857&size=1092%2C847&format=jpg&f=image",
+      "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "size": [
+        1092,
+        847
+      ],
+      "sha256": "ea4fc0b79205173ffa639b49d8e8186e143d9d7142c7ec268f68365632196a04",
+      "citationQuery": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12638428.151%2C4138446.365&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "center": [
+        {
+          "OBJECTID": 4975944,
+          "SRC_DATE": 20260111,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1768089600000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+          "ReleaseName": "Raster Basemaps 2026.R06"
+        }
+      ]
+    },
+    {
+      "file": "medicine.jpg",
+      "area": [
+        386,
+        219,
+        490,
+        327
+      ],
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12638100.453%2C4140052.085%2C12638554.861%2C4140523.971&bboxSR=3857&imageSR=3857&size=947%2C983&format=jpg&f=image",
+      "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "size": [
+        947,
+        983
+      ],
+      "sha256": "5905bf4354b25089abe1b8ce082387e17f967560ace63549c9087f8ec72393ba",
+      "citationQuery": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12638327.657%2C4140288.028&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+      "center": [
+        {
+          "OBJECTID": 4975944,
+          "SRC_DATE": 20260111,
+          "SRC_RES": 0.5,
+          "SRC_ACC": 8.47,
+          "SRC_DESC": "WV02",
+          "MinMapLevel": 12,
+          "MaxMapLevel": 19,
+          "NICE_NAME": "Vivid Advanced",
+          "DrawOrder": 80,
+          "SRC_DATE2": 1768089600000,
+          "NICE_DESC": "Vantor",
+          "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+          "ReleaseName": "Raster Basemaps 2026.R06"
+        }
+      ]
+    }
+  ],
+  "officialImages": [
+    {
+      "key": "jzxy-0",
+      "page": "https://ao.zzu.edu.cn/yxzy/lglyx/jzxy.htm",
+      "title": "智慧建筑与城乡规划学院-郑州大学招生网",
+      "image": "https://ao.zzu.edu.cn/__local/B/4F/7F/80B841416CFA4BBDC7B107C05AD_BF5C42FD_26297.jpg",
+      "pixels": [
+        1200,
+        421
+      ],
+      "format": "JPEG",
+      "sha256": "18a8db0f12c810179632230479e27a915972c09fd0d743370e27cb51dcc7cb01",
+      "file": "jzxy-0.jpg"
+    },
+    {
+      "key": "xwycbxy-0",
+      "page": "https://ao.zzu.edu.cn/yxzy/rwlyx/xwycbxy.htm",
+      "title": "新闻与传播学院-郑州大学招生网",
+      "image": "https://ao.zzu.edu.cn/__local/2/2D/27/726EE81BB44E2D48F76966EF8CE_305D3500_3148E.jpeg",
+      "pixels": [
+        1254,
+        836
+      ],
+      "format": "JPEG",
+      "sha256": "8e46d49de52037571eee4f8be4660ebad76e96b551bfff8a63361296829ddb0d",
+      "file": "xwycbxy-0.jpg"
+    },
+    {
+      "key": "yxy-0",
+      "page": "https://ao.zzu.edu.cn/yxzy/hnyxy/yxy.htm",
+      "title": "药学院-郑州大学招生网",
+      "image": "https://ao.zzu.edu.cn/__local/E/90/D9/43BE05A968B72127ADBB9E6DC9A_19C14661_2C679.jpeg",
+      "pixels": [
+        1102,
+        1107
+      ],
+      "format": "JPEG",
+      "sha256": "b35a572e2728f52cf580beb50d6bd4f4fda9f31f5ab00dc65dc6c5f4c645daba",
+      "file": "yxy-0.jpg"
+    },
+    {
+      "key": "phys-7",
+      "page": "https://www5.zzu.edu.cn/wuli/",
+      "title": "物理学院",
+      "image": "https://www5.zzu.edu.cn/wuli/dfiles/11240/wuli/wuli2023/img/banner01.jpg",
+      "pixels": [
+        1200,
+        365
+      ],
+      "format": "JPEG",
+      "sha256": "9ee733de0eb4790ae1a6051186fa2b5407fd41b7ecf44ed09ef72e0a89eca9ab",
+      "file": "phys-7.jpg"
+    },
+    {
+      "key": "phys-9",
+      "page": "https://www5.zzu.edu.cn/wuli/",
+      "title": "物理学院",
+      "image": "https://www5.zzu.edu.cn/wuli/dfiles/11240/wuli/wuli2023/img/banner03.jpg",
+      "pixels": [
+        1200,
+        365
+      ],
+      "format": "JPEG",
+      "sha256": "482ac665357b002517e5d755b3556dda20f05373039a99d9c8745d2f0574566d",
+      "file": "phys-9.jpg"
+    }
+  ],
+  "method": "按校图公共坐标手工描图，按卫星屋面和斜航拍调整。卫星图中心来源日期仅针对该点。院楼高度、窗格和设备间距为估计。原始参考照片仅作核对。",
+  "locations": {
+    "juSouth": {
+      "reference": [
+        "ju-south.jpg",
+        "dorm-ju.jpg",
+        "cd3zda7O8iu-stadium-zoom.jpg"
+      ],
+      "observed": "校图分区，排球 5+5，篮球 4+5，网球 3×3，圆馆两侧配楼，屋面八组成对短板。",
+      "estimated": "配楼职能界线、网灯排布、器材尺寸、健体路南棚体。"
+    },
+    "engineeringPark": {
+      "reference": [
+        "engineering.jpg",
+        "college-engineering.jpg",
+        "jzxy-0.jpg",
+        "engineering-four-pillars-front.jpg"
+      ],
+      "observed": "西侧环庭及斜翼，东侧化工、建筑、土木、机械横翼及东边短翼，黄色端墙与中间四柱双池。",
+      "estimated": "按两楼间隙放置庭院核心，东西向落点、廊桥端点与尺度待测。"
+    },
+    "sciencePark": {
+      "reference": [
+        "science.jpg",
+        "college-science.jpg",
+        "phys-9.jpg",
+        "phys-7.jpg"
+      ],
+      "observed": "砖红折翼、浅色端墙、庭院方亭、斜廊、实验楼屋面。",
+      "estimated": "西南翼归属和大台阶共用关系留待核实。"
+    },
+    "humanitiesPark": {
+      "reference": [
+        "humanities.jpg",
+        "college-arts.jpg",
+        "xwycbxy-0.jpg"
+      ],
+      "observed": "围合院落、分段蓝棚与中央台地，保留文新、商院、美术已定位入口。",
+      "estimated": "法学院独立门头未作校园定位。"
+    },
+    "medicinePark": {
+      "reference": [
+        "medicine.jpg",
+        "college-medicine.jpg",
+        "yxy-0.jpg"
+      ],
+      "observed": "北侧实验楼、斜切端头、浅黄窄窗、蓝色雨棚、校医院和基因测序中心。",
+      "estimated": "药学院与公卫入口照片未确定具体门位，保留独立研究。"
+    }
+  }
+}

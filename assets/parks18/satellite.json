@@ -1,0 +1,172 @@
+[
+  {
+    "file": "ju-south.jpg",
+    "area": [
+      245,
+      421,
+      340,
+      489
+    ],
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12637484.380%2C4139344.258%2C12637899.465%2C4139641.370&bboxSR=3857&imageSR=3857&size=865%2C619&format=jpg&f=image",
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "size": [
+      865,
+      619
+    ],
+    "sha256": "2311e2a81aff2e9e6d3d8bdb4b7e429152a0b750a8b5be2ba7aee4aea7454f5a",
+    "citationQuery": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12637691.922%2C4139492.814&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+    "center": [
+      {
+        "OBJECTID": 4975944,
+        "SRC_DATE": 20260111,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1768089600000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+        "ReleaseName": "Raster Basemaps 2026.R06"
+      }
+    ]
+  },
+  {
+    "file": "humanities.jpg",
+    "area": [
+      425,
+      436,
+      520,
+      500
+    ],
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12638270.856%2C4139296.195%2C12638685.940%2C4139575.831&bboxSR=3857&imageSR=3857&size=865%2C583&format=jpg&f=image",
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "size": [
+      865,
+      583
+    ],
+    "sha256": "2a29708365c624f5c0ea5673aa3763e528bc18114ea90823fa8eabcbd918d3cc",
+    "citationQuery": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12638478.398%2C4139436.013&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+    "center": [
+      {
+        "OBJECTID": 4975944,
+        "SRC_DATE": 20260111,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1768089600000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+        "ReleaseName": "Raster Basemaps 2026.R06"
+      }
+    ]
+  },
+  {
+    "file": "science.jpg",
+    "area": [
+      421,
+      546,
+      517,
+      649
+    ],
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12638253.379%2C4138645.168%2C12638672.832%2C4139095.207&bboxSR=3857&imageSR=3857&size=874%2C938&format=jpg&f=image",
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "size": [
+      874,
+      938
+    ],
+    "sha256": "25b6d4405ff24b09e33add63a5b6380c3fadda11e2dd2dba076f319a2482e4d4",
+    "citationQuery": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12638463.105%2C4138870.188&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+    "center": [
+      {
+        "OBJECTID": 4975944,
+        "SRC_DATE": 20260111,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1768089600000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+        "ReleaseName": "Raster Basemaps 2026.R06"
+      }
+    ]
+  },
+  {
+    "file": "engineering.jpg",
+    "area": [
+      401,
+      648,
+      521,
+      741
+    ],
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12638165.992%2C4138243.192%2C12638690.309%2C4138649.538&bboxSR=3857&imageSR=3857&size=1092%2C847&format=jpg&f=image",
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "size": [
+      1092,
+      847
+    ],
+    "sha256": "ea4fc0b79205173ffa639b49d8e8186e143d9d7142c7ec268f68365632196a04",
+    "citationQuery": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12638428.151%2C4138446.365&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+    "center": [
+      {
+        "OBJECTID": 4975944,
+        "SRC_DATE": 20260111,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1768089600000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+        "ReleaseName": "Raster Basemaps 2026.R06"
+      }
+    ]
+  },
+  {
+    "file": "medicine.jpg",
+    "area": [
+      386,
+      219,
+      490,
+      327
+    ],
+    "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=12638100.453%2C4140052.085%2C12638554.861%2C4140523.971&bboxSR=3857&imageSR=3857&size=947%2C983&format=jpg&f=image",
+    "source": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "size": [
+      947,
+      983
+    ],
+    "sha256": "5905bf4354b25089abe1b8ce082387e17f967560ace63549c9087f8ec72393ba",
+    "citationQuery": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/4/query?geometry=12638327.657%2C4140288.028&geometryType=esriGeometryPoint&inSR=3857&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=pjson",
+    "center": [
+      {
+        "OBJECTID": 4975944,
+        "SRC_DATE": 20260111,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid Advanced",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1768089600000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_Zhengzhou_26Q2",
+        "ReleaseName": "Raster Basemaps 2026.R06"
+      }
+    ]
+  }
+]
