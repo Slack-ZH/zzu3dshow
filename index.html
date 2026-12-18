@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="referrer" content="no-referrer">
+ <meta name="theme-color" content="#e9efee">
+ <meta name="description" content="郑州大学主校区非官方三维地图，可浏览校园、宿舍、教学楼和部分教室。">
+ <title>郑州大学 · 三维校园</title>
+ <link rel="stylesheet" href="style.css?v=4">
+ <link rel="stylesheet" href="classroom-3d.css?v=2">
+ <link rel="stylesheet" href="residence.css?v=2">
+ <link rel="stylesheet" href="explorer.css?v=1">
+</head>
+<body>
+<main>
+ <section class="workspace" aria-label="校园三维地图">
+  <canvas id="scene" aria-label="郑州大学主校区三维模型，支持环绕、平移、缩放及建筑选择"></canvas>
+  <div id="labels"></div>
+  <div class="map-top"><div id="crumb"></div><span id="viewMode" hidden></span></div>
+  <div class="map-heading" aria-live="polite"><h1 id="viewTitle"></h1><p id="viewDesc"></p></div>
+  <div id="detail" aria-label="地点详情" role="region"></div>
+  <button id="restorePanel" hidden data-icon="panel" aria-controls="detail">展开详情</button>
+  <div class="controls" role="group" aria-label="地图视角">
+   <button id="north" title="朝向正北" aria-label="朝向正北">
+    <svg viewBox="0 0 42 42" class="needle" aria-hidden="true"><path d="M21 9 27 23 21 20 15 23Z" fill="#cf624b"/><path d="m21 33-6-10 6 3 6-3Z" fill="#28494a"/><path stroke="#315552" stroke-width="1.35" d="M19 7V2l4 5V2"/></svg>
+   </button>
+   <div class="tool-cluster"><button id="plus" data-icon="plus" title="放大"></button><button id="minus" data-icon="minus" title="缩小"></button></div>
+   <div class="tool-cluster"><button id="rotate" data-icon="orbit" title="自动环绕"></button><button id="reset" data-icon="frame" title="返回全景"></button></div>
+  </div>
+  <div class="view-tools">
+   <button id="flat" data-icon="cube" title="切换俯视与三维"><span>俯视</span></button>
+   <button id="layers" data-icon="layers" aria-expanded="false" aria-controls="layerMenu">图层</button>
+   <section id="layerMenu" class="map-menu" hidden><button id="mapLayer" aria-pressed="false">对照官网底图</button><button id="labelsToggle" aria-pressed="true">隐藏地名</button></section>
+  </div>
+  <div class="source-bar" hidden></div><div class="bottom-hint" hidden></div>
+  <div class="mode" hidden><b id="level"></b><small></small></div>
+  <div id="loading" role="status"><span class="loading-ring"></span>正在打开三维校园</div>
+ </section>
+ <header class="atlas-top">
+  <div class="lookup">
+   <a id="home" class="brand" href="./" title="回到郑州大学主校区全景" aria-label="郑州大学 · 返回校园全景">
+    <svg viewBox="0 0 38 38" aria-hidden="true" class="gate"><path fill="currentColor" d="M2 32h34v2H2zM4 28h30v2H4zM6 15h3v13H6zm7 0h3v13h-3zm9 0h3v13h-3zm7 0h3v13h-3zM3 11l16-8 16 8v2H3z"/><path fill="#fff" d="M11 10l8-4 8 4z"/></svg>
+    <strong>郑州大学</strong>
+   </a>
+   <label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="搜索地点、楼号或教室" aria-label="搜索地点、楼号或教室" aria-controls="places" aria-expanded="false" autocomplete="off" enterkeyhint="search"><kbd>/</kbd></label>
+   <button id="cancelSearch" aria-label="取消搜索" hidden>取消</button>
+   <aside id="places" hidden aria-label="地点选择">
+    <div id="placesTitle">校园地点</div><div id="regions"></div>
+   </aside>
+  </div>
+  <nav class="atlas-actions" aria-label="校园导航">
+   <button id="overview" data-icon="map" aria-current="page">全景</button>
+   <button id="classroomEntry" data-icon="school">教室</button>
+   <button id="residenceEntry" data-icon="dorm">宿舍</button>
+   <button id="showGallery" data-icon="image">实景</button>
+   <button id="more" data-icon="more" aria-label="更多" title="更多" aria-controls="moreMenu" aria-expanded="false"></button>
+  </nav>
+  <div class="map-menu" id="moreMenu" hidden>
+   <button id="mobileOrbit" data-icon="orbit">自动环绕</button>
+   <button id="guide" data-icon="info">使用与资料说明</button>
+   <a href="models/exterior-review-2026-12-17/index.html" target="_blank" rel="noopener" data-icon="compare">模型前后对照</a>
+   <a id="downloadModel" data-icon="download" href="models/zzu-campus.glb" download="zzu-campus.glb">下载三维模型</a>
+   <button id="phoneEntry" data-icon="phone" hidden>手机访问</button>
+  </div>
+ </header>
+</main>
+<dialog id="help"><button id="closeHelp" class="dialog-close" data-icon="close" aria-label="关闭"></button>
+ <h2>使用与资料说明</h2>
+ <h3>浏览校园</h3><p>点击地图上的地名、建筑，或搜索“菊园 2 号楼”“南1103”。选择教室后，可依次进入教学楼、楼层与房间。点「全景」返回校园。</p>
+ <p>电脑上拖动旋转，右键平移，滚轮缩放。手机上单指旋转，双指缩放或平移。指南针可以把地图转回正北。</p>
+ <h3>模型精度</h3><p>楼群轮廓和道路按校图、卫星影像与实景手工配准。高度、局部立面、植被与部分教室布局为估算，不能用于测量。单个地点内可查看实景和待核信息。</p>
+ <h3>参考资料</h3><div class="sources-list">
+ <a href="https://www.zzu.edu.cn/xydt.htm" target="_blank" rel="noopener">郑州大学校园地图 · 2025 年 7 月版</a>
+ <a href="https://www.zzu.edu.cn/dxwh/zdyx/xyfj.htm" target="_blank" rel="noopener">郑州大学校园风景</a>
+ <a href="https://www.720yun.com/vr/4b0j5gymuw7" target="_blank" rel="noopener">720 云 · 河小阳校园全景</a>
+ <a href="assets/campus-vr-2026-12-17/gallery.html" target="_blank" rel="noopener">校园航拍与重建参考图</a>
+ <a href="assets/dorm-aerial-2026-11-22/gallery.html" target="_blank" rel="noopener">四个生活园区的卫星图与航拍</a>
+ </div>
+</dialog>
+<dialog id="phoneDialog"><button class="dialog-close" data-icon="close" aria-label="关闭"></button><h2>手机访问</h2><div id="phoneContent"></div></dialog>
+<dialog id="gallery"><button id="closeGallery" class="dialog-close" data-icon="close" aria-label="关闭"></button><h2>校园实景照片</h2><a class="source-link" href="assets/campus-photos-2026-11-21/gallery.html" target="_blank" rel="noopener">更多校园实景与图片来源</a><div id="galleryGrid"></div><a class="source-link" href="https://www.zzu.edu.cn/dxwh/zdyx/xyfj.htm" target="_blank" rel="noopener">查看官网校园风景 ↗</a></dialog>
+<dialog id="photoDialog"><button id="closePhoto" class="dialog-close" data-icon="close" aria-label="关闭"></button><h3 id="photoTitle"></h3><img id="photoImage" src="assets/photo-150-preview.jpg" loading="lazy" alt="图书馆与钟楼"><div class="photo-links"><a href="https://www.zzu.edu.cn/dxwh/zdyx/xyfj.htm" target="_blank" rel="noopener">官网来源页 ↗</a><a id="photoOriginal" href="#" target="_blank" rel="noopener">官网原图 ↗</a></div></dialog><script type="module" src="boot.js?v=4"></script></body></html>
+

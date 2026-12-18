@@ -1,0 +1,2899 @@
+{
+  "version": 1,
+  "coverage": "partial",
+  "updatedAt": "2026-11-20",
+  "rooms": [
+    {
+      "id": "south-1-1105",
+      "buildingId": "south-1",
+      "floor": 1,
+      "number": "南1105",
+      "label": "南1105 · 阶梯教室",
+      "photos": [
+        {
+          "id": "south-1105-post-upgrade-2025",
+          "src": "assets/classrooms/research/south1105-nanchang-2025-1114.jpg",
+          "title": "2025年11月改造后现场 · 公告与报道交叉定位",
+          "credit": "中国青年网转载江西日报；安义县就业创业服务中心供图。地点由郑大活动公告与同日活动报道交叉核对，非门牌同框确认",
+          "sourceUrl": "https://df.youth.cn/msrd/202511/t20251118_16357436.htm"
+        },
+        {
+          "id": "south-1105-plan-2025",
+          "src": "assets/classrooms/south-1105-plan-2025.jpg",
+          "title": "南1105 · 2025采购参考平面图",
+          "credit": "郑州大学后勤保障中心 · 2025年采购文件第94页（PDF第95页），非实景照片",
+          "sourceUrl": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=95"
+        },
+        {
+          "id": "south-1105-historic-2017-back",
+          "src": "assets/classrooms/research/south1105-tuan-2017-a.jpg",
+          "title": "2017年历史实景 · 阶梯、桌椅和后排",
+          "credit": "郑州大学校团委；仅用于核对建筑与阶梯关系，家具和设备不代表改造后现状",
+          "sourceUrl": "https://www5.zzu.edu.cn/tuan/info/1004/11102.htm"
+        },
+        {
+          "id": "south-1105-historic-2017-front",
+          "src": "assets/classrooms/research/south1105-tuan-2017-b.jpg",
+          "title": "2017年历史实景 · 旧讲台与黑板",
+          "credit": "郑州大学校团委；旧绿板、投影幕和控制台不用于当前设备建模",
+          "sourceUrl": "https://www5.zzu.edu.cn/tuan/info/1004/11102.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2025年11月活动现场 · 改造后前墙、桌椅",
+          "url": "https://df.youth.cn/msrd/202511/t20251118_16357436.htm"
+        },
+        {
+          "title": "郑大活动公告 · 南1-105地点交叉核对",
+          "url": "https://job.zzu.edu.cn/jobfair/view/id/50648"
+        },
+        {
+          "title": "2025南核多媒体采购 · 105/106 LED配置",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "校方通知 · 2025年暑期南核多媒体改造已实施",
+          "url": "https://www5.zzu.edu.cn/net/info/1022/2589.htm"
+        },
+        {
+          "title": "郑州大学2025年教室课桌椅采购文件 · 第94页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=95"
+        },
+        {
+          "title": "2018校园指路攻略 · 南1-105编号与一层位置说明",
+          "url": "https://www.sohu.com/a/252439462_275385"
+        }
+      ],
+      "note": "按2025年改造配置、建筑参考图与实景核对的三维参考模型。2025年11月照片通过活动公告和同日现场报道交叉定位到南1-105，未有门牌同框；旧照片只辅助判断阶梯与建筑结构。家具采用采购规格，单间座数、准确排数、阶梯高差及设备坐标仍待实测；未将两间合计436套平均分配。原绿板是否留有其他书写面尚未核实。"
+    },
+    {
+      "id": "south-1-1106",
+      "buildingId": "south-1",
+      "floor": 1,
+      "number": "南1106",
+      "label": "南1106 · 阶梯教室",
+      "photos": [
+        {
+          "id": "south-1106-current-2026-03",
+          "src": "assets/classrooms/research/south1106-net-ai4s-2026-0317.jpg",
+          "title": "2026年3月南1106 · 讲台、阶梯与固定桌椅",
+          "credit": "郑州大学信息化办公室2026-03-19报道，明确3月17日在南核心一号楼106教室举行，单一会场",
+          "sourceUrl": "https://www5.zzu.edu.cn/net/info/1023/2645.htm"
+        },
+        {
+          "id": "south-1106-front-2026-10",
+          "src": "assets/classrooms/research/jwc-2026-1012-a.jpg",
+          "title": "2026年10月南1106 · 前墙与大屏",
+          "credit": "郑大教务部活动报道包含1106与1105；用户于2026-11-16明确确认此图为南1106",
+          "sourceUrl": "https://www5.zzu.edu.cn/jwc/info/1124/5412.htm"
+        },
+        {
+          "id": "south-1106-seating-2026-10",
+          "src": "assets/classrooms/research/jwc-2026-1012-b.jpg",
+          "title": "2026年10月南1106 · 阶梯通道与座区",
+          "credit": "郑大教务部活动报道；用户于2026-11-16确认房间归属，可见每排间的中间小踏步",
+          "sourceUrl": "https://www5.zzu.edu.cn/jwc/info/1124/5412.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026年3月AI4S培训 · 明确南核心一号楼106实景",
+          "url": "https://www5.zzu.edu.cn/net/info/1023/2645.htm"
+        },
+        {
+          "title": "2026年10月工作坊实景 · 图片房号已由用户确认",
+          "url": "https://www5.zzu.edu.cn/jwc/info/1124/5412.htm"
+        },
+        {
+          "title": "用户确认 · 2026-11-16：南1106在南核1号楼一层",
+          "url": ""
+        },
+        {
+          "title": "2025桌椅采购 · 1105/1106家具规格与1100mm排距",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=67"
+        },
+        {
+          "title": "2025多媒体采购 · 105/106 LED规格",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025显示设备合同 · PDF第9页8400×2362.5mm约定尺寸",
+          "url": "https://gongyi.zfcg.henan.gov.cn/cmsweb81e27e/henan/rootfiles/2025/08/06/99e440a63639451d850f35b4ba779b7f.pdf#page=9"
+        }
+      ],
+      "note": "一层位置及两张2026年10月照片的房间归属由用户确认；2026年3月校方报道独立明确南核心一号楼106。依据这些改造后实景及本教室采购规格建立参考布局。尚未取得南1106独立平面图，房间长宽、完整排数、座数、阶梯高差和设备安装坐标仍待实测；不沿用南1105的21.812×15m参考图，也不从活动人数或两室436套采购数推断容量。"
+    },
+    {
+      "id": "north-1-1206",
+      "buildingId": "north-1",
+      "floor": 2,
+      "number": "北1206",
+      "label": "北1206",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2018校园指路攻略 · 明确北1206在一号楼二层",
+          "url": "https://www.sohu.com/a/252439462_275385"
+        },
+        {
+          "title": "政治与公共管理学院2026年一志愿复试细则",
+          "url": "https://www5.zzu.edu.cn/gggl/info/1147/7823.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（一）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6375.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（七）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6482.htm"
+        }
+      ],
+      "note": "2018年公开校园指南直接说明楼栋、楼层及房号；当前门牌与室内照片待现场复核。"
+    },
+    {
+      "id": "south-1-101",
+      "buildingId": "south-1",
+      "floor": 1,
+      "number": "南1101",
+      "label": "南1101 · 阶梯教室",
+      "photos": [
+        {
+          "id": "south1101-current-a",
+          "src": "assets/classrooms/research/south1101-student-2026-1108-a.jpg",
+          "title": "2026年11月南1101 · 中央大屏、两侧书写板与辅助屏",
+          "credit": "郑大学生工作网，省医临床医学院11月8日学习经验分享会，单一场地南1-101",
+          "sourceUrl": "https://www5.zzu.edu.cn/student/info/1005/13214.htm"
+        },
+        {
+          "id": "south1101-current-b",
+          "src": "assets/classrooms/research/south1101-student-2026-1108-b.jpg",
+          "title": "南1101 · 同场活动前墙与部分座区",
+          "credit": "同篇官方报道第二张实景；前墙相对布局交叉核对",
+          "sourceUrl": "https://www5.zzu.edu.cn/student/info/1005/13214.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        },
+        {
+          "title": "2026年11月省医临床医学院分享会 · 明确南1-101",
+          "url": "https://www5.zzu.edu.cn/student/info/1005/13214.htm"
+        }
+      ],
+      "note": "独立2026同室两图支持中央LED、左右四面书写板、外侧辅助显示器和左偏讲桌。按采购02款家具表达部分座区，完整排数、阶梯剖面、通道、门窗和辅助屏尺寸仍待核；没有套用南1104双LED或吊屏。"
+    },
+    {
+      "id": "south-1-102",
+      "buildingId": "south-1",
+      "floor": 1,
+      "number": "南1102",
+      "label": "南1102 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-102。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-103",
+      "buildingId": "south-1",
+      "floor": 1,
+      "number": "南1103",
+      "label": "南1103 · 阶梯教室",
+      "photos": [
+        {
+          "id": "south1103-front-2026-0717",
+          "src": "assets/classrooms/research/south1103-xxgl-2026-0717-a.png",
+          "title": "2026年7月南1103 · 双屏、四面黑板和吊屏",
+          "credit": "郑州大学信息管理学院；报道明确唯一场地南1-103，7月17日活动",
+          "sourceUrl": "https://www5.zzu.edu.cn/xxgl/info/1159/5664.htm"
+        },
+        {
+          "id": "south1103-rear-2026-0905",
+          "src": "assets/classrooms/research/south1103-glxy-2026-0905-g.jpeg",
+          "title": "2026年9月南1103 · 阶梯立面、侧窗和后部栏杆",
+          "credit": "郑州大学管理学院；9月5日南1103新生家长会，从前方朝座区拍摄",
+          "sourceUrl": "https://www7.zzu.edu.cn/glxy/info/1041/5084.htm"
+        },
+        {
+          "id": "south1103-door-2026-0905",
+          "src": "assets/classrooms/research/south1103-glxy-2026-0905-h.jpeg",
+          "title": "南1103 · 前方双门与桌组间通行空隙",
+          "credit": "同场官方活动照片；仅证明图中可见范围，非完整走道测绘",
+          "sourceUrl": "https://www7.zzu.edu.cn/glxy/info/1041/5084.htm"
+        },
+        {
+          "id": "south1103-lectern-2026-0717",
+          "src": "assets/classrooms/research/south1103-xxgl-2026-0717-b.png",
+          "title": "南1103 · 讲桌、地面和书写板近景",
+          "credit": "郑州大学信息管理学院；可见讲桌下方柜体与前区地面",
+          "sourceUrl": "https://www5.zzu.edu.cn/xxgl/info/1159/5664.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        },
+        {
+          "title": "管理学院2026家长会 · 南1103多视角实景",
+          "url": "https://www7.zzu.edu.cn/glxy/info/1041/5084.htm"
+        },
+        {
+          "title": "信息管理学院2026年7月17日讲座 · 南1-103",
+          "url": "https://www5.zzu.edu.cn/xxgl/info/1159/5664.htm"
+        },
+        {
+          "title": "信息管理学院2026年7月11日讲座 · 南1-103",
+          "url": "https://www5.zzu.edu.cn/xxgl/info/1176/5660.htm"
+        }
+      ],
+      "note": "多组2026校方同室照片交叉核对前墙、阶梯立面、前门、侧窗和后部栏杆；按南1其他19间家具规格独立建立参考模型。8展示排、逐排高差、通道全程、门窗尺寸及房间外框尚未实测，不代表整室完成。"
+    },
+    {
+      "id": "south-1-1104",
+      "buildingId": "south-1",
+      "floor": 1,
+      "number": "南1104",
+      "label": "南1104 · 阶梯教室",
+      "photos": [
+        {
+          "id": "south-1104-current-2026-09",
+          "src": "assets/classrooms/research/south1104-hxx-2026-0905.jpeg",
+          "title": "2026年9月南1104 · 前墙显示区与座区",
+          "credit": "郑州大学化学学院2026-09-10报道，明确9月5日家长见面会唯一会场南1-104；局部视角，参加人数不作为座位数",
+          "sourceUrl": "https://www7.zzu.edu.cn/hxx/info/1050/5933.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        },
+        {
+          "title": "化学学院2026级新生家长见面会：唯一南1-104会场",
+          "url": "https://www7.zzu.edu.cn/hxx/info/1050/5933.htm"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第70,71,72页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=70"
+        }
+      ],
+      "note": "房号由官方采购清单及2026年化学学院唯一会场报道确认；一层依据用户明确确认的南核编号规则，非逐室测量。2026年9月本室实景支持前墙和局部座区参考，家具采用南1其他19间的700×400×760mm桌与1000mm排距，未套用105/106专属规格。尚缺本室独立尺寸平面、完整排数、座数、后墙门窗和精确踏步/设备坐标。别名：南1-104。"
+    },
+    {
+      "id": "south-1-107",
+      "buildingId": "south-1",
+      "floor": 1,
+      "number": "南1107",
+      "label": "南1107 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-107。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-108",
+      "buildingId": "south-1",
+      "floor": 1,
+      "number": "南1108",
+      "label": "南1108 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-108。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-109",
+      "buildingId": "south-1",
+      "floor": 1,
+      "number": "南1109",
+      "label": "南1109 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-109。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-201",
+      "buildingId": "south-1",
+      "floor": 2,
+      "number": "南1201",
+      "label": "南1201 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-201。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-202",
+      "buildingId": "south-1",
+      "floor": 2,
+      "number": "南1202",
+      "label": "南1202 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-202。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-203",
+      "buildingId": "south-1",
+      "floor": 2,
+      "number": "南1203",
+      "label": "南1203 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-203。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-204",
+      "buildingId": "south-1",
+      "floor": 2,
+      "number": "南1204",
+      "label": "南1204 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-204。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-205",
+      "buildingId": "south-1",
+      "floor": 2,
+      "number": "南1205",
+      "label": "南1205 · 阶梯教室",
+      "photos": [
+        {
+          "id": "south1205-wide-2026-0703",
+          "src": "assets/classrooms/research/south1205-geoscience-2026-0703-a.jpg",
+          "title": "2026年7月南1205 · 座区、偏侧通道和双吊屏",
+          "credit": "郑州大学地球科学与技术学院；7月3日上午南1205报告，原文两图位于该报告段落后",
+          "sourceUrl": "https://www7.zzu.edu.cn/geoscience/info/1185/3285.htm"
+        },
+        {
+          "id": "south1205-lectern-2026-0703",
+          "src": "assets/classrooms/research/south1205-geoscience-2026-0703-b.jpg",
+          "title": "南1205 · 讲桌、前墙和书写板",
+          "credit": "同一上午报告照片；未使用下午座谈的第三张图",
+          "sourceUrl": "https://www7.zzu.edu.cn/geoscience/info/1185/3285.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        },
+        {
+          "title": "地科院2026年7月3日南1205报告 · 两张独立实景",
+          "url": "https://www7.zzu.edu.cn/geoscience/info/1185/3285.htm"
+        }
+      ],
+      "note": "按2026校方南1205同室实景建立前区与可见座区参考。左右双LED、中央四板书写面、两块吊屏和观众视角偏右的通道分别有图支持；左右座区宽度不相等。实际总排数、逐排座数、通道尺寸、细踏步和设备坐标仍待实测，未把采购组数量平均到本教室。"
+    },
+    {
+      "id": "south-1-206",
+      "buildingId": "south-1",
+      "floor": 2,
+      "number": "南1206",
+      "label": "南1206 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-206。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-301",
+      "buildingId": "south-1",
+      "floor": 3,
+      "number": "南1301",
+      "label": "南1301 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-301。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-302",
+      "buildingId": "south-1",
+      "floor": 3,
+      "number": "南1302",
+      "label": "南1302 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-302。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-303",
+      "buildingId": "south-1",
+      "floor": 3,
+      "number": "南1303",
+      "label": "南1303 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-303。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-304",
+      "buildingId": "south-1",
+      "floor": 3,
+      "number": "南1304",
+      "label": "南1304 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-304。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-401",
+      "buildingId": "south-1",
+      "floor": 4,
+      "number": "南1401",
+      "label": "南1401 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-401。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-1-402",
+      "buildingId": "south-1",
+      "floor": 4,
+      "number": "南1402",
+      "label": "南1402 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第59,60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=59"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第60,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南1-402。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-2e-105",
+      "buildingId": "south-2e",
+      "floor": 1,
+      "number": "南2105",
+      "label": "南2105 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南2东-105。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-2e-106",
+      "buildingId": "south-2e",
+      "floor": 1,
+      "number": "南2106",
+      "label": "南2106 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南2东-106。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-2e-205",
+      "buildingId": "south-2e",
+      "floor": 2,
+      "number": "南2205",
+      "label": "南2205 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南2东-205。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-2e-206",
+      "buildingId": "south-2e",
+      "floor": 2,
+      "number": "南2206",
+      "label": "南2206 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南2东-206。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-2e-305",
+      "buildingId": "south-2e",
+      "floor": 3,
+      "number": "南2305",
+      "label": "南2305 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南2东-305。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-2e-306",
+      "buildingId": "south-2e",
+      "floor": 3,
+      "number": "南2306",
+      "label": "南2306 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南2东-306。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-2e-405",
+      "buildingId": "south-2e",
+      "floor": 4,
+      "number": "南2405",
+      "label": "南2405 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南2东-405。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-2e-406",
+      "buildingId": "south-2e",
+      "floor": 4,
+      "number": "南2406",
+      "label": "南2406 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南2东-406。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-2e-505",
+      "buildingId": "south-2e",
+      "floor": 5,
+      "number": "南2505",
+      "label": "南2505 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南2东-505。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-2e-506",
+      "buildingId": "south-2e",
+      "floor": 5,
+      "number": "南2506",
+      "label": "南2506 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南2东-506。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-3w-103",
+      "buildingId": "south-3w",
+      "floor": 1,
+      "number": "南3103",
+      "label": "南3103",
+      "photos": [
+        {
+          "id": "south3103-front-2026-0706-a",
+          "src": "assets/classrooms/research/sie-completion-2026-0706-3.jpg",
+          "title": "南3103 · 左侧上下绿板、右侧投影幕与蓝PP椅",
+          "credit": "郑州大学国际教育学院2026-07-13报道；画面中文进修生文字与正文唯一南3-103对应",
+          "sourceUrl": "https://www5.zzu.edu.cn/sie/info/1032/2330.htm"
+        },
+        {
+          "id": "south3103-front-2026-0706-b",
+          "src": "assets/classrooms/research/sie-completion-2026-0706-4.jpg",
+          "title": "南3103 · 木饰面前墙与局部桌椅",
+          "credit": "同场中文进修生结业典礼，未混用北2-103预科生图片",
+          "sourceUrl": "https://www5.zzu.edu.cn/sie/info/1032/2330.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        },
+        {
+          "title": "2026国际非学历生结业典礼 · 南3-103图片归属",
+          "url": "https://www5.zzu.edu.cn/sie/info/1032/2330.htm"
+        },
+        {
+          "title": "2025家具PDF84–87 · 南3西350mm桌深/950mm排距及固定倾复PP椅",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=84"
+        },
+        {
+          "title": "2025多媒体PDF97 · 南3不小于150英寸16:10拉线幕",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=97"
+        }
+      ],
+      "note": "依据2026年7月6日南3-103中文进修生结业典礼两图，只建可见前墙和两排桌椅片段。左上下绿板、右拉线投影幕和蓝PP三槽椅背有实景；未见完整讲桌、后排、门窗和天花保持未建。采用南3西固定倾复家具规格，不造阶梯；显示椅位、桌高、板面和安装尺寸含估值，不代表全室完成。"
+    },
+    {
+      "id": "south-3w-104",
+      "buildingId": "south-3w",
+      "floor": 1,
+      "number": "南3104",
+      "label": "南3104",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-104。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-105",
+      "buildingId": "south-3w",
+      "floor": 1,
+      "number": "南3105",
+      "label": "南3105",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-105。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-106",
+      "buildingId": "south-3w",
+      "floor": 1,
+      "number": "南3106",
+      "label": "南3106",
+      "photos": [
+        {
+          "id": "south3106-clgc-2026-0326",
+          "src": "assets/classrooms/research/south3106-clgc-2026-0326.png",
+          "title": "2026年3月南3106 · 左绿色板、右投影幕与有限座区",
+          "credit": "郑州大学材料科学与工程学院；3月27日报道明确3月26日南3106单一场地会议，原图1342×739",
+          "sourceUrl": "https://www5.zzu.edu.cn/clgc/info/1019/4360.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        },
+        {
+          "title": "材料学院本科生2025级3月份学生干部会议 · 南3106实景",
+          "url": "https://www5.zzu.edu.cn/clgc/info/1019/4360.htm"
+        }
+      ],
+      "note": "独立按2026年3月南3106明确实景建立前墙与有限座区参考：左上下绿色板、右投影幕、偏左讲桌、左窗青帘及右前木门。地坪和通道被人员遮挡，三排十椅位与平面支撑仅为可调整显示裁切，不表示实际座位总量、完整房壳或已核平地；未套用其他教室的LED或阶梯。家具尺寸按南3西采购组，幕布按150英寸16:10下限规格，安装点仍待测。"
+    },
+    {
+      "id": "south-3w-107",
+      "buildingId": "south-3w",
+      "floor": 1,
+      "number": "南3107",
+      "label": "南3107",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-107。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-108",
+      "buildingId": "south-3w",
+      "floor": 1,
+      "number": "南3108",
+      "label": "南3108",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-108。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-203",
+      "buildingId": "south-3w",
+      "floor": 2,
+      "number": "南3203",
+      "label": "南3203",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-203。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-204",
+      "buildingId": "south-3w",
+      "floor": 2,
+      "number": "南3204",
+      "label": "南3204",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-204。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-205",
+      "buildingId": "south-3w",
+      "floor": 2,
+      "number": "南3205",
+      "label": "南3205",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-205。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-206",
+      "buildingId": "south-3w",
+      "floor": 2,
+      "number": "南3206",
+      "label": "南3206",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-206。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-207",
+      "buildingId": "south-3w",
+      "floor": 2,
+      "number": "南3207",
+      "label": "南3207",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-207。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-208",
+      "buildingId": "south-3w",
+      "floor": 2,
+      "number": "南3208",
+      "label": "南3208",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-208。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-303",
+      "buildingId": "south-3w",
+      "floor": 3,
+      "number": "南3303",
+      "label": "南3303",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-303。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-304",
+      "buildingId": "south-3w",
+      "floor": 3,
+      "number": "南3304",
+      "label": "南3304",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-304。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-305",
+      "buildingId": "south-3w",
+      "floor": 3,
+      "number": "南3305",
+      "label": "南3305",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-305。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-306",
+      "buildingId": "south-3w",
+      "floor": 3,
+      "number": "南3306",
+      "label": "南3306",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-306。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-307",
+      "buildingId": "south-3w",
+      "floor": 3,
+      "number": "南3307",
+      "label": "南3307",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-307。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-308",
+      "buildingId": "south-3w",
+      "floor": 3,
+      "number": "南3308",
+      "label": "南3308",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-308。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-403",
+      "buildingId": "south-3w",
+      "floor": 4,
+      "number": "南3403",
+      "label": "南3403",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-403。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-404",
+      "buildingId": "south-3w",
+      "floor": 4,
+      "number": "南3404",
+      "label": "南3404",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-404。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-405",
+      "buildingId": "south-3w",
+      "floor": 4,
+      "number": "南3405",
+      "label": "南3405",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-405。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-406",
+      "buildingId": "south-3w",
+      "floor": 4,
+      "number": "南3406",
+      "label": "南3406",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-406。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-407",
+      "buildingId": "south-3w",
+      "floor": 4,
+      "number": "南3407",
+      "label": "南3407",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-407。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-408",
+      "buildingId": "south-3w",
+      "floor": 4,
+      "number": "南3408",
+      "label": "南3408",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-408。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-503",
+      "buildingId": "south-3w",
+      "floor": 5,
+      "number": "南3503",
+      "label": "南3503",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-503。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-504",
+      "buildingId": "south-3w",
+      "floor": 5,
+      "number": "南3504",
+      "label": "南3504",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-504。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-505",
+      "buildingId": "south-3w",
+      "floor": 5,
+      "number": "南3505",
+      "label": "南3505",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-505。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-506",
+      "buildingId": "south-3w",
+      "floor": 5,
+      "number": "南3506",
+      "label": "南3506",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-506。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-507",
+      "buildingId": "south-3w",
+      "floor": 5,
+      "number": "南3507",
+      "label": "南3507",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-507。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-3w-508",
+      "buildingId": "south-3w",
+      "floor": 5,
+      "number": "南3508",
+      "label": "南3508",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第62,63页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=62"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60,62页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南3西-508。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。 西翼归属为同份文件总表与家具文件交叉核对。"
+    },
+    {
+      "id": "south-4-101",
+      "buildingId": "south-4",
+      "floor": 1,
+      "number": "南4101",
+      "label": "南4101 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南4-101。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-4-102",
+      "buildingId": "south-4",
+      "floor": 1,
+      "number": "南4102",
+      "label": "南4102 · 阶梯教室",
+      "photos": [
+        {
+          "id": "south4102-front-2026-0920",
+          "src": "assets/classrooms/research/south4102-lsxy-2026-0920-a.png",
+          "title": "2026年9月南4102 · 前墙中央LED与两侧黑板",
+          "credit": "郑大历史学院2026-09-23报道，9月20日南4-102志愿者培训，唯一场地",
+          "sourceUrl": "https://www5.zzu.edu.cn/lsxy/info/1270/4261.htm"
+        },
+        {
+          "id": "south4102-stairs-2026-0920",
+          "src": "assets/classrooms/research/south4102-lsxy-2026-0920-b.png",
+          "title": "南4102 · 从前向后的阶梯、固定桌椅与吊屏",
+          "credit": "同场官方照片，原图491×328，仅作可见关系依据",
+          "sourceUrl": "https://www5.zzu.edu.cn/lsxy/info/1270/4261.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        },
+        {
+          "title": "历史学院2026年志愿者培训 · 南4-102双向实景",
+          "url": "https://www5.zzu.edu.cn/lsxy/info/1270/4261.htm"
+        },
+        {
+          "title": "2025家具采购PDF84–86 · 南4固定倾复椅与580mm座距",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=84"
+        }
+      ],
+      "note": "依据2026年同室前后两张实景独立建模。中央大屏、两侧上下板面、左偏讲桌、阶梯通道和单可见吊屏有图支持。采用南4专用固定倾复椅、580mm座距和18mm桌板，未套用南1家具；原图分辨率有限，完整排数、桌高、踏步及窗口尺寸仍待实测。"
+    },
+    {
+      "id": "south-4-103",
+      "buildingId": "south-4",
+      "floor": 1,
+      "number": "南4103",
+      "label": "南4103 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南4-103。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-4-201",
+      "buildingId": "south-4",
+      "floor": 2,
+      "number": "南4201",
+      "label": "南4201 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南4-201。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-4-202",
+      "buildingId": "south-4",
+      "floor": 2,
+      "number": "南4202",
+      "label": "南4202 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南4-202。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-4-203",
+      "buildingId": "south-4",
+      "floor": 2,
+      "number": "南4203",
+      "label": "南4203 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南4-203。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-4-301",
+      "buildingId": "south-4",
+      "floor": 3,
+      "number": "南4301",
+      "label": "南4301 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南4-301。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-4-302",
+      "buildingId": "south-4",
+      "floor": 3,
+      "number": "南4302",
+      "label": "南4302 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南4-302。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-4-303",
+      "buildingId": "south-4",
+      "floor": 3,
+      "number": "南4303",
+      "label": "南4303 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南4-303。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-4-401",
+      "buildingId": "south-4",
+      "floor": 4,
+      "number": "南4401",
+      "label": "南4401 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南4-401。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-4-402",
+      "buildingId": "south-4",
+      "floor": 4,
+      "number": "南4402",
+      "label": "南4402 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南4-402。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-4-403",
+      "buildingId": "south-4",
+      "floor": 4,
+      "number": "南4403",
+      "label": "南4403 · 阶梯教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第60页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=60"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第62,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=62"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南4-403。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-302",
+      "buildingId": "south-5",
+      "floor": 3,
+      "number": "南5302",
+      "label": "南5302",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-302。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-303",
+      "buildingId": "south-5",
+      "floor": 3,
+      "number": "南5303",
+      "label": "南5303",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-303。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-304",
+      "buildingId": "south-5",
+      "floor": 3,
+      "number": "南5304",
+      "label": "南5304",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-304。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-305",
+      "buildingId": "south-5",
+      "floor": 3,
+      "number": "南5305",
+      "label": "南5305",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-305。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-306",
+      "buildingId": "south-5",
+      "floor": 3,
+      "number": "南5306",
+      "label": "南5306",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-306。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-307",
+      "buildingId": "south-5",
+      "floor": 3,
+      "number": "南5307",
+      "label": "南5307",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-307。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-308",
+      "buildingId": "south-5",
+      "floor": 3,
+      "number": "南5308",
+      "label": "南5308",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-308。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-309",
+      "buildingId": "south-5",
+      "floor": 3,
+      "number": "南5309",
+      "label": "南5309",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-309。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-310",
+      "buildingId": "south-5",
+      "floor": 3,
+      "number": "南5310",
+      "label": "南5310",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-310。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-311",
+      "buildingId": "south-5",
+      "floor": 3,
+      "number": "南5311",
+      "label": "南5311",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-311。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-403",
+      "buildingId": "south-5",
+      "floor": 4,
+      "number": "南5403",
+      "label": "南5403",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-403。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-405",
+      "buildingId": "south-5",
+      "floor": 4,
+      "number": "南5405",
+      "label": "南5405",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-405。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "south-5-407",
+      "buildingId": "south-5",
+      "floor": 4,
+      "number": "南5407",
+      "label": "南5407",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2025年南核多媒体设施升级改造采购文件 · PDF第63,64页",
+          "url": "https://sanmenxia.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/07/04/1da352774f1c40a2b77b03f14a62c999.pdf#page=63"
+        },
+        {
+          "title": "2025年教室课桌椅采购文件 · PDF第61,80,81页",
+          "url": "https://zhecheng.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/henan/rootfiles/2025/05/26/243e00fe437c4ad0893f1ca34dc7e262.pdf#page=61"
+        },
+        {
+          "title": "用户确认南核四位房号规则：楼栋—楼层—两位教室序号",
+          "url": ""
+        }
+      ],
+      "note": "房号由2025年官方采购部署清单明确列出；楼层依据2026-11-16用户确认的南核四位编号规则（楼栋、楼层、两位层内序号），不是逐室实地核验。别名：南5-407。室内几何、完整桌椅排布及设备坐标仍待本教室资料，未复制其他教室模型。"
+    },
+    {
+      "id": "north-1-102",
+      "buildingId": "north-1",
+      "floor": 1,
+      "number": "北1102",
+      "label": "北1102 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "学生处学风专项检查通报（五）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6443.htm"
+        },
+        {
+          "title": "物理学院2026年硕士一志愿复试细则",
+          "url": "https://www5.zzu.edu.cn/wuli/info/1106/6789.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-1-103",
+      "buildingId": "north-1",
+      "floor": 1,
+      "number": "北1103",
+      "label": "北1103 教室",
+      "photos": [
+        {
+          "id": "north1103-physics-2026-0923",
+          "src": "assets/classrooms/research/north1103-wuli-2026-0923.png",
+          "title": "北1103 · 六面绿板、左右投影与双吊屏",
+          "credit": "郑州大学学生工作网2026-10-13报道，9月23日北核心1103单一会场",
+          "sourceUrl": "https://www5.zzu.edu.cn/student/info/1005/13111.htm"
+        },
+        {
+          "id": "north1103-management-2026-1015",
+          "src": "assets/classrooms/research/north1103-management-2026-1015.jpeg",
+          "title": "北1-103 · 木色桌椅与侧窗",
+          "credit": "管理学院2026-10-22报道，10月15日开班仪式首图；不混用后续培训照片",
+          "sourceUrl": "https://www7.zzu.edu.cn/glxy/info/1034/5201.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "副校长为物理学院2026级新生讲授开学第一课",
+          "url": "https://www5.zzu.edu.cn/student/info/1005/13111.htm"
+        },
+        {
+          "title": "管理学院第七期业余团校培训班",
+          "url": "https://www7.zzu.edu.cn/glxy/info/1034/5201.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（一）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6375.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（五）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6443.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（七）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6482.htm"
+        },
+        {
+          "title": "物理学院2026年硕士一志愿复试细则",
+          "url": "https://www5.zzu.edu.cn/wuli/info/1106/6789.htm"
+        },
+        {
+          "title": "2026物理学院开学第一课 · 北1103实景",
+          "url": "https://www5.zzu.edu.cn/student/info/1005/13111.htm"
+        },
+        {
+          "title": "2026管理学院开班仪式 · 北1-103桌椅侧视",
+          "url": "https://www7.zzu.edu.cn/glxy/info/1034/5201.htm"
+        },
+        {
+          "title": "用户确认北核编号规则 · 楼号/楼层/两位序号",
+          "url": ""
+        }
+      ],
+      "note": "依据2026同室实景独立建前墙、中央柜式讲台及两排木色桌椅片段。中央六绿板、左右投影、两吊屏、左窗列可见；放大原图确认右前红门与旁边高窗沿右侧墙延伸，与前墙形成转角，模型已建立侧墙门洞而非与板面共面。所有尺寸为照片比例估值，不使用南核家具规格或北核项目总量推单室设备。地坪高差被遮挡；水平基面仅为展示支承面，不表示实际平层；未补造阶梯和全室通道。"
+    },
+    {
+      "id": "north-1-104",
+      "buildingId": "north-1",
+      "floor": 1,
+      "number": "北1104",
+      "label": "北1104 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "学生处学风专项检查通报（一）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6375.htm"
+        },
+        {
+          "title": "物理学院2026年硕士一志愿复试细则",
+          "url": "https://www5.zzu.edu.cn/wuli/info/1106/6789.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-1-105",
+      "buildingId": "north-1",
+      "floor": 1,
+      "number": "北1105",
+      "label": "北1105 教室",
+      "photos": [
+        {
+          "id": "north1105-gclx-2026-0707",
+          "src": "assets/classrooms/research/north1105-gclx-2026-0707.png",
+          "title": "2026年7月7日 · 北1105桌椅、右侧阶梯过道与左侧窗",
+          "credit": "郑州大学力学与安全工程学院，7月13日发布。照片摄于投影采购前。",
+          "sourceUrl": "https://www5.zzu.edu.cn/gclx/info/1037/2543.htm"
+        },
+        {
+          "id": "north1105-clgc-2026-0402",
+          "src": "assets/classrooms/research/north1105-clgc-2026-0402.jpeg",
+          "title": "2026年4月2日 · 北1105讲桌与前墙",
+          "credit": "郑州大学材料科学与工程学院，4月3日发布。投影幕及吊屏配置为当时所见。",
+          "sourceUrl": "https://www5.zzu.edu.cn/clgc/info/1043/7153.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "学生处学风专项检查通报（一）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6375.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（七）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6482.htm"
+        },
+        {
+          "title": "物理学院2026年硕士一志愿复试细则",
+          "url": "https://www5.zzu.edu.cn/wuli/info/1106/6789.htm"
+        },
+        {
+          "title": "力学与安全工程学院 · 2026年7月7日北1-105反诈讲座实景",
+          "url": "https://www5.zzu.edu.cn/gclx/info/1037/2543.htm"
+        },
+        {
+          "title": "材料科学与工程学院 · 2026年4月2日北1105年级会实景",
+          "url": "https://www5.zzu.edu.cn/clgc/info/1043/7153.htm"
+        }
+      ],
+      "note": "7月7日从座区向讲台拍摄的照片能辨认出桌排间的阶梯通道、木色桌椅、灰色支架，以及左侧的高窗和窗帘。4月2日的照片提供讲桌正面视角。两张照片均拍于2026年7月28日投影设备采购前；当前前墙设备布局待现场核对。"
+    },
+    {
+      "id": "north-1-106",
+      "buildingId": "north-1",
+      "floor": 1,
+      "number": "北1106",
+      "label": "北1106 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "外国语与国际关系学院2024复试实施细则",
+          "url": "https://www5.zzu.edu.cn/fld/info/1029/4277.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（一）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6375.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（五）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6443.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（七）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6482.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-1-202",
+      "buildingId": "north-1",
+      "floor": 2,
+      "number": "北1202",
+      "label": "北1202 · 阶梯教室",
+      "photos": [
+        {
+          "id": "north1202-xhs-054",
+          "src": "assets/social-2026-11-18/xhs-north-video-054s.jpg",
+          "title": "北1202前区 · 三列绿板与两侧投影幕",
+          "credit": "郑大星途汇，2025年9月26日发布。用户确认视频第54秒为北1202。",
+          "sourceUrl": "https://www.xiaohongshu.com/explore/68d695e9000000000702a396"
+        },
+        {
+          "id": "north1202-xhs-050",
+          "src": "assets/social-2026-11-18/xhs-north-video-050s.jpg",
+          "title": "北1202窗侧座区 · 窗带、窗帘与阶梯",
+          "credit": "郑大星途汇，同一视频第50秒。镜头从左侧座区连续右摇至第54秒前墙。",
+          "sourceUrl": "https://www.xiaohongshu.com/explore/68d695e9000000000702a396"
+        },
+        {
+          "id": "north1202-xhs-046",
+          "src": "assets/social-2026-11-18/xhs-north-video-046s.jpg",
+          "title": "电子门牌 · 北1北1_202",
+          "credit": "郑大星途汇，同一视频第46秒。房号按用户确认的北核编号规则归层。",
+          "sourceUrl": "https://www.xiaohongshu.com/explore/68d695e9000000000702a396"
+        }
+      ],
+      "sources": [
+        {
+          "title": "学生处学风专项检查通报（一）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6375.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（五）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6443.htm"
+        },
+        {
+          "title": "郑大星途汇《郑州大学北核教学楼长啥样！！！》· 2025-09-26发布",
+          "url": "https://www.xiaohongshu.com/explore/68d695e9000000000702a396"
+        },
+        {
+          "title": "用户于2026-11-18确认第54秒画面为北1202",
+          "url": ""
+        }
+      ],
+      "note": "按2025年发布的视频重建前区。前墙中央有三列绿板轨道。左、中列各露出上下两块板，右列可见一块板，板区两侧各有投影幕。讲桌位于高起的讲台上，侧面有台阶。镜头从左侧窗带、窗帘和阶梯座区连续摇向前墙，可见浅木色桌椅和金属支架。房号经用户确认。模型尺寸按画面比例估算，2026年改造后的设备配置待核。"
+    },
+    {
+      "id": "north-1-203",
+      "buildingId": "north-1",
+      "floor": 2,
+      "number": "北1203",
+      "label": "北1203 教室",
+      "photos": [
+        {
+          "id": "north1203-management-2026-0908-a",
+          "src": "assets/classrooms/research/north1203-glxy-2026-0908-a.jpeg",
+          "title": "北1203 · 绿板、右投影与中央讲桌",
+          "credit": "管理学院2026-09-10报道，9月8日北1-203开学第一课，王淑英授课现场",
+          "sourceUrl": "https://www7.zzu.edu.cn/glxy/info/1041/5094.htm"
+        },
+        {
+          "id": "north1203-management-2026-0908-b",
+          "src": "assets/classrooms/research/north1203-glxy-2026-0908-b.jpeg",
+          "title": "北1203 · 左右投影幕与木桌椅片段",
+          "credit": "管理学院同一报道，9月8日北1-203，井辉授课现场；与首图互补",
+          "sourceUrl": "https://www7.zzu.edu.cn/glxy/info/1041/5094.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2024级粒子物理研究生秋季课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1758.htm"
+        },
+        {
+          "title": "材料学院2025年硕士复试笔试分组与共用座位示意图",
+          "url": "https://www5.zzu.edu.cn/clgc/info/1044/4977.htm"
+        },
+        {
+          "title": "管理学院2026级研究生开学第一课 · 北1-203单间两图",
+          "url": "https://www7.zzu.edu.cn/glxy/info/1041/5094.htm"
+        },
+        {
+          "title": "用户确认北核编号规则 · 楼号/楼层/两位序号",
+          "url": ""
+        }
+      ],
+      "note": "依据2026年9月8日同室两张官方实景独立建前墙、中央柜式讲桌及两排木桌椅片段。中央三列上下两层绿板、左右白色投影幕、至少一块前上方吊屏可见。吊屏总数和精确位置未核，只显示一块参考，不代表实际只有一块。尺寸均为照片比例估值，未套南核家具/LED规格或北核采购总数；地面被遮挡，水平底板仅展示支承，不表示实际平层。门窗、阶梯和完整座位通道待核。"
+    },
+    {
+      "id": "north-1-204",
+      "buildingId": "north-1",
+      "floor": 2,
+      "number": "北1204",
+      "label": "北1204 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "材料学院2025年硕士复试笔试分组与共用座位示意图",
+          "url": "https://www5.zzu.edu.cn/clgc/info/1044/4977.htm"
+        },
+        {
+          "title": "2024级研究生春季学期课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1800.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-1-205",
+      "buildingId": "north-1",
+      "floor": 2,
+      "number": "北1205",
+      "label": "北1205 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "政治与公共管理学院2026年一志愿复试细则",
+          "url": "https://www5.zzu.edu.cn/gggl/info/1147/7823.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-1-303",
+      "buildingId": "north-1",
+      "floor": 3,
+      "number": "北1303",
+      "label": "北1303 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "政治与公共管理学院2026年一志愿复试细则",
+          "url": "https://www5.zzu.edu.cn/gggl/info/1147/7823.htm"
+        },
+        {
+          "title": "2024级粒子物理研究生秋季课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1758.htm"
+        },
+        {
+          "title": "材料学院2025年硕士复试笔试分组与共用座位示意图",
+          "url": "https://www5.zzu.edu.cn/clgc/info/1044/4977.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-1-304",
+      "buildingId": "north-1",
+      "floor": 3,
+      "number": "北1304",
+      "label": "北1304 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "政治与公共管理学院2026年一志愿复试细则",
+          "url": "https://www5.zzu.edu.cn/gggl/info/1147/7823.htm"
+        },
+        {
+          "title": "2024级研究生春季学期课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1800.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-4-101",
+      "buildingId": "north-4",
+      "floor": 1,
+      "number": "北4101",
+      "label": "北4101 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026届师范生教师职业能力测试笔试通知",
+          "url": "https://www5.zzu.edu.cn/jwc/info/1125/4849.htm"
+        },
+        {
+          "title": "材料学院2025年硕士复试笔试分组与共用座位示意图",
+          "url": "https://www5.zzu.edu.cn/clgc/info/1044/4977.htm"
+        },
+        {
+          "title": "2024级研究生春季学期课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1800.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-4-102",
+      "buildingId": "north-4",
+      "floor": 1,
+      "number": "北4102",
+      "label": "北4102 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2026届师范生教师职业能力测试笔试通知",
+          "url": "https://www5.zzu.edu.cn/jwc/info/1125/4849.htm"
+        },
+        {
+          "title": "材料学院2025年硕士复试笔试分组与共用座位示意图",
+          "url": "https://www5.zzu.edu.cn/clgc/info/1044/4977.htm"
+        },
+        {
+          "title": "2024级研究生春季学期课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1800.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-4-103",
+      "buildingId": "north-4",
+      "floor": 1,
+      "number": "北4103",
+      "label": "北4103 教室",
+      "photos": [
+        {
+          "id": "north-4-103-source-1",
+          "src": "assets/classrooms/research/north4103-xinwen-2025-0917-a.png",
+          "title": "北4103 · 2025-09-17参考照片",
+          "credit": "校方活动照片；2025-09-17。设备与尺寸按本室进一步核对。",
+          "sourceUrl": "https://www5.zzu.edu.cn/xinwen/info/1079/9203.htm"
+        },
+        {
+          "id": "north-4-103-source-2",
+          "src": "assets/classrooms/research/north4103-xinwen-2025-0917-b.png",
+          "title": "北4103 · 2025-09-17参考照片",
+          "credit": "校方活动照片；2025-09-17。设备与尺寸按本室进一步核对。",
+          "sourceUrl": "https://www5.zzu.edu.cn/xinwen/info/1079/9203.htm"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026届师范生教师职业能力测试笔试通知",
+          "url": "https://www5.zzu.edu.cn/jwc/info/1125/4849.htm"
+        },
+        {
+          "title": "研究生名师名家讲坛第86期",
+          "url": "https://www5.zzu.edu.cn/xinwen/info/1079/9203.htm"
+        },
+        {
+          "title": "业界导师进课堂第82讲：新闻与传播研究中的实验研究",
+          "url": "https://www5.zzu.edu.cn/xinwen/info/1031/9269.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-4-201",
+      "buildingId": "north-4",
+      "floor": 2,
+      "number": "北4201",
+      "label": "北4201 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024级粒子物理研究生秋季课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1758.htm"
+        },
+        {
+          "title": "材料学院2025年硕士复试笔试分组与共用座位示意图",
+          "url": "https://www5.zzu.edu.cn/clgc/info/1044/4977.htm"
+        },
+        {
+          "title": "2024级研究生春季学期课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1800.htm"
+        },
+        {
+          "title": "基础医学院复试时间安排",
+          "url": "https://www5.zzu.edu.cn/jcyxy/info/1107/4439.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-4-202",
+      "buildingId": "north-4",
+      "floor": 2,
+      "number": "北4202",
+      "label": "北4202 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024级粒子物理研究生秋季课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1758.htm"
+        },
+        {
+          "title": "物理学院2026年硕士一志愿复试细则",
+          "url": "https://www5.zzu.edu.cn/wuli/info/1106/6789.htm"
+        },
+        {
+          "title": "2024级研究生春季学期课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1800.htm"
+        },
+        {
+          "title": "基础医学院复试时间安排",
+          "url": "https://www5.zzu.edu.cn/jcyxy/info/1107/4439.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-4-203",
+      "buildingId": "north-4",
+      "floor": 2,
+      "number": "北4203",
+      "label": "北4203 教室",
+      "photos": [],
+      "sources": [
+        {
+          "title": "2024级粒子物理研究生秋季课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1758.htm"
+        },
+        {
+          "title": "物理学院2026年硕士一志愿复试细则",
+          "url": "https://www5.zzu.edu.cn/wuli/info/1106/6789.htm"
+        },
+        {
+          "title": "2024级研究生春季学期课程表",
+          "url": "https://www5.zzu.edu.cn/particle/info/1041/1800.htm"
+        }
+      ],
+      "note": "房号据公开校方记录；楼栋、楼层按用户确认的北核编号规则归入。具体门牌现状、完整座区和设备安装仍待核，不表示室内建模完成。"
+    },
+    {
+      "id": "north-1-101",
+      "buildingId": "north-1",
+      "floor": 1,
+      "number": "北1101",
+      "label": "北1101 · 靠中核心教学楼一端",
+      "photos": [],
+      "sources": [
+        {
+          "title": "学生处学风专项检查通报（一）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6375.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（五）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6443.htm"
+        },
+        {
+          "title": "学生处学风专项检查通报（七）",
+          "url": "https://www5.zzu.edu.cn/student/info/1003/6482.htm"
+        },
+        {
+          "title": "用户确认北1101位于北核1号楼一层靠中核心教学楼的一端",
+          "url": ""
+        }
+      ],
+      "note": "2026-11-18用户确认北1101在本层靠中核心教学楼一端。室内布局采用南侧对应教室的镜像参考，实际平面、桌椅与设备仍待核对。"
+    }
+  ],
+  "floorSources": [
+    {
+      "title": "用户确认南核四位编号规则（2026-11-16）",
+      "url": "",
+      "scope": "仅已有来源的南核房号；楼栋—楼层—两位层内教室序号，不推广北核，不等同逐室实地核验"
+    }
+  ]
+}
