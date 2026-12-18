@@ -1,0 +1,267 @@
+{
+  "passed": true,
+  "input": "models/zzu-campus.glb",
+  "sha256": "2782f34b2b0160fa41005fd9ea5a39f5c853607163e135d5b1ae9264b8a1c18c",
+  "loaderSource": "https://raw.githubusercontent.com/mrdoob/three.js/r170/examples/jsm/loaders/GLTFLoader.js",
+  "loaderSha256": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+  "actualSavedArtifactLoaded": true,
+  "sourceFactoriesImported": false,
+  "loadedBytes": 104289240,
+  "threeRevision": "170",
+  "meshes": 3864,
+  "triangles": 1318373,
+  "positions": 3581476,
+  "animations": 0,
+  "asset": {
+    "version": "2.0",
+    "generator": "THREE.GLTFExporter r170"
+  },
+  "captures": [
+    {
+      "key": "juSouth",
+      "file": "models\\exterior-review-2026-12-17\\parks\\juSouth.png",
+      "sampleColors": 6546,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        -205,
+        153,
+        -104
+      ],
+      "target": [
+        -238,
+        3,
+        -250
+      ],
+      "drawCalls": 245,
+      "triangles": 192231
+    },
+    {
+      "key": "juBasketball",
+      "file": "models\\exterior-review-2026-12-17\\parks\\juBasketball.png",
+      "sampleColors": 6354,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        -189,
+        34,
+        -188
+      ],
+      "target": [
+        -214,
+        1,
+        -226
+      ],
+      "drawCalls": 69,
+      "triangles": 83988
+    },
+    {
+      "key": "engineeringPark",
+      "file": "models\\exterior-review-2026-12-17\\parks\\engineeringPark.png",
+      "sampleColors": 4851,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        295,
+        211,
+        183
+      ],
+      "target": [
+        230,
+        6,
+        412
+      ],
+      "drawCalls": 795,
+      "triangles": 117957
+    },
+    {
+      "key": "architectureCourt",
+      "file": "models\\exterior-review-2026-12-17\\parks\\architectureCourt.png",
+      "sampleColors": 3376,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        237,
+        17,
+        412.1
+      ],
+      "target": [
+        301.5,
+        10,
+        412.1
+      ],
+      "drawCalls": 177,
+      "triangles": 33188
+    },
+    {
+      "key": "sciencePark",
+      "file": "models\\exterior-review-2026-12-17\\parks\\sciencePark.png",
+      "sampleColors": 6811,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        132,
+        228,
+        -64
+      ],
+      "target": [
+        248,
+        4,
+        149
+      ],
+      "drawCalls": 559,
+      "triangles": 288447
+    },
+    {
+      "key": "humanitiesPark",
+      "file": "models\\exterior-review-2026-12-17\\parks\\humanitiesPark.png",
+      "sampleColors": 4455,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        152,
+        159,
+        -68
+      ],
+      "target": [
+        261,
+        6,
+        -193
+      ],
+      "drawCalls": 474,
+      "triangles": 145765
+    },
+    {
+      "key": "medicinePark",
+      "file": "models\\exterior-review-2026-12-17\\parks\\medicinePark.png",
+      "sampleColors": 4431,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        220,
+        228,
+        -497
+      ],
+      "target": [
+        167,
+        7,
+        -722
+      ],
+      "drawCalls": 69,
+      "triangles": 84162
+    }
+  ],
+  "pageErrors": [],
+  "warnings": [
+    "[.WebGL-0x451400438200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x451400438200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x451400438200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x451400438200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "limits": "Rendering checks exported geometry and materials; dimensions and unseen faces remain subject to evidence notes."
+}

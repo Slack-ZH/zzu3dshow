@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>郑州大学主校区 · 二十个机位的模型对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f2;color:#203a30;font-family:"Microsoft YaHei",sans-serif}
+main{width:min(1460px,94%);margin:30px auto}header,nav,.lead,footer{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+header,.lead{justify-content:space-between}h1{font:600 clamp(21px,3vw,34px) serif;margin:8px 0}
+small,footer{color:#5c7167;font-size:13px}a{color:#225943;text-underline-offset:4px}
+nav{padding:20px 0;border-bottom:1px solid #d4dfd6}button,.open{font:inherit;font-size:14px;padding:9px 15px;color:#26543f;border:1px solid #cddacf;background:#fff;border-radius:7px;text-decoration:none;cursor:pointer}
+button[aria-pressed=true],.open{background:#225941;border-color:#225941;color:white}
+h2{margin:20px 0 3px;font-size:22px}p{font-size:14px;line-height:1.9;margin:5px 0 12px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}figure{margin:0;position:relative}
+img{display:block;width:100%;height:auto;border-radius:8px;background:#e5e9df}figcaption{font-size:14px;font-weight:600;margin:11px 0}
+.source{max-width:1050px;margin:20px auto}footer{border-top:1px solid #d4dfd6;padding:15px 0;gap:20px}footer a{font-size:13px}
+@media(max-width:780px){.pair{grid-template-columns:1fr}nav{gap:6px}button{padding:8px 11px}main{margin-top:16px}}
+</style>
+<main>
+ <header><div><small>郑州大学　/　主校区　/　2026.12.18</small><h1>用同一视角对照模型改动</h1></div><a href="../zzu-campus.glb" download>下载校园 GLB</a></header>
+ <nav aria-label="对照地点"></nav>
+ <div class="lead"><div><h2></h2><p id="note"></p></div><a id="open" class="open" target="_blank" rel="noopener">在三维校园中查看 ↗</a></div>
+ <div class="pair"><figure><figcaption>调整前</figcaption><a target="_blank"><img id="before"></a></figure>
+ <figure><figcaption>调整后</figcaption><a target="_blank"><img id="after"></a></figure></div>
+ <figure class="source"><figcaption>航拍参考　·　点击看原图</figcaption><a target="_blank"><img id="reference"></a></figure>
+ <p>前后两张图分别从两版校园 GLB 渲染，使用相同机位。卫星图中心标注为 2026 年 1 月 11 日，航拍与院系实景的具体拍摄日待核。楼高、分格、台阶数和绿化按影像估算。</p>
+ <footer><a href="../../assets/parks18/sources.json">四园与球场影像来源</a><a href="parks/report.json">新增机位核验</a><a href="../../assets/campus-vr-2026-12-17/gallery.html">36 张参考图</a><a href="../../assets/dorm-aerial-2026-11-22/gallery.html">两期卫星图与航拍</a>
+ <a href="https://www.720yun.com/vr/297j57sOen9">720云原作 · 合金瓶子丨VR全景乡村公益行</a><a href="report.json">模型加载记录</a></footer>
+</main>
+<script>
+const parkRows=[
+ ['juSouth','菊园南侧','西侧为中心体育馆和配楼。排球场两排各 5 片，篮球场北排 4 片、南排 5 片，东侧网球场 3 列 3 排。','ju-south'],
+ ['juBasketball','篮球场近景','18 套球架沿南北向布置。北排西侧留出一块空地，围网、灯杆和球架尺寸按比例估算。','ju-south'],
+ ['engineeringPark','工科园','由北向南看。左侧依次为化工、建筑、土木和机械组团，右侧可辨圆环水庭和斜向楼翼。','college-engineering'],
+ ['architectureCourt','四柱水庭','从西向东看建筑与土木楼之间的双池、四柱、黄框入口和后部连廊。两翼相对位置与尺寸待实测。','jzxy-0'],
+ ['sciencePark','理科园','玻璃方亭、折角楼翼、斜向连廊与东侧实验楼。物理楼前的楼梯归属待核。','college-science'],
+ ['humanitiesPark','文科园','美术学院朝北，西南侧为文新、历史与商学院。东侧庭院可见两段蓝棚。','college-arts'],
+ ['medicinePark','医科园','实验楼与低连廊、北侧校医院和基因测序中心。保留基础医学院 A 区和 D 区，药学院门头分栋待核。','college-medicine']
+].map(r=>[...r,'landmark='+r[0]]);
+const rows=[...parkRows,
+ ['southEast','南核东侧','较低的平台串联 2、3、4 号楼旋梯。5 号楼端部较低，暂未确定楼梯形式。航拍图左侧为东。','teaching-south','building=south-6&feature=stairs'],
+ ['southSpiral','3 号楼旋梯','旋梯与平台的连接关系来自现场说明。平台暂按二层示意，旋向、踏步数和围护开口待实拍。','teaching-south','building=south-6&feature=spiral3'],
+ ['heWest','荷园西侧','从左到右为正味居、一餐厅、移动营业厅所在楼和二餐厅。航拍只标出临街营业厅，整栋用途待核。','dorm-he','garden=he&residence=west'],
+ ['ju','菊园','1、3、4、6 号楼分东、西段，中间有较低的连接体。2、5 号楼沿折线展开。','dorm-ju','garden=ju'],
+ ['ju2','菊园 2 号楼','折线楼体南侧有连续弧形阳台。门窗和栏板的具体尺寸待核。','dorm-ju','garden=ju&residence=2'],
+ ['song','松园','6、7 号弧楼围合广场东侧。北区 18、19 号楼沿相反方向折转。','dorm-song','garden=song'],
+ ['he','荷园','东排由北向南为 6 到 1 号，商业街 22 至 25 号与宿舍分开选择。扇形广场向东展开。','dorm-he','garden=he'],
+ ['liu','柳园','校正各排楼号、屋面深色区域和两座餐厅。18 号位置及 22 号与招待所的关系待核。','dorm-liu','garden=liu'],
+ ['south','南核','3 号楼平台加宽，楼梯居中，浅色跨廊连接两翼。1 号楼斜屋顶的花池分组排列。','teaching-south','building=south-3w&feature=platform'],
+ ['north','北核','对照 2、3 号楼之间的步道、平台与跨廊，以及 6 号楼四处尖形端部和浅色格架。','teaching-north','building=north-3w&feature=platform'],
+ ['middle','中核','采光顶仅覆盖内侧部分，外侧保留网架。南附楼补三排屋面构件，主附楼台阶暂缓。','college-core','building=middle-main&feature=skylight'],
+ ['lake','眉湖东岸','沿中核西梯轴线补浅色同心铺地、长短交错的临水石条和路边绿化。','teaching-around2','area=meihu&feature=landing'],
+ ['pool','南操场','西看台后有两处矩形池体和中间通道。颜色取自历史画面，水深、修缮及使用状态待核。','west-field','landmark=southField']
+];
+const $=s=>document.querySelector(s);
+function show(i){
+ const [key,title,note,photo,route]=rows[i];
+ $('h2').textContent=title;$('#note').textContent=note;
+ $('#open').href='../../index.html'+'?'+route;
+ const park=i<parkRows.length,folder=park?'parks/':'';
+ const ref=park&&!photo.startsWith('college-')?'parks18/':'campus-vr-2026-12-17/';
+ $('.source figcaption').textContent=(photo==='ju-south'?'正北向卫星影像 · Esri / Vantor':photo==='jzxy-0'?'学院实景 · 郑州大学':'航拍参考 · 720云')+'　·　点击看原图';
+ const prior=['southEast','southSpiral','heWest'].includes(key)?'before-corrections/':'before/';
+ for(const [id,path] of [['before',folder+prior+key+'.png'],['after',folder+key+'.png'],['reference','../../assets/'+ref+photo+'.jpg']]){
+  const el=$('#'+id);el.alt=title+' · '+el.closest('figure').querySelector('figcaption').textContent;el.src=path;el.parentElement.href=path;
+ }
+ document.querySelectorAll('nav button').forEach((b,n)=>b.setAttribute('aria-pressed',String(i===n)));
+}
+rows.forEach(([key,title],i)=>{const b=document.createElement('button');b.textContent=title;b.onclick=()=>{location.hash=key};$('nav').append(b)});
+function refresh(){show(Math.max(0,rows.findIndex(r=>r[0]===location.hash.slice(1))))}
+window.addEventListener('hashchange',refresh);refresh();
+</script>
+</html>
+
+

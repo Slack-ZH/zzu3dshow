@@ -1,0 +1,471 @@
+{
+  "passed": true,
+  "input": "models/zzu-campus.glb",
+  "sha256": "2782f34b2b0160fa41005fd9ea5a39f5c853607163e135d5b1ae9264b8a1c18c",
+  "loaderSource": "https://raw.githubusercontent.com/mrdoob/three.js/r170/examples/jsm/loaders/GLTFLoader.js",
+  "loaderSha256": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+  "actualSavedArtifactLoaded": true,
+  "sourceFactoriesImported": false,
+  "loadedBytes": 104289240,
+  "threeRevision": "170",
+  "meshes": 3864,
+  "triangles": 1318373,
+  "positions": 3581476,
+  "animations": 0,
+  "asset": {
+    "version": "2.0",
+    "generator": "THREE.GLTFExporter r170"
+  },
+  "captures": [
+    {
+      "key": "southEast",
+      "file": "models\\exterior-review-2026-12-17\\southEast.png",
+      "sampleColors": 8509,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        193,
+        65,
+        30
+      ],
+      "target": [
+        93,
+        9,
+        94
+      ],
+      "drawCalls": 885,
+      "triangles": 403449
+    },
+    {
+      "key": "southSpiral",
+      "file": "models\\exterior-review-2026-12-17\\southSpiral.png",
+      "sampleColors": 6069,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        120,
+        24,
+        61
+      ],
+      "target": [
+        103,
+        11.3,
+        82.41
+      ],
+      "drawCalls": 508,
+      "triangles": 288487
+    },
+    {
+      "key": "heWest",
+      "file": "models\\exterior-review-2026-12-17\\heWest.png",
+      "sampleColors": 5775,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        -238,
+        125,
+        53
+      ],
+      "target": [
+        -378,
+        5,
+        155
+      ],
+      "drawCalls": 71,
+      "triangles": 55556
+    },
+    {
+      "key": "song",
+      "file": "models\\exterior-review-2026-12-17\\song.png",
+      "sampleColors": 4250,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        -109.35416666666669,
+        302,
+        -306.2687224669604
+      ],
+      "target": [
+        -221.35416666666669,
+        7,
+        -562.2687224669604
+      ],
+      "drawCalls": 120,
+      "triangles": 137590
+    },
+    {
+      "key": "ju",
+      "file": "models\\exterior-review-2026-12-17\\ju.png",
+      "sampleColors": 6792,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        -163.58333333333331,
+        179,
+        -181.82093806685674
+      ],
+      "target": [
+        -239.58333333333331,
+        7,
+        -363.82093806685674
+      ],
+      "drawCalls": 188,
+      "triangles": 161208
+    },
+    {
+      "key": "he",
+      "file": "models\\exterior-review-2026-12-17\\he.png",
+      "sampleColors": 5284,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        -166.875,
+        257,
+        -75.48147188390766
+      ],
+      "target": [
+        -271.875,
+        7,
+        156.51852811609234
+      ],
+      "drawCalls": 395,
+      "triangles": 205324
+    },
+    {
+      "key": "liu",
+      "file": "models\\exterior-review-2026-12-17\\liu.png",
+      "sampleColors": 5328,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        -173.625,
+        243,
+        144.13449080072564
+      ],
+      "target": [
+        -265.625,
+        7,
+        384.13449080072564
+      ],
+      "drawCalls": 414,
+      "triangles": 137964
+    },
+    {
+      "key": "ju2",
+      "file": "models\\exterior-review-2026-12-17\\ju2.png",
+      "sampleColors": 7389,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        -150.47916666666669,
+        69,
+        -295.30007774034726
+      ],
+      "target": [
+        -174.47916666666669,
+        7,
+        -363.30007774034726
+      ],
+      "drawCalls": 68,
+      "triangles": 117940
+    },
+    {
+      "key": "middle",
+      "file": "models\\exterior-review-2026-12-17\\middle.png",
+      "sampleColors": 2895,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        -8.333333333333359,
+        176,
+        -58.075926405804616
+      ],
+      "target": [
+        -8.333333333333359,
+        7,
+        -58.075926405804616
+      ],
+      "drawCalls": 230,
+      "triangles": 293585
+    },
+    {
+      "key": "north",
+      "file": "models\\exterior-review-2026-12-17\\north.png",
+      "sampleColors": 5665,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        69.64583333333329,
+        159,
+        -17.666493910339454
+      ],
+      "target": [
+        53.64583333333328,
+        7,
+        -197.66649391033945
+      ],
+      "drawCalls": 795,
+      "triangles": 610444
+    },
+    {
+      "key": "south",
+      "file": "models\\exterior-review-2026-12-17\\south.png",
+      "sampleColors": 6654,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        37.64583333333328,
+        159,
+        -94.3184762891941
+      ],
+      "target": [
+        53.64583333333328,
+        7,
+        85.6815237108059
+      ],
+      "drawCalls": 744,
+      "triangles": 560915
+    },
+    {
+      "key": "pool",
+      "file": "models\\exterior-review-2026-12-17\\pool.png",
+      "sampleColors": 2464,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        -467.2916666666667,
+        122,
+        495.08162736460224
+      ],
+      "target": [
+        -407.2916666666667,
+        7,
+        570.0816273646022
+      ],
+      "drawCalls": 72,
+      "triangles": 53528
+    },
+    {
+      "key": "lake",
+      "file": "models\\exterior-review-2026-12-17\\lake.png",
+      "sampleColors": 5063,
+      "node": "full-campus",
+      "contextPreserved": true,
+      "visibleMeshes": 3864,
+      "projection": "perspective",
+      "orthoHeight": null,
+      "bounds": {
+        "min": [
+          -441.96923828125,
+          -14,
+          -914.5499877929688
+        ],
+        "max": [
+          420.20833333333326,
+          70,
+          985.7281706336249
+        ]
+      },
+      "camera": [
+        -168.83333333333337,
+        122,
+        -46.075926405804616
+      ],
+      "target": [
+        -70.83333333333336,
+        7,
+        -58.075926405804616
+      ],
+      "drawCalls": 748,
+      "triangles": 656823
+    }
+  ],
+  "pageErrors": [],
+  "warnings": [
+    "[.WebGL-0x30440043c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x30440043c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x30440043c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x30440043c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+  ],
+  "limits": "Rendering checks exported geometry and materials; dimensions and unseen faces remain subject to evidence notes."
+}
