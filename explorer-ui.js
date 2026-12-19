@@ -115,6 +115,9 @@ export function mountExplorer({districts,teachingBuildings,campus,gardens,reside
   $('#placesTitle').textContent=q?'搜索结果':'校园地点';
   if(q){
    const hit=residences.match(q);
+   for(const [key,label,aliases] of [['houshanWaterfall','厚山瀑布','映月潭接星潭草溪'],['houshanPath','厚山林下石阶','石板路上山步道']]){
+    if(q!=='厚山'&&(label+aliases).includes(q))add(label,placeIcons[11],()=>openPark(key));
+   }
    if(hit)add(hit.label,'dorm',()=>visit(hit.key,hit.id),'生活园区');
    for(const [key,label,keywords] of [['juBasketball','菊园南侧篮球场','篮球场'],['juSouth','菊园南侧球场与中心体育馆','网球场排球场菊园南边中心体育馆']]){
     if((label+keywords).includes(q))add(label,'sport',()=>openPark(key));

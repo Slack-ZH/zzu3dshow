@@ -341,7 +341,7 @@ function inspectionLens(close=false){
   const url=new URL(location.href);url.searchParams.delete('garden');url.searchParams.delete('residence');
   history.replaceState(null,'',url);
  }
- residences.clear();canvas.parentElement.classList.remove('feature-view');leaveExterior();closeFloorGallery();activeVrLandmark=null;controls.maxPolarAngle=Math.PI*.485;camera.clearViewOffset();camera.fov=close?75:36;camera.updateProjectionMatrix();controls.minDistance=close?8:25;}
+ residences.clear();canvas.parentElement.classList.remove('feature-view');leaveExterior();closeFloorGallery();activeVrLandmark=null;controls.maxPolarAngle=Math.PI*.485;camera.clearViewOffset();camera.near=2;camera.fov=close?75:36;camera.updateProjectionMatrix();controls.minDistance=close?8:25;}
 function fly(target,distance=450,direction=null){autoFrame=false;let vector=direction?direction.clone().normalize():camera.position.clone().sub(controls.target).normalize();if(top&&!activeClassroom&&!floorGallery)vector.set(0,1,.001);else if(!direction&&vector.y<.35)vector.set(1,1.1,1).normalize();flight={from:camera.position.clone(),fromTarget:controls.target.clone(),to:target.clone().addScaledVector(vector,distance),toTarget:target.clone(),start:performance.now()};controls.autoRotate=false;$('#rotate').classList.remove('on')}
 // Fit the live model to the viewport, keeping the long campus axis readable
 // in portrait and turning it across the available width on desktop.
@@ -412,12 +412,28 @@ function openPark(key){
  roomExplorer?.closeRoom();selectedBuilding=null;selectedFloor=null;connectionsHighlighted=false;
  selected=view.district;applyTeachingPresentation();focusVrLandmark(key);
 }
-function focus(i,at=null){if(parkKeys[i])return openPark(parkKeys[i]);if(!at&&(i===8||i===9))return focusResidence(i===8?"song":"he");roomExplorer?.closeRoom();inspectionLens();selectedBuilding=null;selectedFloor=null;connectionsHighlighted=false;selected=i;applyTeachingPresentation();let d=districts[i],p=at||world(d.x,d.z);ring.position.set(p.x,1,p.z);ring.visible=false;update();alignDistrict();
+function focus(i,at=null){if(i===11&&!at)return openPark('houshan');if(parkKeys[i])return openPark(parkKeys[i]);if(!at&&(i===8||i===9))return focusResidence(i===8?"song":"he");roomExplorer?.closeRoom();inspectionLens();selectedBuilding=null;selectedFloor=null;connectionsHighlighted=false;selected=i;applyTeachingPresentation();let d=districts[i],p=at||world(d.x,d.z);ring.position.set(p.x,1,p.z);ring.visible=false;update();alignDistrict();
  const fit=innerWidth<=760?Math.min(2.2,canvas.clientHeight/canvas.clientWidth):1;
  fly(p,d.range*(i===1?1.27:1.47)*fit,new THREE.Vector3(.42,1.58,1))}
 function reset(){roomExplorer?.closeRoom();inspectionLens();selectedBuilding=null;selectedFloor=null;connectionsHighlighted=false;selected=null;applyTeachingPresentation();top=false;ring.visible=false;aimHome();controls.autoRotate=false;$('#rotate').classList.remove('on');update()}
-const notes=[ '图书馆东入口三跨门厅、宽台阶、双玻璃塔与东门依720云实景细化，西入口单独参考官网照片。尺寸为比例估计。','按官网地图中北、中、南核心教学区的弧形格局布置橙红色教学建筑。外形为近似重建。','按卫星图补齐岁寒、东篱、凌波、碧玉四桥及两岸接路，校正湖岸和厚德大道。道路与桥面连续，水位和细部尺寸为估算。','本源体育场的跑道、看台及圆形中心体育馆按航拍核对。秋实路以北有北体育馆和并排双场地。春华路以南的两个场地错开布置，西场看台背后是泳池区。','美术学院北入口由用户确认在文成路侧；商学院东入口经门牌、图书馆方向和底图交叉定位。围合院落、台地和蓝棚按航拍细化。','明时路两侧四翼和入口按地图、VR分别校准；物理A楼由用户确认，西南翼与连接体归属仍待核。新增化工／水利开放连廊及高低两翼、东南门，均可聚焦查看本地实景对照。尺寸为照片比例估计。','物理化学实验中心南侧的圆环水庭已按两个VR视点建模。另可进入建筑／土木四柱广场局部3D查看四柱、双池、台阶与低入口；校园模型已按两楼间隙定位水庭，架空连廊接点待核。力学与安全工程学院门廊可在校园模型中直接查看。','基础医学院A区与D区办公楼由用户确认。依VR、校方照片与地图细化A区南立面、中央玻璃顶框、D区两层斜翼及连接处；科学大道南侧另可查看护理与健康学院地块、南丁格尔广场和护理入口。','松园圆形广场东侧是6号楼和7号楼。圆场、弧形底商与阳台按官网地图、航拍和地面实景核对，尺寸为估计。','荷园一餐厅临街侧按实景重建黑框玻璃、门头和踏步；柳园南排宿舍与春华路的间距按校图定位。','南门、五星广场水池与综合管理中心由同轴实景相互定位。红砖门墙、门洞、宽台阶与行政楼南立面已细化，后部楼体仍为简化外形。','按官网地图定位厚山和杏坛，地形起伏与植被为示意估算。'];
-function update(){invalidate();$('#crumb').innerHTML='<button id="backHome">主校区</button> / '+(selected===null?'三维全景':districts[selected].name);$('#backHome').onclick=reset;$('#viewTitle').textContent=selected===null?'郑州大学主校区':districts[selected].name;$('#viewDesc').textContent=selected===null?`${campus.buildingCount} 个建筑体块 · 12 处区域 · 官网地图校准`:'位置参考官网 · 建筑高度与细部估算';$('#level').textContent=top?'正上方俯视':selected===null?'三维全景':'区域三维视图';$('#viewMode').textContent='WebGL · '+(top?'俯视':'透视');let p=$('#detail');p.style.display=selected===null?'none':'block';if(selected!==null){let d=districts[selected];p.innerHTML=`<div class="eyebrow">3D DISTRICT EXPLORER</div><h3>${d.name}</h3><p>${notes[selected]}</p><div class="model-status"><span>地图位置参考</span><span class="estimated">高度与细部估算</span></div>${d.photos.map(photoCard).join('')}<a class="source-link" href="https://www.zzu.edu.cn/xydt.htm" target="_blank" rel="noopener">核对官网地图 ↗</a><div class="pending"><b>楼层与室内待接入</b><p>当前为外观模型，尚无经核对的平面图和 BIM，不展示虚构室内。</p></div>`;bindPhotos(p)}updateTeachingPanel();residences.panel(p);appendGuide(p,selected,selectedBuilding,appendTeachingReference);for(const key of districtReferences21[selected]??[])appendVrReference(p,key);for(const key of ({0:['libraryEast','libraryEastApproach','libraryWest','clockTower','eastGate'],2:['meihuGarden'],3:['southField','southStand','southStandSide','athleticsFront','benyuanGround','northSports','stadium'],4:['businessEntry','artsEntry'],5:['waterBridge','southeastGate','physicsCourt','physicsWest','physicsEast'],6:['mechanicsPhoto','engineeringCourt'],7:['nursingGrounds','medicineAD','medicineD','medicineA'],8:['songyuanPattern','songyuanPlaza'],9:['heyuanCanteen'],10:['southGate','administration','southFountain'],11:['northeastGate']}[selected]??[]))appendVrReference(p,key);if(selected!==1)roomExplorer?.render(null,null,{building:null,floor:null,teaching:false});labelEls.forEach((e,i)=>e.classList.toggle('selected',i===selected));if(selected!==null)appendLocalExterior(p,selected);if(selected===2)appendMeihuPanel(p);if(selected!==null)appendParkGuide(p);if(activeClassroom)classroomChrome();if(activeExterior)exteriorChrome();
+const notes=[ '图书馆东入口三跨门厅、宽台阶、双玻璃塔与东门依720云实景细化，西入口单独参考官网照片。尺寸为比例估计。','按官网地图中北、中、南核心教学区的弧形格局布置橙红色教学建筑。外形为近似重建。','按卫星图补齐岁寒、东篱、凌波、碧玉四桥及两岸接路，校正湖岸和厚德大道。道路与桥面连续，水位和细部尺寸为估算。','本源体育场的跑道、看台及圆形中心体育馆按航拍核对。秋实路以北有北体育馆和并排双场地。春华路以南的两个场地错开布置，西场看台背后是泳池区。','美术学院北入口由用户确认在文成路侧；商学院东入口经门牌、图书馆方向和底图交叉定位。围合院落、台地和蓝棚按航拍细化。','明时路两侧四翼和入口按地图、VR分别校准；物理A楼由用户确认，西南翼与连接体归属仍待核。新增化工／水利开放连廊及高低两翼、东南门，均可聚焦查看本地实景对照。尺寸为照片比例估计。','物理化学实验中心南侧的圆环水庭已按两个VR视点建模。另可进入建筑／土木四柱广场局部3D查看四柱、双池、台阶与低入口；校园模型已按两楼间隙定位水庭，架空连廊接点待核。力学与安全工程学院门廊可在校园模型中直接查看。','基础医学院A区与D区办公楼由用户确认。依VR、校方照片与地图细化A区南立面、中央玻璃顶框、D区两层斜翼及连接处；科学大道南侧另可查看护理与健康学院地块、南丁格尔广场和护理入口。','松园圆形广场东侧是6号楼和7号楼。圆场、弧形底商与阳台按官网地图、航拍和地面实景核对，尺寸为估计。','荷园一餐厅临街侧按实景重建黑框玻璃、门头和踏步；柳园南排宿舍与春华路的间距按校图定位。','南门、五星广场水池与综合管理中心由同轴实景相互定位。红砖门墙、门洞、宽台阶与行政楼南立面已细化，后部楼体仍为简化外形。','从亭云路往北看，两道水流沿叠石落入映月潭。山脊、台阶和亭廊按影像估算。'];
+function update(){invalidate();$('#crumb').innerHTML='<button id="backHome">主校区</button> / '+(selected===null?'三维全景':districts[selected].name);$('#backHome').onclick=reset;$('#viewTitle').textContent=selected===null?'郑州大学主校区':districts[selected].name;$('#viewDesc').textContent=selected===null?`${campus.buildingCount} 个建筑体块 · 12 处区域 · 官网地图校准`:'位置参考官网 · 建筑高度与细部估算';$('#level').textContent=top?'正上方俯视':selected===null?'三维全景':'区域三维视图';$('#viewMode').textContent='WebGL · '+(top?'俯视':'透视');let p=$('#detail');p.style.display=selected===null?'none':'block';if(selected!==null){let d=districts[selected];p.innerHTML=`<div class="eyebrow">3D DISTRICT EXPLORER</div><h3>${d.name}</h3><p>${notes[selected]}</p><div class="model-status"><span>地图位置参考</span><span class="estimated">高度与细部估算</span></div>${d.photos.map(photoCard).join('')}<a class="source-link" href="https://www.zzu.edu.cn/xydt.htm" target="_blank" rel="noopener">核对官网地图 ↗</a><div class="pending"><b>楼层与室内待接入</b><p>当前为外观模型，尚无经核对的平面图和 BIM，不展示虚构室内。</p></div>`;bindPhotos(p)}
+ if(selected===11){
+  p.querySelector('.pending')?.remove();
+  const view=VR_LANDMARK_VIEWS[activeVrLandmark];
+  if(view?.hill){
+   p.querySelector('h3').textContent=view.title;
+   if(view.close)p.querySelector(':scope > p').textContent=VR_REFERENCES[activeVrLandmark].note;
+  }
+  const guide=document.createElement('div');guide.className='park-guide';
+  for(const [key,label] of [['houshan','山景'],['houshanWaterfall','瀑布'],['houshanPath','林下石阶']]){
+   const button=document.createElement('button');button.type='button';button.dataset.hill=key;button.textContent=label;
+   button.setAttribute('aria-pressed',String(key===activeVrLandmark));button.onclick=()=>openPark(key);
+   guide.append(button);
+  }
+  p.querySelector('h3').after(guide);
+ }
+ updateTeachingPanel();residences.panel(p);appendGuide(p,selected,selectedBuilding,appendTeachingReference);for(const key of districtReferences21[selected]??[])appendVrReference(p,key);for(const key of ({0:['libraryEast','libraryEastApproach','libraryWest','clockTower','eastGate'],2:['meihuGarden'],3:['southField','southStand','southStandSide','athleticsFront','benyuanGround','northSports','stadium'],4:['businessEntry','artsEntry'],5:['waterBridge','southeastGate','physicsCourt','physicsWest','physicsEast'],6:['mechanicsPhoto','engineeringCourt'],7:['nursingGrounds','medicineAD','medicineD','medicineA'],8:['songyuanPattern','songyuanPlaza'],9:['heyuanCanteen'],10:['southGate','administration','southFountain'],11:[VR_LANDMARK_VIEWS[activeVrLandmark]?.hill?activeVrLandmark:'houshan','northGate','northwestGate','northeastGate']}[selected]??[]))appendVrReference(p,key);if(selected!==1)roomExplorer?.render(null,null,{building:null,floor:null,teaching:false});labelEls.forEach((e,i)=>e.classList.toggle('selected',i===selected));if(selected!==null)appendLocalExterior(p,selected);if(selected===2)appendMeihuPanel(p);if(selected!==null)appendParkGuide(p);if(activeClassroom)classroomChrome();if(activeExterior)exteriorChrome();
  explorer.organize({selected,building:selectedBuilding,floor:selectedFloor,landmark:activeVrLandmark,top,activeClassroom,activeExterior});
 }
 function toggleMap(){mapOn=!mapOn;$('#mapLayer').textContent=mapOn?'关闭官网底图':'对照官网底图';$('#mapLayer').classList.toggle('on',mapOn);if(mapPlane){mapPlane.visible=mapOn&&!activeClassroom&&!activeExterior;return}new THREE.TextureLoader().load('assets/campus-map.jpg',texture=>{texture.colorSpace=THREE.SRGBColorSpace;texture.anisotropy=renderer.capabilities.getMaxAnisotropy();mapPlane=new THREE.Mesh(new THREE.PlaneGeometry(1000,2010),new THREE.MeshBasicMaterial({map:texture}));mapPlane.rotation.x=-Math.PI/2;mapPlane.position.y=.9;mapPlane.visible=mapOn&&!activeClassroom&&!activeExterior;scene.add(mapPlane)})}
@@ -621,7 +637,7 @@ function teachingReference(panel,building){
 function focusVrLandmark(key){
  const view=VR_LANDMARK_VIEWS[key];if(!view)return;
  roomExplorer?.closeRoom();inspectionLens(!!view.close);top=false;ring.visible=false;
- if(view.fov){camera.fov=view.fov;camera.updateProjectionMatrix();}
+ if(view.fov){if(view.hill&&view.close)camera.near=.18;camera.fov=view.fov;camera.updateProjectionMatrix();}
  activeVrLandmark=key;
  if(view.park){
   canvas.parentElement.classList.add('feature-view');
@@ -642,6 +658,14 @@ function parkDistance(view){
  const rect=canvas.getBoundingClientRect();
  const side=innerWidth>760?Math.min(rect.width*.45,rect.right-$('#detail').getBoundingClientRect().left):0;
  const span=(rect.width-side)/Math.max(rect.height,1);
+ if(view.hill){
+  if(view.close){
+   camera.fov=innerWidth<=760?view.portraitFov:view.fov;
+   camera.updateProjectionMatrix();
+   return view.distance;
+  }
+  return view.distance*Math.max(1,Math.min(1.55,.91/Math.max(span,.4)));
+ }
  return view.distance*Math.max(1,1.086/Math.max(.37,span));
 }
 function landmarkViewport(){
@@ -700,7 +724,7 @@ function appendParkGuide(panel){
 function appendVrReference(panel,key){
  const reference=VR_REFERENCES[key];
  appendTeachingReference(panel,{...reference,url:reference.url??VR_SOURCE.url,credit:reference.credit??'720云 · 河小阳 · 拍摄时间未知'},'vr-'+key);
- if(VR_LANDMARK_VIEWS[key]){const button=document.createElement('button');button.type='button';button.className='feature-focus';button.dataset.vrFocus=key;button.textContent='查看'+VR_LANDMARK_VIEWS[key].title;button.onclick=()=>focusVrLandmark(key);panel.querySelector('[data-reference="vr-'+key+'"]').before(button);}
+ if(VR_LANDMARK_VIEWS[key]&&!VR_LANDMARK_VIEWS[key].hill){const button=document.createElement('button');button.type='button';button.className='feature-focus';button.dataset.vrFocus=key;button.textContent='查看'+VR_LANDMARK_VIEWS[key].title;button.onclick=()=>focusVrLandmark(key);panel.querySelector('[data-reference="vr-'+key+'"]').before(button);}
 }
 function appendTeachingReference(panel,reference,key){
  const card=document.createElement('section');card.className='teaching-reference';
@@ -879,4 +903,5 @@ if(flight){
 }
 requestAnimationFrame(frame);$('#loading').remove();
 export {campus,scene,camera,controls,activeClassroom,activeExterior,floorGallery};
+
 

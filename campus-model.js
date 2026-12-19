@@ -18,6 +18,7 @@ import {buildBusinessEntry} from './business-entry-model.js';
 import {buildMedicineComplex} from './medicine-model.js';
 import {buildPhysicsChemistryCourt} from './physics-chemistry-model.js';
 import {buildNortheastGate} from './new-gates-model.js';
+import {buildNorthGate,buildNorthwestGate} from './campus-gates-model.js';
 import {buildClockTower} from './clock-tower-model.js';
 import {buildQimingSquare} from './qiming-square.js';
 import {buildHistoryMuseum} from './history-museum-model.js';
@@ -32,9 +33,11 @@ import {buildMeihuBridges} from './meihu-bridges.js';
 import {buildMeihuNorthGarden} from './meihu-garden.js';
 import {buildWestLanding} from './meihu-west-landing.js';
 import {plantBelt} from './campus-planting.js';
+import {buildHoushan,HOUSHAN_EVIDENCE} from './houshan.js';
+import {buildGlobalVegetation} from './landscape-model.js';
 export const BASIS={
  map:'https://www.zzu.edu.cn/xydt.htm',photos:'https://www.zzu.edu.cn/dxwh/zdyx/xyfj.htm',
- revision:'2025-07',modelRevision:'2026-12-18-academic-parks-ju-south',parkEvidence:'assets/parks18/sources.json',residenceEvidence,vrEvidence:VR_SOURCE,roadEvidence:ROAD_EVIDENCE,
+ revision:'2025-07',modelRevision:'2026-12-19-houshan',parkEvidence:'assets/parks18/sources.json',residenceEvidence,vrEvidence:VR_SOURCE,roadEvidence:ROAD_EVIDENCE,
  exteriorEvidence:'assets/campus-photos-2026-11-21/sources.json',
  units:'normalized scene units; not surveyed meters',
  accuracy:'Map-traced approximate footprints with selected exterior details checked against photographs, aerial video and the public VR tour. Dimensions, remaining facades and vegetation are estimates.'
@@ -51,7 +54,7 @@ export const districts=[
  {name:'松园与菊园',en:'NORTH RESIDENCES',x:.29,z:.255,range:480,photos:[]},
  {name:'荷园与柳园',en:'SOUTH RESIDENCES',x:.255,z:.64,range:470,photos:[]},
  {name:'南门与五星广场',en:'SOUTH GATE',x:.475,z:.83,range:350,photos:[]},
- {name:'厚山与杏坛',en:'HOUSHAN & XINGTAN',x:.49,z:.29,range:400,photos:[]}
+ {name:'厚山与杏坛',en:'HOUSHAN & XINGTAN',x:.504,z:.251,range:245,photos:[]}
 ];
 export const world=(x,z,y=0)=>new THREE.Vector3((x-.5)*1000,y,(z-.5)*2010);
 export function buildCampus({detailed=true}={}){
@@ -154,18 +157,20 @@ export function buildCampus({detailed=true}={}){
  groups[5].add(buildWaterBridgeCourt());buildingCount+=2;
  groups[5].add(buildSoutheastGate());buildingCount++;
  groups[11].add(buildNortheastGate());buildingCount++;
+ groups[11].add(buildNorthGate(),buildNorthwestGate());buildingCount+=2;
  buildingCount+=buildAcademicParks(groups);
  // Actual sports facilities visible on the reference map.
  groups[3].add(buildSouthField(),buildSouthRopesCourse());buildingCount+=2;
  // South entrance, management center and square.
  groups[10].add(buildHistoryMuseum());buildingCount++;b(.478,.708,.094,.013,28,'#c8baa1',10);groups[10].add(buildSouthAxis());buildingCount++;
- // Houshan low relief, scale and vegetation are illustrative, not terrain survey.
- for(let i=0;i<3;i++){let mound=mesh(new THREE.SphereGeometry(1,24,12),'#9eb181',groups[11]);mound.scale.set(25-i*4,10+i*2,60-i*9);mound.position.copy(world(.51+i*.008,.249+i*.012,0))}
- ellipse(.444,.321,.013,.009,1,'#d7c6a4',groups[11]);
- // Vegetation is a visual landscape fill constrained to mapped green areas.
- if(detailed){let positions=[];let zones=[[.57,.25,.035,.07],[.73,.26,.1,.05],[.465,.318,.06,.022],[.46,.617,.05,.025],[.72,.812,.12,.035],[.32,.085,.13,.025]];for(let [x,z,rx,rz]of zones)for(let i=0;i<90;i++){let t=i*2.399963,a=Math.sqrt((i+.5)/90);positions.push(world(x+Math.cos(t)*rx*a,z+Math.sin(t)*rz*a,3))}
-  // Rows along the two main internal avenues, intentionally regular landscape symbols.
-  for(let i=0;i<75;i++){let z=.075+i*.0102;if(Math.abs(z-.475)>.024)positions.push(world(.862,z,3));if(z*3859<2060)positions.push(world(.15-(z-.1)*.055,z,3))}
-  let crowns=new THREE.InstancedMesh(new THREE.IcosahedronGeometry(3.5,1),mat('#779269'),positions.length);crowns.name='Illustrative_vegetation_not_individual_tree_inventory';let dummy=new THREE.Object3D();positions.forEach((p,i)=>{dummy.position.copy(p);dummy.scale.set(1,1.3,1);dummy.updateMatrix();crowns.setMatrixAt(i,dummy.matrix)});crowns.castShadow=true;terrain.add(crowns)}
+ // Thick Mountain and Xingtan now use an irregular terrain mesh, stepped rock
+ // face, water sequence and slope-attached forest read from the supplied views.
+ groups[11].add(buildHoushan());
+ groups[11].userData.landscapeEvidence=HOUSHAN_EVIDENCE;
+ // Keep the whole-campus landscape in both the interactive scene and GLB.
+ // The campus belts and slope forest are counted separately. Road
+ // polygons are cleared and each canopy now has a visible trunk.
+ root.userData.treeCount=buildGlobalVegetation(terrain,ROAD_PATHS)+groups[11].getObjectByName("Houshan_and_Xingtan_photo_based").userData.slopeTreeCount;
  root.userData.buildingCount=buildingCount;root.userData.districtCount=groups.length;root.updateMatrixWorld(true);return{root,groups,terrain,buildingCount,residences,teachingPlan:teaching.plan,buildSectionWalls:teaching.buildSectionWalls};
 }
+
