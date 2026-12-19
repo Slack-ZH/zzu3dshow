@@ -333,8 +333,16 @@ const photoNames={'150':'图书馆与钟楼 · 官网实景','18':'核心教学�
 function photoCard(id){return`<button class="photo-card" data-photo="${id}"><img src="assets/photo-${id}-preview.jpg" alt="${photoNames[id]}" loading="lazy"><span>${photoNames[id]} ↗</span></button>`}
 function bindPhotos(p){p.querySelectorAll('[data-photo]').forEach(e=>e.onclick=()=>openPhoto(e.dataset.photo))}
 function openPhoto(id){$('#photoImage').src=`assets/photo-${id}-preview.jpg`;$('#photoImage').alt=photoNames[id];$('#photoTitle').textContent=photoNames[id];$('#photoOriginal').href=`https://www.zzu.edu.cn/images/25/10/20251111170219_0252_${id}.jpg`;$('#photoOriginal').textContent='官网原图 ↗';const source=$('#photoDialog .photo-links a');source.href='https://www.zzu.edu.cn/dxwh/zdyx/xyfj.htm';source.textContent='官网来源页 ↗';$('#photoDialog').showModal()}
+const northernGates=['northGate','northwestGate','northeastGate'];
+function hasLandmarkRoute(key){
+ return VR_LANDMARK_VIEWS[key]?.park||northernGates.includes(key);
+}
+function northernReferences(key){
+ const first=hasLandmarkRoute(key)?key:'houshan';
+ return [first,...(northernGates.includes(first)?['houshan']:[]),...northernGates.filter(k=>k!==first)];
+}
 function inspectionLens(close=false){
- if(VR_LANDMARK_VIEWS[activeVrLandmark]?.park){
+ if(hasLandmarkRoute(activeVrLandmark)){
   const url=new URL(location.href);url.searchParams.delete('landmark');history.replaceState(null,'',url);
  }
  if(residences.current){
@@ -408,7 +416,7 @@ function sportsSearch(q){
  if(/^(菊园南侧?|菊园南边|中心体育馆|球场|菊园(南侧?|南边)?(体育馆|球场)|(?:菊园(?:南侧?)?)?(网球|排球)场?)$/.test(q))return 'juSouth';
 }
 function openPark(key){
- const view=VR_LANDMARK_VIEWS[key];if(!view?.park)return;
+ const view=VR_LANDMARK_VIEWS[key];if(!hasLandmarkRoute(key))return;
  roomExplorer?.closeRoom();selectedBuilding=null;selectedFloor=null;connectionsHighlighted=false;
  selected=view.district;applyTeachingPresentation();focusVrLandmark(key);
 }
@@ -421,19 +429,22 @@ function update(){invalidate();$('#crumb').innerHTML='<button id="backHome">主�
  if(selected===11){
   p.querySelector('.pending')?.remove();
   const view=VR_LANDMARK_VIEWS[activeVrLandmark];
-  if(view?.hill){
+  const atGate=northernGates.includes(activeVrLandmark);
+  if(view?.hill||atGate){
    p.querySelector('h3').textContent=view.title;
+   $('#crumb').lastChild.textContent=' / '+view.title;
    if(view.close)p.querySelector(':scope > p').textContent=VR_REFERENCES[activeVrLandmark].note;
   }
   const guide=document.createElement('div');guide.className='park-guide';
-  for(const [key,label] of [['houshan','山景'],['houshanWaterfall','瀑布'],['houshanPath','林下石阶']]){
-   const button=document.createElement('button');button.type='button';button.dataset.hill=key;button.textContent=label;
+  const stops=atGate?[['houshan','厚山'],...northernGates.map(k=>[k,VR_LANDMARK_VIEWS[k].title.split(' · ')[0]])]:[['houshan','山景'],['houshanWaterfall','瀑布'],['houshanPath','林下石阶']];
+  for(const [key,label] of stops){
+   const button=document.createElement('button');button.type='button';button.dataset[atGate?'gate':'hill']=key;button.textContent=label;
    button.setAttribute('aria-pressed',String(key===activeVrLandmark));button.onclick=()=>openPark(key);
    guide.append(button);
   }
   p.querySelector('h3').after(guide);
  }
- updateTeachingPanel();residences.panel(p);appendGuide(p,selected,selectedBuilding,appendTeachingReference);for(const key of districtReferences21[selected]??[])appendVrReference(p,key);for(const key of ({0:['libraryEast','libraryEastApproach','libraryWest','clockTower','eastGate'],2:['meihuGarden'],3:['southField','southStand','southStandSide','athleticsFront','benyuanGround','northSports','stadium'],4:['businessEntry','artsEntry'],5:['waterBridge','southeastGate','physicsCourt','physicsWest','physicsEast'],6:['mechanicsPhoto','engineeringCourt'],7:['nursingGrounds','medicineAD','medicineD','medicineA'],8:['songyuanPattern','songyuanPlaza'],9:['heyuanCanteen'],10:['southGate','administration','southFountain'],11:[VR_LANDMARK_VIEWS[activeVrLandmark]?.hill?activeVrLandmark:'houshan','northGate','northwestGate','northeastGate']}[selected]??[]))appendVrReference(p,key);if(selected!==1)roomExplorer?.render(null,null,{building:null,floor:null,teaching:false});labelEls.forEach((e,i)=>e.classList.toggle('selected',i===selected));if(selected!==null)appendLocalExterior(p,selected);if(selected===2)appendMeihuPanel(p);if(selected!==null)appendParkGuide(p);if(activeClassroom)classroomChrome();if(activeExterior)exteriorChrome();
+ updateTeachingPanel();residences.panel(p);appendGuide(p,selected,selectedBuilding,appendTeachingReference);for(const key of districtReferences21[selected]??[])appendVrReference(p,key);for(const key of ({0:['libraryEast','libraryEastApproach','libraryWest','clockTower','eastGate'],2:['meihuGarden'],3:['southField','southStand','southStandSide','athleticsFront','benyuanGround','northSports','stadium'],4:['businessEntry','artsEntry'],5:['waterBridge','southeastGate','physicsCourt','physicsWest','physicsEast'],6:['mechanicsPhoto','engineeringCourt'],7:['nursingGrounds','medicineAD','medicineD','medicineA'],8:['songyuanPattern','songyuanPlaza'],9:['heyuanCanteen'],10:['southGate','administration','southFountain'],11:northernReferences(activeVrLandmark)}[selected]??[]))appendVrReference(p,key);if(selected!==1)roomExplorer?.render(null,null,{building:null,floor:null,teaching:false});labelEls.forEach((e,i)=>e.classList.toggle('selected',i===selected));if(selected!==null)appendLocalExterior(p,selected);if(selected===2)appendMeihuPanel(p);if(selected!==null)appendParkGuide(p);if(activeClassroom)classroomChrome();if(activeExterior)exteriorChrome();
  explorer.organize({selected,building:selectedBuilding,floor:selectedFloor,landmark:activeVrLandmark,top,activeClassroom,activeExterior});
 }
 function toggleMap(){mapOn=!mapOn;$('#mapLayer').textContent=mapOn?'关闭官网底图':'对照官网底图';$('#mapLayer').classList.toggle('on',mapOn);if(mapPlane){mapPlane.visible=mapOn&&!activeClassroom&&!activeExterior;return}new THREE.TextureLoader().load('assets/campus-map.jpg',texture=>{texture.colorSpace=THREE.SRGBColorSpace;texture.anisotropy=renderer.capabilities.getMaxAnisotropy();mapPlane=new THREE.Mesh(new THREE.PlaneGeometry(1000,2010),new THREE.MeshBasicMaterial({map:texture}));mapPlane.rotation.x=-Math.PI/2;mapPlane.position.y=.9;mapPlane.visible=mapOn&&!activeClassroom&&!activeExterior;scene.add(mapPlane)})}
@@ -639,8 +650,8 @@ function focusVrLandmark(key){
  roomExplorer?.closeRoom();inspectionLens(!!view.close);top=false;ring.visible=false;
  if(view.fov){if(view.hill&&view.close)camera.near=.18;camera.fov=view.fov;camera.updateProjectionMatrix();}
  activeVrLandmark=key;
- if(view.park){
-  canvas.parentElement.classList.add('feature-view');
+ if(hasLandmarkRoute(key)){
+  if(view.park)canvas.parentElement.classList.add('feature-view');
   if(mapOn)toggleMap();
   const url=new URL(location.href);
   for(const k of ['area','building','floor','room','feature','exterior','view','garden','residence','bridge'])url.searchParams.delete(k);
@@ -650,7 +661,7 @@ function focusVrLandmark(key){
  landmarkViewport();
  if(view.direction[1]<0)controls.maxPolarAngle=Math.PI*.62;
  fly(world(view.x,view.z,view.y),view.park?parkDistance(view):view.distance,new THREE.Vector3(...view.direction));
- if(!view.park)update();$('#viewTitle').textContent=view.title;$('#viewDesc').textContent='实景对照 · 尺寸按比例估计';
+ if(!hasLandmarkRoute(key))update();$('#viewTitle').textContent=view.title;$('#viewDesc').textContent='实景对照 · 尺寸按比例估计';
 }
 // Keep the full group between the sidebar and the inspector. In a narrow
 // viewport the inspector is docked below the scene's visual centre.
@@ -892,7 +903,7 @@ if(teachingParams.get('area')==='teaching'||initialTeachingBuilding){focus(1);if
  const room=roomExplorer.store.getRooms(initialTeachingBuilding.id,level).find(r=>r.number===value||r.buildingId+'-'+r.number.slice(1)===value);
  roomExplorer.openRoom(room?.id??value);
 }}}
-const initialLandmark=teachingParams.get('landmark');if(VR_LANDMARK_VIEWS[initialLandmark]?.park)openPark(initialLandmark);else if(Object.hasOwn(VR_LANDMARK_VIEWS,initialLandmark)){focus(VR_LANDMARK_VIEWS[initialLandmark].district);focusVrLandmark(initialLandmark);}
+const initialLandmark=teachingParams.get('landmark');if(hasLandmarkRoute(initialLandmark))openPark(initialLandmark);else if(Object.hasOwn(VR_LANDMARK_VIEWS,initialLandmark)){focus(VR_LANDMARK_VIEWS[initialLandmark].district);focusVrLandmark(initialLandmark);}
 if(Object.hasOwn(LOCAL_EXTERIORS,teachingParams.get('exterior')))enterExterior(teachingParams.get('exterior'));
 if(teachingParams.get('view')==='roads')focusRoadAlignment();
 if(teachingParams.get('area')==='meihu'){focus(2);top=false;ring.visible=false;fly(world(.415,.465),650,new THREE.Vector3(-.35,1.65,.35));const bridge=teachingParams.get('bridge');if(bridge)focusMeihuBridge(bridge);else if(teachingParams.get('feature')==='landing')focusMiddleLanding();}
