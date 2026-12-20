@@ -115,6 +115,9 @@ export function mountExplorer({districts,teachingBuildings,campus,gardens,reside
   $('#placesTitle').textContent=q?'搜索结果':'校园地点';
   if(q){
    const hit=residences.match(q);
+   for(const [key,label,aliases] of [['cherryGrove','樱花林','南核以南树林桃李路泊月路'],['southMeadow','工科园南侧林带','草地树林春华路'],['northVerge','松园北侧林带','松园北侧树林']]){
+    if((label+aliases).includes(q))add(label,'tree',()=>openPark(key));
+   }
    for(const [key,label,aliases] of [['eastWoods','厚山东侧林地','东北门内明时路亭云路绿带'],['eastYards','校园环卫与锅炉房','1号锅炉房后勤院落'],['eastMeadow','医科园东侧','药学院东侧环岛'],['houshanWaterfall','厚山瀑布','映月潭接星潭草溪'],['houshanPath','厚山林下石阶','石板路上山步道']]){
     if(q!=='厚山'&&(label+aliases).includes(q))add(label,placeIcons[11],()=>openPark(key));
    }
@@ -217,13 +220,13 @@ export function mountExplorer({districts,teachingBuildings,campus,gardens,reside
   bar.onpointercancel=()=>{start=null};
   return bar;
  }
- function organize({selected,building,floor,landmark,top,activeClassroom,activeExterior}){
+ function organize({selected,building,floor,landmark,top,activeClassroom,activeExterior,woodland}){
   const garden=residences.current;
   const signature=[selected,building,floor,landmark,garden,location.search,activeExterior?.key].join('|');
   const changed=signature!==previous;previous=signature;
   workspace.classList.toggle('at-home',selected===null);
   if(changed||selected===null){folded=expanded=false;workspace.classList.remove('detail-folded','detail-tall');restore.hidden=true;panel.scrollTop=0}
-  for(const [id,active] of [['overview',selected===null],['classroomEntry',selected===1],['residenceEntry',!!garden]]){
+  for(const [id,active] of [['overview',selected===null],['classroomEntry',selected===1&&!woodland],['residenceEntry',!!garden]]){
    const el=$('#'+id);if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');
   }
   $('#flat span').textContent=top?'三维':'俯视';$('#flat').setAttribute('aria-pressed',String(top));
@@ -233,6 +236,7 @@ export function mountExplorer({districts,teachingBuildings,campus,gardens,reside
   if(activeExterior||activeClassroom)return;
   const title=(garden?$('#viewTitle').textContent:panel.querySelector(':scope>h3')?.textContent)||districts[selected].name;
   const bar=header(title);panel.prepend(bar);expand(expanded);
+  if(woodland){panel.querySelector(':scope>h3')?.remove();return}
   // Keep navigation first. The photo-heavy evidence and construction notes
   // remain accessible without scrolling through them to change a floor.
   const notes=document.createElement('details');notes.className='more-evidence';
@@ -251,7 +255,7 @@ export function mountExplorer({districts,teachingBuildings,campus,gardens,reside
     notes.append(el);
    }
   }
-  
+
   if(selected===1){
    const picker=panel.querySelector('.teaching-picker'),nav=$('#classroomNavigation');
    if(nav&&picker&&!building)nav.after(picker);

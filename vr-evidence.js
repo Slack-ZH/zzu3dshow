@@ -123,6 +123,13 @@ const parkView=(district,title,[x,y,z],distance,direction,fov=46)=>({
  district,title,x:x/1000+.5,z:z/2010+.5,y,distance,direction,fov,park:true
 });
 export const VR_LANDMARK_VIEWS={
+ cherryGrove:{woodland:'桃李路与泊月路之间，中间是连续林带，两侧留出林间空隙。按绿叶季表现，树种和株高待核。',planting:true,district:1,title:'南核以南 · 樱花林',x:.461,z:.5+232/2010,y:4,distance:151,direction:[24,111,103],fov:49},
+ southMeadow:{woodland:'春华路以南，林木沿草地边缘分布。东侧保留开阔草地，西侧分布几片疏林。',planting:true,district:10,title:'工科园南侧 · 草地林带',x:.714,z:.5+625/2010,y:4,distance:254,direction:[69,166,179],fov:49},
+ northVerge:{woodland:'松园北侧的校图和卫星图显示不同地表。这里保留周边林带，地块内部现状待核。',planting:true,district:8,title:'松园北侧 · 边缘林带',x:.319,z:.5-830/2010,y:5,distance:229,direction:[63,135,152],fov:49},
+ // Street-level planting review. The tree shapes are illustrative.
+ southTrees:{planting:true,district:1,title:'南核 · 庭院树列',x:.549,z:.5+43/2010,y:4.7,distance:22.93,direction:[3.2,-.6,-22.7],close:true,fov:53},
+ songTrees:{planting:true,district:8,title:'松园 · 宿舍楼旁绿带',x:.204,z:.5-754/2010,y:5.7,distance:20.59,direction:[-14,1.7,15],close:true,fov:54},
+ eastTrees:{planting:true,district:1,title:'南核东侧 · 天健大道绿带',x:.617,z:.5+66/2010,y:4.5,distance:22.04,direction:[0,-1.4,-22],close:true,fov:54},
  juSouth:parkView(3,'菊园南侧球场与中心体育馆',[-241,3,-250],232,[34,141,138]),
  juBasketball:parkView(3,'菊园南侧篮球场',[-218,1,-227],70,[25,33,38],45),
  engineeringPark:parkView(6,'工科园',[230,6,412],351,[65,205,-229],46),

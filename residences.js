@@ -47,7 +47,7 @@ function addGardenTrees(root,garden,map,all){
  const trees=[],walls=all.filter(g=>g.userData.garden===garden).flatMap(g=>g.userData.footprints);
  const margin=garden==='he'?ROAD_PATHS.find(r=>r.id==='west-boundary'):null;
  const boundary=margin?.points.map(toWorld);
- function clear(x,z,r){
+ function clear(x,z,r,checkSpacing=true){
   if(boundary){
    const i=boundary.findIndex(p=>p[1]>=z);
    if(i>0){
@@ -65,7 +65,7 @@ function addGardenTrees(root,garden,map,all){
    }
    if(inside)return false;
   }
-  return trees.every(([a,b,s])=>Math.hypot(a-x,b-z)>(r+s)*.68);
+  return !checkSpacing||trees.every(([a,b,s])=>Math.hypot(a-x,b-z)>(r+s)*.68);
  }
  for(const [a,b,c,d] of treeBands[garden]){
   const n=Math.max(1,Math.round(Math.hypot(c-a,d-b)/19));
@@ -75,7 +75,7 @@ function addGardenTrees(root,garden,map,all){
    if(clear(x,z,radius))trees.push([x,z,radius]);
   }
  }
- plantBelt(root,gardens[garden]+'_绿化带',trees);
+ plantBelt(root,gardens[garden]+'_绿化带',trees,([x,z,r])=>clear(x,z,r,false));
 }
 const colors=new Map();
 // Each segment is a single indexed colour mesh. Roof patches and glass

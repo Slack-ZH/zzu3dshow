@@ -38,7 +38,7 @@ import {buildEastWoods,EAST_WOODS} from './east-woods.js';
 import {buildGlobalVegetation} from './landscape-model.js';
 export const BASIS={
  map:'https://www.zzu.edu.cn/xydt.htm',photos:'https://www.zzu.edu.cn/dxwh/zdyx/xyfj.htm',
- revision:'2025-07',modelRevision:'2026-12-19-east-woods',eastWoods:EAST_WOODS,parkEvidence:'assets/parks18/sources.json',residenceEvidence,vrEvidence:VR_SOURCE,roadEvidence:ROAD_EVIDENCE,
+ revision:'2025-07',modelRevision:'2026-12-20-woodlands',eastWoods:EAST_WOODS,parkEvidence:'assets/parks18/sources.json',residenceEvidence,vrEvidence:VR_SOURCE,roadEvidence:ROAD_EVIDENCE,
  exteriorEvidence:'assets/campus-photos-2026-11-21/sources.json',
  units:'normalized scene units; not surveyed meters',
  accuracy:'Map-traced approximate footprints with selected exterior details checked against photographs, aerial video and the public VR tour. Dimensions, remaining facades and vegetation are estimates.'
@@ -173,7 +173,10 @@ export function buildCampus({detailed=true}={}){
  // Keep the whole-campus landscape in both the interactive scene and GLB.
  // The campus belts and slope forest are counted separately. Road
  // polygons are cleared and each canopy now has a visible trunk.
- root.userData.treeCount=woods.userData.treeCount+buildGlobalVegetation(terrain,ROAD_PATHS)+groups[11].getObjectByName("Houshan_and_Xingtan_photo_based").userData.slopeTreeCount;
+ buildGlobalVegetation(terrain,ROAD_PATHS);
+ let treeCount=0;
+ root.traverse(o=>{if(o.isInstancedMesh&&o.userData.kind==='vegetation-trunk')treeCount+=o.count});
+ root.userData.treeCount=treeCount;
  root.userData.buildingCount=buildingCount;root.userData.districtCount=groups.length;root.updateMatrixWorld(true);return{root,groups,terrain,buildingCount,residences,teachingPlan:teaching.plan,buildSectionWalls:teaching.buildSectionWalls};
 }
 

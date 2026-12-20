@@ -1,3 +1,5 @@
+import {woodland} from './woodland.js';
+import {crownShape,leafMaterial,treeFrame} from './tree-geometry.js';
 // In campus coordinates north is -Z. Road shoulders constrain the relief.
 // Registration uses the aerial plan; all vertical dimensions are estimates.
 import * as T from './vendor/three.module.js';
@@ -381,61 +383,46 @@ function forestLayout(rnd){
   }
   return trees;
 }
-// Radially distorted crowns with a darker underside, random yaw and side boughs.
-// Colours are kept on vertices and instances so the exported GLB needs no maps.
-export function crownShape(detail=1){
-  const g=new T.IcosahedronGeometry(1,detail),p=g.attributes.position,c=[];
-  for(let i=0;i<p.count;i++){
-    const x=p.getX(i),y=p.getY(i),z=p.getZ(i),f=sin(8*x+4*z)*cos(6*z-3*y)+.49*sin(12*y+3*x);
-    const s=1+.135*f;
-    p.setXYZ(i,x*s,y*(1+.092*f),z*s);
-    const light=.77+y*.25+.07*f;
-    c.push(light*.95,light,light*.86);
-  }
-  g.setAttribute('color',new T.Float32BufferAttribute(c,3));g.computeVertexNormals();
-  const normal=g.attributes.normal,radial=new T.Vector3(),normalAt=new T.Vector3();
-  for(let i=0;i<p.count;i++){
-    radial.fromBufferAttribute(p,i).normalize();
-    normalAt.fromBufferAttribute(normal,i).lerp(radial,.76).normalize();
-    normal.setXYZ(i,...normalAt.toArray());
-  }
-  return g;
-}
 function forest(root,trees,rnd){
   const d=new T.Object3D(),n=trees.length;
   const layer=(name,geo,count,kind)=>{
-    const m=new T.InstancedMesh(geo,new T.MeshStandardMaterial({roughness:1,vertexColors:!!geo.attributes.color}),count);
+    const m=new T.InstancedMesh(geo,geo.attributes.uv&&geo.attributes.color?leafMaterial():new T.MeshStandardMaterial({roughness:1,vertexColors:!!geo.attributes.color}),count);
     m.name='Houshan_'+name;m.castShadow=m.receiveShadow=true;
     m.userData={kind,estimatedDimensions:true,terrainAttached:true};root.add(m);return m;
   };
-  const trunks=layer('slope_tree_trunks',new T.CylinderGeometry(.62,1,1,7),n,'vegetation-trunk');
+  const trunks=layer('slope_tree_trunks',treeFrame(1),n,'vegetation-trunk');
   const crowns=layer('slope_tree_crowns',crownShape(2),n,'vegetation');
-  const lobes=layer('lateral_boughs',crownShape(1),3*n,'vegetation');
+  const lobes=layer('lateral_boughs',crownShape(0,1),3*n,'vegetation');
   const shrubs=layer('understory',crownShape(1),n,'understory');
-  const branches=layer('branches',new T.CylinderGeometry(.42,1,1,5),n*2,'branches');
   const bases=layer('path_tree_white_bases',new T.CylinderGeometry(.92,1,1,8),trees.filter(t=>t.row).length,'bark');
   const colors=['#476b43','#63824b','#436747','#587349','#73874b','#3a5b42','#577c46','#798d51','#506e42'];
   const set=(m,i,x,y,z,a,b,c,tint,yaw=0,lean=0)=>{
     d.position.set(x,y,z);d.scale.set(a,b,c);d.rotation.set(0,yaw,lean,'YXZ');d.updateMatrix();
     m.setMatrixAt(i,d.matrix);m.setColorAt(i,new T.Color(tint));
   };
+  const stand=[];
   let white=0;
   trees.forEach(({x,y,z,r,row},i)=>{
     const h=(row?7.35:2.9+r*.9)+rnd()*2.5,rad=row?.207:.134+.045*r;
     const hue=colors[Math.floor(rnd()*colors.length)],yaw=rnd()*tau;
-    set(trunks,i,x,y+h*.5-.47,z,rad,h+1.14,rad,row?'#948779':'#614e3b');
-    if(row)set(bases,white++,x,y+.72,z,rad*1.05,1.68,rad*1.05,'#dedbd0');
+    set(trunks,i,x,y+h*.5-.47,z,rad/.071,h+1.14,rad/.071,row?'#a0907f':'#756351',yaw);
+    if(!row)stand.push({x,z,r,top:y+h+r*1.34});
+    if(row)set(bases,white++,x,y+.72,z,rad*1.31,1.68,rad*1.31,'#dedbd0');
     set(crowns,i,x,y+h+r*.42,z,r,r*(.88+rnd()*.45),r*.93,hue,yaw);
     for(let j=0;j<2;j++){
       const a=yaw+j*2.48,u=cos(a),v=-sin(a),q=r*(.61+rnd()*.19);
       set(lobes,3*i+j,x+r*.52*u,y+h+r*(rnd()*.42-.16),z+r*.52*v,q,q*.96,q*.91,hue,a);
-      set(branches,2*i+j,x+r*.19*u,y+h-r*.47,z+r*.19*v,rad*.68,r*.97,rad*.68,'#625540',a,-.47);
     }
     set(lobes,3*i+2,x-.49*r*cos(yaw+1.3),y+h+.66*r,z+.49*r*sin(yaw+1.3),.64*r,.78*r,.58*r,hue,yaw+1.3);
     const sx=row?x+Math.sign(x+39)*.88:x+.67*cos(yaw),sz=z+.64*sin(yaw);
     const limit=nearLane(sx,sz,4.4)?.59:1;
     set(shrubs,i,sx,surface(sx,sz)+.42,sz,(1.15+rnd())*limit,(.5+rnd()*.96)*limit,(1+rnd()*.75)*limit,colors[(i+4)%colors.length],yaw);
   });
+  woodland(root,'Houshan',stand,{seed:7126,ground:surface,spacing:2.95,
+    excluded:(x,z,d)=>nearLane(x,z,d+1.35)||ponds.some(p=>radius(p,x,z)<1.08+d/15)
+     ||(z>-491&&z<-469&&x>8&&x<50)||(z>-456&&z<-366&&Math.abs(x-creekX(z))<3+d)
+     ||(Math.abs(x-8)<8+d&&Math.abs(z+465)<6+d)||(Math.abs(x+18)<16+d&&Math.abs(z+383)<5+d)
+     ||(Math.abs(x+39)<3.5+d&&z>-468&&z<-415)});
   // Use clustered willow-like sprigs on the wet rock and on the path verges.
   const patches=[];
   const foliage=randomSource(6116);
@@ -465,7 +452,7 @@ function forest(root,trees,rnd){
       if(!nearLane(x,z,2.94))patch(x,surface(x,z),z,.54+foliage()*.59);
     }
   }
-  const clumps=layer('streamside_foliage',crownShape(1),patches.length,'understory');
+  const clumps=layer('streamside_foliage',crownShape(0,2),patches.length,'understory');
   for(const [i,[x,y,z,r]] of patches.entries())set(clumps,i,x,y,z,r,r*.83,r*.9,colors[i%colors.length],i*2.4);
   root.userData.slopeTreeCount=n;
 }

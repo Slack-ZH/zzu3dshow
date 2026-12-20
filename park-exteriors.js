@@ -191,7 +191,7 @@ function site(parent,district,key,aerial){
  function done(){
   ground.mesh(root,key+'_landscape',{district,kind:'ground'},false);
   accents.mesh(root,key+'_features',{district,kind:'exterior details',estimated:true});
-  if(trees.length)plantBelt(root,key+'_trees',trees.filter(clearTree));
+  if(trees.length)plantBelt(root,key+'_trees',trees.filter(clearTree),clearTree);
   root.userData.wingCount=count;return count;
  }
  return {root,wing,pave,belt,path,link,existing,m:accents,done};

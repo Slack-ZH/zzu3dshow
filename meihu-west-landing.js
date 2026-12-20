@@ -75,6 +75,6 @@ export function buildWestLanding(plan){
  geo.computeVertexNormals();
  const paving=new T.Mesh(geo,new T.MeshStandardMaterial({vertexColors:true,roughness:.94,side:T.DoubleSide}));
  paving.name='Meihu_stone_fingers_and_concentric_inlay';paving.receiveShadow=true;g.add(paving);
- plantBelt(g,'Meihu_lakeside_planting',[...shrubs,...trees]);
+ plantBelt(g,'Meihu_lakeside_planting',[...shrubs,...trees],([x,z])=>x>shore(z)+.6);
  return g;
 }

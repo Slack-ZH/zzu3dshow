@@ -335,7 +335,7 @@ function bindPhotos(p){p.querySelectorAll('[data-photo]').forEach(e=>e.onclick=(
 function openPhoto(id){$('#photoImage').src=`assets/photo-${id}-preview.jpg`;$('#photoImage').alt=photoNames[id];$('#photoTitle').textContent=photoNames[id];$('#photoOriginal').href=`https://www.zzu.edu.cn/images/25/10/20251111170219_0252_${id}.jpg`;$('#photoOriginal').textContent='官网原图 ↗';const source=$('#photoDialog .photo-links a');source.href='https://www.zzu.edu.cn/dxwh/zdyx/xyfj.htm';source.textContent='官网来源页 ↗';$('#photoDialog').showModal()}
 const northernGates=['northGate','northwestGate','northeastGate'];
 function hasLandmarkRoute(key){
- return VR_LANDMARK_VIEWS[key]?.park||northernGates.includes(key);
+ return VR_LANDMARK_VIEWS[key]?.park||!!VR_LANDMARK_VIEWS[key]?.woodland||northernGates.includes(key);
 }
 function northernReferences(key){
  const first=hasLandmarkRoute(key)?key:'houshan';
@@ -444,8 +444,24 @@ function update(){invalidate();$('#crumb').innerHTML='<button id="backHome">主�
   }
   p.querySelector('h3').after(guide);
  }
+ const grove=VR_LANDMARK_VIEWS[activeVrLandmark];
+ if(grove?.woodland){
+  $('#crumb').lastChild.textContent=' / '+grove.title;
+  $('#viewTitle').textContent=grove.title;
+  p.innerHTML='<h3></h3><div class="park-guide"></div><div class="woodland-note"></div>';
+  p.querySelector('h3').textContent=grove.title;
+  p.querySelector('.woodland-note').textContent=grove.woodland;
+  for(const [key,label] of [['cherryGrove','樱花林'],['southMeadow','南侧林带'],['northVerge','松园北侧'],['eastWoods','厚山东侧']]){
+   const button=document.createElement('button');button.type='button';button.textContent=label;
+   button.dataset.woodland=key;button.setAttribute('aria-pressed',String(key===activeVrLandmark));
+   button.onclick=()=>openPark(key);p.querySelector('.park-guide').append(button);
+  }
+  labelEls.forEach(e=>e.classList.remove('selected'));
+  roomExplorer?.render(null,null,{building:null,floor:null,teaching:false});
+ }else{
  updateTeachingPanel();residences.panel(p);appendGuide(p,selected,selectedBuilding,appendTeachingReference);for(const key of districtReferences21[selected]??[])appendVrReference(p,key);for(const key of ({0:['libraryEast','libraryEastApproach','libraryWest','clockTower','eastGate'],2:['meihuGarden'],3:['southField','southStand','southStandSide','athleticsFront','benyuanGround','northSports','stadium'],4:['businessEntry','artsEntry'],5:['waterBridge','southeastGate','physicsCourt','physicsWest','physicsEast'],6:['mechanicsPhoto','engineeringCourt'],7:['nursingGrounds','medicineAD','medicineD','medicineA'],8:['songyuanPattern','songyuanPlaza'],9:['heyuanCanteen'],10:['southGate','administration','southFountain'],11:northernReferences(activeVrLandmark)}[selected]??[]))appendVrReference(p,key);if(selected!==1)roomExplorer?.render(null,null,{building:null,floor:null,teaching:false});labelEls.forEach((e,i)=>e.classList.toggle('selected',i===selected));if(selected!==null)appendLocalExterior(p,selected);if(selected===2)appendMeihuPanel(p);if(selected!==null)appendParkGuide(p);if(activeClassroom)classroomChrome();if(activeExterior)exteriorChrome();
- explorer.organize({selected,building:selectedBuilding,floor:selectedFloor,landmark:activeVrLandmark,top,activeClassroom,activeExterior});
+ }
+ explorer.organize({selected,building:selectedBuilding,floor:selectedFloor,landmark:activeVrLandmark,top,activeClassroom,activeExterior,woodland:!!grove?.woodland});
 }
 function toggleMap(){mapOn=!mapOn;$('#mapLayer').textContent=mapOn?'关闭官网底图':'对照官网底图';$('#mapLayer').classList.toggle('on',mapOn);if(mapPlane){mapPlane.visible=mapOn&&!activeClassroom&&!activeExterior;return}new THREE.TextureLoader().load('assets/campus-map.jpg',texture=>{texture.colorSpace=THREE.SRGBColorSpace;texture.anisotropy=renderer.capabilities.getMaxAnisotropy();mapPlane=new THREE.Mesh(new THREE.PlaneGeometry(1000,2010),new THREE.MeshBasicMaterial({map:texture}));mapPlane.rotation.x=-Math.PI/2;mapPlane.position.y=.9;mapPlane.visible=mapOn&&!activeClassroom&&!activeExterior;scene.add(mapPlane)})}
 const ray=new THREE.Raycaster(),mouse=new THREE.Vector2();let pointer=null;
@@ -457,8 +473,8 @@ canvas.addEventListener('pointerdown',e=>{autoFrame=false;contacts.add(e.pointer
  if(obj?.userData.landmark)return openPark(obj.userData.landmark);
  if(sports)return openPark(obj?.userData.sport==='Basketball'?'juBasketball':'juSouth');
  if(obj?.userData.residenceId)focusResidence(obj.userData.garden,obj.userData.residenceId);else if(obj?.userData.buildingId)focusTeachingBuilding(obj.userData.buildingId);else if(obj)focus(obj.userData.district,hits[0].point.clone().setY(0))}});
-$('#plus').onclick=()=>fly(controls.target,camera.position.distanceTo(controls.target)*.75);$('#minus').onclick=()=>fly(controls.target,Math.min(controls.maxDistance,camera.position.distanceTo(controls.target)*1.3));$('#reset').onclick=reset;$('#overview').onclick=reset;$('#home').onclick=e=>{e.preventDefault();reset()};$('#rotate').onclick=()=>{flight=null;autoFrame=false;controls.autoRotate=!controls.autoRotate;$('#rotate').classList.toggle('on',controls.autoRotate)};$('#flat').onclick=()=>{if(selected===null){top=!top;aimHome();update();return}if(residences.current){top=!top;residences.frame(top);update();return;}if(activeExterior){frameExterior(!top);return;}if(activeClassroom){frameClassroom(!top);return;}if(floorGallery){frameFloorGallery(!top);return;}if(VR_LANDMARK_VIEWS[activeVrLandmark]?.park){
- const view=VR_LANDMARK_VIEWS[activeVrLandmark];top=!top;fly(world(view.x,view.z,view.y),parkDistance(view),top?null:new THREE.Vector3(...view.direction));update();return;
+$('#plus').onclick=()=>fly(controls.target,camera.position.distanceTo(controls.target)*.75);$('#minus').onclick=()=>fly(controls.target,Math.min(controls.maxDistance,camera.position.distanceTo(controls.target)*1.3));$('#reset').onclick=reset;$('#overview').onclick=reset;$('#home').onclick=e=>{e.preventDefault();reset()};$('#rotate').onclick=()=>{flight=null;autoFrame=false;controls.autoRotate=!controls.autoRotate;$('#rotate').classList.toggle('on',controls.autoRotate)};$('#flat').onclick=()=>{if(selected===null){top=!top;aimHome();update();return}if(residences.current){top=!top;residences.frame(top);update();return;}if(activeExterior){frameExterior(!top);return;}if(activeClassroom){frameClassroom(!top);return;}if(floorGallery){frameFloorGallery(!top);return;}if(VR_LANDMARK_VIEWS[activeVrLandmark]?.park||VR_LANDMARK_VIEWS[activeVrLandmark]?.woodland){
+ const view=VR_LANDMARK_VIEWS[activeVrLandmark];top=!top;fly(world(view.x,view.z,view.y),view.woodland?view.distance:parkDistance(view),top?null:new THREE.Vector3(...view.direction));update();return;
 }top=!top;fly(controls.target,selected===null?2100:districts[selected].range*1.8,top?null:new THREE.Vector3(1,1.1,1));update()};$('#mapLayer').onclick=toggleMap;$('#labelsToggle').onclick=()=>{labelsOn=!labelsOn;$('#labelsToggle').textContent=labelsOn?'隐藏地名':'显示地名';$('#labels').style.display=labelsOn?'':'none'};$('#guide').onclick=()=>$('#help').showModal();$('#closeHelp').onclick=()=>$('#help').close();$('#showGallery').onclick=()=>$('#gallery').showModal();$('#closeGallery').onclick=()=>$('#gallery').close();$('#closePhoto').onclick=()=>$('#photoDialog').close();$('#galleryGrid').innerHTML=['150','18','15','19','17','16'].map(photoCard).join('');bindPhotos($('#gallery'));
 const explorer=mountExplorer({districts,teachingBuildings,campus,gardens,residences,go:focus,visit:focusResidence,home:reset,north:orientNorth,openPark,
  rooms:()=>roomExplorer?.store.getAll()??[],showBuilding:focusTeachingBuilding,showRoom:r=>{focusTeachingBuilding(r.buildingId);selectTeachingFloor(r.floor);roomExplorer.openRoom(r.id)},viewChanged:adjustViewport});
@@ -684,7 +700,12 @@ function landmarkViewport(){
  if(canvas.parentElement.classList.contains('detail-folded')){camera.clearViewOffset();return}
  const rect=canvas.getBoundingClientRect(),panel=$('#detail');
  const reserved=innerWidth>760?Math.min(rect.width*.45,rect.right-panel.getBoundingClientRect().left):0;
- if(innerWidth<=760&&VR_LANDMARK_VIEWS[activeVrLandmark]?.park){
+ const framedView=VR_LANDMARK_VIEWS[activeVrLandmark];
+ if(framedView?.planting){
+  camera.fov=innerWidth<=760?74:framedView.fov;
+  camera.updateProjectionMatrix();
+ }
+ if(innerWidth<=760&&(framedView?.park||framedView?.planting)){
   const bottom=rect.bottom-panel.getBoundingClientRect().top;
   camera.setViewOffset(rect.width,rect.height,0,Math.max(0,bottom-56)/2,rect.width,rect.height);
  }else if(reserved>0)camera.setViewOffset(rect.width,rect.height,reserved/2,0,rect.width,rect.height);else camera.clearViewOffset();

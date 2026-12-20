@@ -1,9 +1,10 @@
+import {woodland} from './woodland.js';
 import * as T from './vendor/three.module.js';
 import {group,plan,X,Z,rect,batch} from './park-geometry.js';
 import {roadSections} from './road-model.js';
 import {ROAD_PATHS} from './road-layout.js';
 import {randomSource,inFootprint} from './landscape-mesh.js';
-import {crownShape} from './houshan.js';
+import {crownShape,leafMaterial,treeFrame} from './tree-geometry.js';
 import {cover} from './east-canopy.js';
 
 export const EAST_WOODS={
@@ -156,13 +157,13 @@ function greenway(parent){
  marks.mesh(parent,'Tingyun_crosswalks',{estimated:true},false);
 }
 function forest(parent,med){
- const rnd=randomSource(170519),reserved=yards.map(trace),trees=[],cells=new Map();
- const add=(x,z,r,evergreen=false,base=.15)=>{
+ const rnd=randomSource(170519),reserved=yards.map(trace),trees=[],cells=new Map(),stand=[];
+ const add=(x,z,r,evergreen=false,base=.15,density=1)=>{
   if(blocked(x,z,r*1.18+.22)||reserved.some(p=>inFootprint(x,z,p,r*1.2)))return;
   const i=Math.floor(x/6),j=Math.floor(z/6);
   for(let a=i-2;a<=i+2;a++)for(let b=j-2;b<=j+2;b++)
-   for(const p of cells.get(a+':'+b)||[])if(Math.hypot(p.x-x,p.z-z)<(r+p.r)*.72)return;
-  const p={x,z,r,evergreen,base},key=i+':'+j;
+   for(const p of cells.get(a+':'+b)||[])if(Math.hypot(p.x-x,p.z-z)<(r+p.r)*(.76-.17*density))return;
+  const p={x,z,r,evergreen,base,density},key=i+':'+j;
   if(!cells.has(key))cells.set(key,[]);cells.get(key).push(p);trees.push(p);
  };
  if(med){
@@ -176,16 +177,20 @@ function forest(parent,med){
  }else{
   // Grid stores summer canopy fraction, not literal tree counts. Winter
   // evergreen belts get a tighter, taller habit than deciduous glades.
-  for(let pass=0;pass<3;pass++)for(let j=7;j<76;j++)for(let i=8;i<69;i++){
+  for(let pass=0;pass<5;pass++)for(let j=7;j<76;j++)for(let i=8;i<69;i++){
    const k=Number(cover[j][i])/9;
-   if(k<.19||rnd()>k*(pass===0?1:.58))continue;
+   // Preserve gaps across adjacent low-cover cells, including the two
+   // clearings west of the yards and the open area near the east boundary.
+   const neighbours=[cover[j-1][i],cover[j+1][i],cover[j][i-1],cover[j][i+1]].reduce((v,n)=>v+Number(n),0)/36;
+   const fill=.55*k+.45*neighbours;
+   if(k<.23||fill<.42||rnd()>fill*fill*(pass===0?1:.63))continue;
    const x=(i+rnd())*16,y=(j+rnd())*16,[u,v]=toMap([x,y]);
    const left=interpol(v,[[744,1080],[800,1128],[950,1150],[1100,1174],[1170,1184],[1288,1203],[1404,1212]]);
    if(u<left+12||u>1681||v<759||v>1391)continue;
    if((y>706&&y<833)||(x>344&&x<915&&y>1100))continue;
    if((y>270&&y<355&&x>680&&x<760)||(y>378&&y<605&&x>681&&x<787))continue;
    const pine=y<347&&x>760||y>817&&y<930&&x<707||x<423&&y<309;
-   add(X(u),Z(v),2.6+rnd()*1.7+.76*k,pine);
+   add(X(u),Z(v),2.27+rnd()*1.65+1.11*fill,pine,.15,fill*fill);
   }
   // Smaller trees seen in the leaf-on view along the south and west yard edges.
   for(const [x,y] of [[545,372],[567,371],[596,376],[653,377],[680,373],[537,433],[540,460],[540,484],[797,709],[835,710],[861,708],[893,707],[908,707],[780,574]]){
@@ -198,34 +203,33 @@ function forest(parent,med){
  }
  const label=med?'Medical_east':'East_woods',n=trees.length;
  function layer(geo,suffix,kind,count=n){
-  const m=new T.InstancedMesh(geo,new T.MeshStandardMaterial({vertexColors:!!geo.attributes.color,roughness:.97}),count);
+  const m=new T.InstancedMesh(geo,geo.attributes.color&&geo.attributes.uv?leafMaterial():new T.MeshStandardMaterial({vertexColors:!!geo.attributes.color,roughness:.97}),count);
   m.name=label+'_'+suffix;m.castShadow=m.receiveShadow=true;m.userData={kind,estimated:true};parent.add(m);return m;
  }
- const trunks=layer(new T.CylinderGeometry(.13,.27,1,6),'trunks','vegetation-trunk');
+ const trunks=layer(treeFrame(2),'trunks','vegetation-trunk');
  const crowns=layer(crownShape(1),'canopy','vegetation');
  const boughs=layer(crownShape(0),'boughs','vegetation-detail',n*2);
  const under=layer(crownShape(0),'understory','understory');
- const litter=layer(new T.CircleGeometry(1,10).rotateX(-Math.PI/2),'ground_shade','ground-cover');
- litter.castShadow=false;
  const d=new T.Object3D();
  const place=(m,i,x,y,z,w,h,l,c,angle)=>{
   d.position.set(x,y,z);d.rotation.y=angle;d.scale.set(w,h,l);d.updateMatrix();
   m.setMatrixAt(i,d.matrix);m.setColorAt(i,new T.Color(c));
  };
- const tones=['#638847','#6c9049','#60824d','#7b974f','#537849','#829857','#4b7749','#466f42','#456b42','#528050'];
- trees.forEach(({x,z,r,evergreen,base},i)=>{
-  const yaw=rnd()*6.28,h=r*(evergreen?1.42:1.07),y=base+h+1.9+rnd()*2.1;
+ const tones=['#567843','#60834b','#5e7d4c','#76944f','#4b7143','#728952','#3f6c43','#416943','#385f40','#497451'];
+ trees.forEach(({x,z,r,evergreen,base,density},i)=>{
+  const yaw=rnd()*6.28,h=r*(evergreen?1.42:1.07),y=base+h+1.9+rnd()*2.1+(base===.15?.88*Math.sin(x*.105)*Math.cos(z*.21):0);
+  if(base===.15&&density!=null)stand.push({x,z,r,evergreen,density,top:y+h*.91});
   const tint=tones[Math.floor(rnd()*(evergreen?4:6))+(evergreen?6:0)];
-  place(trunks,i,x,base+y*.5-.14,z,r*.25,y+.32,r*.25,'#66513e',yaw);
-  // Limit both understory and leaf litter to the road-cleared crown radius.
+  place(trunks,i,x,(base+y)*.5-.14,z,r*.93,y-base+.32,r*.93,'#78634d',yaw);
   place(under,i,x+r*.42*Math.cos(yaw),base+.59,z+r*.42*Math.sin(yaw),r*.46,.62+.48*Math.sin(i)**2,r*.31,i%2?'#78944d':'#718951',yaw);
-  place(litter,i,x,base+.15+(i%19)*.002,z,r*1.08,1,r*.91,evergreen?'#768e5c':'#859c62',yaw);
   place(crowns,i,x,y,z,r*.96,h,r*.89,tint,yaw);
   for(let k=0;k<2;k++){
    const a=yaw+2.8*k;
    place(boughs,2*i+k,x+Math.cos(a)*r*.49,y-h*(.15+.28*rnd()),z+Math.sin(a)*r*.49,r*.57,h*.67,r*.55,tint,a);
   }
  });
+ woodland(parent,label,stand,{seed:med?2987:4229,ground:()=>med?.19:.21,
+  excluded:(x,z,d)=>reserved.some(p=>inFootprint(x,z,p,d+.65))});
  return n;
 }
 export function buildEastWoods(){
