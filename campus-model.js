@@ -34,10 +34,11 @@ import {buildMeihuNorthGarden} from './meihu-garden.js';
 import {buildWestLanding} from './meihu-west-landing.js';
 import {plantBelt} from './campus-planting.js';
 import {buildHoushan,HOUSHAN_EVIDENCE} from './houshan.js';
+import {buildEastWoods,EAST_WOODS} from './east-woods.js';
 import {buildGlobalVegetation} from './landscape-model.js';
 export const BASIS={
  map:'https://www.zzu.edu.cn/xydt.htm',photos:'https://www.zzu.edu.cn/dxwh/zdyx/xyfj.htm',
- revision:'2025-07',modelRevision:'2026-12-19-houshan',parkEvidence:'assets/parks18/sources.json',residenceEvidence,vrEvidence:VR_SOURCE,roadEvidence:ROAD_EVIDENCE,
+ revision:'2025-07',modelRevision:'2026-12-19-east-woods',eastWoods:EAST_WOODS,parkEvidence:'assets/parks18/sources.json',residenceEvidence,vrEvidence:VR_SOURCE,roadEvidence:ROAD_EVIDENCE,
  exteriorEvidence:'assets/campus-photos-2026-11-21/sources.json',
  units:'normalized scene units; not surveyed meters',
  accuracy:'Map-traced approximate footprints with selected exterior details checked against photographs, aerial video and the public VR tour. Dimensions, remaining facades and vegetation are estimates.'
@@ -166,11 +167,13 @@ export function buildCampus({detailed=true}={}){
  // Thick Mountain and Xingtan now use an irregular terrain mesh, stepped rock
  // face, water sequence and slope-attached forest read from the supplied views.
  groups[11].add(buildHoushan());
+ const woods=buildEastWoods();
+ groups[11].add(woods);buildingCount+=woods.userData.roofMasses;
  groups[11].userData.landscapeEvidence=HOUSHAN_EVIDENCE;
  // Keep the whole-campus landscape in both the interactive scene and GLB.
  // The campus belts and slope forest are counted separately. Road
  // polygons are cleared and each canopy now has a visible trunk.
- root.userData.treeCount=buildGlobalVegetation(terrain,ROAD_PATHS)+groups[11].getObjectByName("Houshan_and_Xingtan_photo_based").userData.slopeTreeCount;
+ root.userData.treeCount=woods.userData.treeCount+buildGlobalVegetation(terrain,ROAD_PATHS)+groups[11].getObjectByName("Houshan_and_Xingtan_photo_based").userData.slopeTreeCount;
  root.userData.buildingCount=buildingCount;root.userData.districtCount=groups.length;root.updateMatrixWorld(true);return{root,groups,terrain,buildingCount,residences,teachingPlan:teaching.plan,buildSectionWalls:teaching.buildSectionWalls};
 }
 

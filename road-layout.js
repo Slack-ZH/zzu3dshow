@@ -3,7 +3,7 @@ import {MEIHU_BRIDGES} from './meihu-bridges.js';
 // Esri's Web Mercator image is registered by shared visible ground landmarks;
 // geographic WGS84 / GCJ02 coordinates are never mixed into this pixel frame.
 export const ROAD_EVIDENCE={
- checked:'2026-11-18',source:'https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer',
+ checked:'2026-12-19',northeast:'assets/northeast19/satellite.json',source:'https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer',
  satellite:'assets/road-alignment/esri-teaching.jpg',officialMap:'assets/campus-map.jpg',
  observations:'assets/road-alignment/teaching-road-observations.json',
  registration:'manual ground-control affine fit; RMS 8.30 official-image pixels, not survey accuracy',
@@ -38,9 +38,13 @@ export const ROAD_PATHS=[
  road('tianjian','仁和大道—天健大道',10,[[997,232],[997,500],[1005,700],[1030,736],[1080,743],[1128,800],[1150,950],[1174,1100],...mapped('tianjian'),[1128,2500],[1106,2650],[1070,2800],[1038,2938],[1016,3100],[1008,3250]]),
  road('hubin','湖滨路 · 教学区外弧',8,mapped('hubin')),
  road('houde','厚德大道',9,[[825.6,771.8],[768,1157.7],...[[160,350],[149,540],[140,671],[131,881],[112,1110],[100,1421],[118,1637],[140,1810],[150,1960],[159,2180],[167,2350]].map(satelliteToMap),[739,2520],[752,2600],[796.8,2932.84],[806.4,3280.15]],'satellite lake-bank trace; legacy continuation outside teaching crop'),
- road('qiushi','秋实路',9,[[285,708],[420,714],[620,724],[840,733],[1010,736],[1150,750],[1690,772]],'official-map-road-centre; broad-satellite-crosscheck'),
- road('ningyun','亭云路',9,norm([[.14,.286],[.49,.295],[.88,1180/3859],[1740/1920,1180/3859]]),'legacy-map-approximation'),
- road('guangye','广业路片区参考道路',8,norm([[.135,.344],[.405,.347],[.58,.331],[.88,.344]]),'legacy-map-approximation'),
+ road('qiushi','秋实路',9,[[285,708],[420,714],[620,724],[840,733],[1010,736],[1150,750],[1503,764.4],[1699,772]],'official-map-road-centre; broad-satellite-crosscheck'),
+ road('ningyun','亭云路',9,[[268.8,1103.674],[940.8,1138.405],[1184,1152],[1199,1140],[1488,1151],[1620,1155],[1667,1179],[1740,1180]],'official map, east carriageways traced from east-woods.jpg'),
+ road('tingyun-south','亭云路南侧车道',6.6,[[1184,1152],[1200,1187],[1488,1197],[1620,1201],[1667,1179]]),
+ road('mingshi-north','明时路 · 药学院至亭云路',6,[[1503,730],[1503,764.4],[1502,891],[1494,1016],[1488,1151],[1488,1197]]),
+ road('hubin-east','湖滨路 · 林地东弧',5.2,[mapped('hubin')[1],[1265,1274],[1334,1265],[1402,1262],[1470,1266],[1535,1277],[1596,1299],[1656,1332],[1698,1362]]),
+ road('wencheng-east','文成路 · 文科园北侧',6,[[1212,1404],[1353,1405],[1482,1410],[1648,1416],[1698,1418]]),
+ road('guangye','广业路片区参考道路',8,[...norm([[.135,.344],[.405,.347],[.58,.331]]),mapped('hubin')[1]],'legacy-map-approximation'),
  road('yuxiu','毓秀路东段 · 湖滨以东',8,[...mapped('yuxiu'),[1690,1695]]),
  road('stadium-south-walk','体育场南侧步行通路',4.5,[[208,1930],[300,1940],[380,1960],[470,1970],[545,1968],[600,1945],[650,1935],[691.89,1946.96]],'official-map visible curved path','footpath','#c9c4b1'),
  road('peiying','培英路东段 · 湖滨以东',8,[...mapped('peiying'),[1690,1980]]),

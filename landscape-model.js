@@ -20,6 +20,8 @@ export function buildGlobalVegetation(terrain,roadPaths){
   }
   const safe=[];
   for(const [i,[x,z]] of positions.entries()){
+    // Replace the old radial planting and east-edge dots only in the re-traced parcels.
+    if(i<90||(x===362&&z< -267))continue;
     const r=2.25+(i%7)*.18;
     for(let k=0;k<36;k++){
       const a=i*2.399963+k*2.4,d=k?4+k*.51:0,px=x+Math.cos(a)*d,pz=z+Math.sin(a)*d;

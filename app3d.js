@@ -430,13 +430,13 @@ function update(){invalidate();$('#crumb').innerHTML='<button id="backHome">主�
   p.querySelector('.pending')?.remove();
   const view=VR_LANDMARK_VIEWS[activeVrLandmark];
   const atGate=northernGates.includes(activeVrLandmark);
-  if(view?.hill||atGate){
+  if(view?.hill||view?.east||atGate){
    p.querySelector('h3').textContent=view.title;
    $('#crumb').lastChild.textContent=' / '+view.title;
-   if(view.close)p.querySelector(':scope > p').textContent=VR_REFERENCES[activeVrLandmark].note;
+   if(view.close||view.east)p.querySelector(':scope > p').textContent=VR_REFERENCES[activeVrLandmark].note;
   }
   const guide=document.createElement('div');guide.className='park-guide';
-  const stops=atGate?[['houshan','厚山'],...northernGates.map(k=>[k,VR_LANDMARK_VIEWS[k].title.split(' · ')[0]])]:[['houshan','山景'],['houshanWaterfall','瀑布'],['houshanPath','林下石阶']];
+  const stops=view?.east?[['houshan','厚山'],['eastWoods','林地'],['eastYards','院落'],['eastMeadow','医科园东']]:atGate?[['houshan','厚山'],...northernGates.map(k=>[k,VR_LANDMARK_VIEWS[k].title.split(' · ')[0]])]:[['houshan','山景'],['houshanWaterfall','瀑布'],['houshanPath','林下石阶'],['eastWoods','东侧林地']];
   for(const [key,label] of stops){
    const button=document.createElement('button');button.type='button';button.dataset[atGate?'gate':'hill']=key;button.textContent=label;
    button.setAttribute('aria-pressed',String(key===activeVrLandmark));button.onclick=()=>openPark(key);
@@ -454,6 +454,7 @@ let contacts=new Set(),multiTouch=false;
 canvas.addEventListener('pointercancel',e=>{contacts.delete(e.pointerId);pointer=null});
 canvas.addEventListener('wheel',()=>{autoFrame=false},{passive:true});
 canvas.addEventListener('pointerdown',e=>{autoFrame=false;contacts.add(e.pointerId);if(contacts.size===1)multiTouch=false;else multiTouch=true;pointer={x:e.clientX,y:e.clientY};flight=null});canvas.addEventListener('pointerup',e=>{contacts.delete(e.pointerId);if(multiTouch||activeExterior||activeClassroom||!pointer||Math.hypot(e.clientX-pointer.x,e.clientY-pointer.y)>5)return;let r=canvas.getBoundingClientRect();mouse.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mouse,camera);if(floorGallery){const hit=ray.intersectObject(floorGallery.root,true)[0];let item=hit?.object;while(item&&!item.userData.roomId)item=item.parent;if(item)roomExplorer.openRoom(item.userData.roomId);return;}let hits=ray.intersectObjects(campus.groups,true).filter(hit=>isVisibleInScene(hit.object));if(hits.length){let obj=hits[0].object;while(obj&&obj.userData.district===undefined)obj=obj.parent;let sports=hits[0].object;while(sports&&sports.name!=='Ju_south_sports'&&sports.name!=='Central_gymnasium')sports=sports.parent;
+ if(obj?.userData.landmark)return openPark(obj.userData.landmark);
  if(sports)return openPark(obj?.userData.sport==='Basketball'?'juBasketball':'juSouth');
  if(obj?.userData.residenceId)focusResidence(obj.userData.garden,obj.userData.residenceId);else if(obj?.userData.buildingId)focusTeachingBuilding(obj.userData.buildingId);else if(obj)focus(obj.userData.district,hits[0].point.clone().setY(0))}});
 $('#plus').onclick=()=>fly(controls.target,camera.position.distanceTo(controls.target)*.75);$('#minus').onclick=()=>fly(controls.target,Math.min(controls.maxDistance,camera.position.distanceTo(controls.target)*1.3));$('#reset').onclick=reset;$('#overview').onclick=reset;$('#home').onclick=e=>{e.preventDefault();reset()};$('#rotate').onclick=()=>{flight=null;autoFrame=false;controls.autoRotate=!controls.autoRotate;$('#rotate').classList.toggle('on',controls.autoRotate)};$('#flat').onclick=()=>{if(selected===null){top=!top;aimHome();update();return}if(residences.current){top=!top;residences.frame(top);update();return;}if(activeExterior){frameExterior(!top);return;}if(activeClassroom){frameClassroom(!top);return;}if(floorGallery){frameFloorGallery(!top);return;}if(VR_LANDMARK_VIEWS[activeVrLandmark]?.park){
@@ -735,7 +736,7 @@ function appendParkGuide(panel){
 function appendVrReference(panel,key){
  const reference=VR_REFERENCES[key];
  appendTeachingReference(panel,{...reference,url:reference.url??VR_SOURCE.url,credit:reference.credit??'720云 · 河小阳 · 拍摄时间未知'},'vr-'+key);
- if(VR_LANDMARK_VIEWS[key]&&!VR_LANDMARK_VIEWS[key].hill){const button=document.createElement('button');button.type='button';button.className='feature-focus';button.dataset.vrFocus=key;button.textContent='查看'+VR_LANDMARK_VIEWS[key].title;button.onclick=()=>focusVrLandmark(key);panel.querySelector('[data-reference="vr-'+key+'"]').before(button);}
+ if(VR_LANDMARK_VIEWS[key]&&!VR_LANDMARK_VIEWS[key].hill&&!VR_LANDMARK_VIEWS[key].east){const button=document.createElement('button');button.type='button';button.className='feature-focus';button.dataset.vrFocus=key;button.textContent='查看'+VR_LANDMARK_VIEWS[key].title;button.onclick=()=>focusVrLandmark(key);panel.querySelector('[data-reference="vr-'+key+'"]').before(button);}
 }
 function appendTeachingReference(panel,reference,key){
  const card=document.createElement('section');card.className='teaching-reference';

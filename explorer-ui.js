@@ -115,7 +115,7 @@ export function mountExplorer({districts,teachingBuildings,campus,gardens,reside
   $('#placesTitle').textContent=q?'搜索结果':'校园地点';
   if(q){
    const hit=residences.match(q);
-   for(const [key,label,aliases] of [['houshanWaterfall','厚山瀑布','映月潭接星潭草溪'],['houshanPath','厚山林下石阶','石板路上山步道']]){
+   for(const [key,label,aliases] of [['eastWoods','厚山东侧林地','东北门内明时路亭云路绿带'],['eastYards','校园环卫与锅炉房','1号锅炉房后勤院落'],['eastMeadow','医科园东侧','药学院东侧环岛'],['houshanWaterfall','厚山瀑布','映月潭接星潭草溪'],['houshanPath','厚山林下石阶','石板路上山步道']]){
     if(q!=='厚山'&&(label+aliases).includes(q))add(label,placeIcons[11],()=>openPark(key));
    }
    if(hit)add(hit.label,'dorm',()=>visit(hit.key,hit.id),'生活园区');
